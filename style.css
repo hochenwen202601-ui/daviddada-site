@@ -1,0 +1,68 @@
+:root{
+  --bg:#101317; --ink:#e8e5de; --sub:#8a919b; --rail:#2b323c; --panel:#161a20; --acc:#d8b56f;
+  box-sizing:border-box; color-scheme:dark;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+body.turck{--acc:#f2c230}
+body.fuji{--acc:#e5483d}
+*,*::before,*::after{box-sizing:inherit}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;line-height:1.7}
+a{color:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px 48px;flex:1;display:flex;flex-direction:column}
+
+.nav{display:flex;gap:28px;padding:22px 0;font-size:15px;border-bottom:1px solid var(--rail)}
+.nav a{text-decoration:none;color:var(--sub);padding:4px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--acc)}
+
+h1{margin:7vh 0 0;font-weight:900;line-height:1.06;letter-spacing:.02em;
+  font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif;
+  font-size:clamp(2.2rem,8vw,4.6rem)}
+.sub h1{margin-top:5vh}
+h2{margin:0 0 6px;font-size:1.35rem;font-weight:700;font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif}
+.lead{margin:24px 0 0;max-width:32em;color:var(--sub);font-size:clamp(1rem,2.6vw,1.15rem);line-height:1.9}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+
+section{margin-top:64px}
+.rows{margin-top:18px;border-top:1px solid var(--rail)}
+.row{display:grid;grid-template-columns:220px 1fr;gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--rail);text-decoration:none}
+.row b{font-size:1.1rem;font-weight:700}
+.row span{color:var(--sub)}
+@media(max-width:700px){.row{grid-template-columns:1fr}}
+a.row{transition:background .2s,padding .2s}
+a.row:hover{background:var(--panel);padding-left:14px}
+a.row b{font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.2}
+a.row:hover b{color:var(--acc)}
+
+.tablewrap{overflow-x:auto;margin-top:18px;border:1px solid var(--rail);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--rail);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{color:var(--sub);font-weight:500;background:var(--panel)}
+td:first-child{font-weight:700;white-space:nowrap}
+
+.bars{margin-top:22px;display:grid;gap:22px}
+.bar{display:grid;grid-template-columns:150px 1fr 64px;gap:8px 16px;align-items:center}
+.bar .t{font-weight:700}
+.bar .tr{display:grid;gap:6px}
+.bar i{display:block;height:10px;border-radius:2px;width:var(--w);transform-origin:left;animation:grow 1.2s .2s both ease-out}
+.bar i.base{background:#4a525d;animation-delay:0s}
+.bar i.v{background:var(--acc)}
+.bar .x{font-weight:700;color:var(--acc);text-align:right;font-variant-numeric:tabular-nums}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(max-width:700px){.bar{grid-template-columns:1fr 54px}.bar .t{grid-column:1/-1}}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:18px;border-top:1px solid var(--rail)}
+.facts div{padding:18px 18px 18px 0;border-bottom:1px solid var(--rail)}
+.facts b{display:block;color:var(--acc);font-size:.9rem;font-weight:500}
+.facts span{display:block;margin-top:2px}
+
+.note{margin-top:14px;color:var(--sub);font-size:.9rem}
+.stage{margin-top:64px}
+canvas{display:block;width:100%;height:clamp(300px,44vh,440px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.copyright{margin:0 auto;padding:28px 24px 36px;max-width:1080px;width:100%;font-size:12.5px;line-height:1.9;color:var(--sub);border-top:1px solid var(--rail);text-align:center}
+.copyright p{margin:0}

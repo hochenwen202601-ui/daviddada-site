@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="Fian25ZK1ylNi4LCEb60_ASPoe8Pg-5zva7UZu_yxe0">
+<meta name="google-site-verification" content="W7VxUVkLGn7kLLu21XRAMKQkk3hi8-IdBPsmHtlzAjA">
+<meta name="description" content="大衛工控資訊站，整理工業自動化產品資訊：德國 TURCK 感測與連接技術、富士電機 MONITOUCH V10 人機介面，並提供 Modbus TCP 模擬器工具。">
+<link rel="canonical" href="https://daviddada.vercel.app/">
+<title>大衛工控資訊站</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<div class="wrap">
+  <nav class="nav">
+    <a href="index.html" aria-current="page">首頁</a>
+    <a href="turck.html">TURCK</a>
+    <a href="fuji.html">富士電機</a>
+      <a href="modbus.html">Modbus 模擬器</a>
+  </nav>
+
+  <h1>大衛工控<br>資訊站</h1>
+  <p class="lead">整理工業自動化的產品資訊：德國 TURCK 的感測與連接技術，以及富士電機 MONITOUCH V10 高速人機介面。</p>
+
+  <section style="margin-top:56px">
+    <div class="rows">
+      <a class="row" href="turck.html"><b>TURCK</b><span>德國圖爾克。近接開關、溫度壓力流量感測、IP67 乙太網路與 RFID 介面、類比隔離柵，以及 HMI 人機介面。</span></a>
+      <a class="row" href="fuji.html"><b>富士電機 V10</b><span>MONITOUCH V10 系列。四核心處理器，啟動、畫面切換與通訊都更快，並可沿用 V9 的開孔與畫面資料。</span></a>
+    </div>
+  </section>
+
+  <div class="stage"><canvas id="c" aria-label="機械手臂從輸送帶抓取物料，放進料盒的動畫"></canvas></div>
+</div>
+
+<script>
+(function(){
+  var cv = document.getElementById('c'), cx = cv.getContext('2d');
+  var RAIL = '#2b323c', BAND = '#161a20', SUB = '#8a919b', ARM = '#aeb4bd', ACC = '#d8b56f';
+  var COLS = ['#d8b56f', '#62b5a3', '#d98080'];
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var w, h, sz, s, gh, ground, beltTop, bx, sy, dx, L, pickX, placeX, beltEnd, binFloor, trayW, v;
+  var PA, PP, PBs, PSs, slotX, slotTop;
+  var belt, held, placed, slot, ph, pt, off;
+  var ORDER = ['wait','down','grip','up','move','down2','release','up2','back'];
+  var DUR = {down:.55, grip:.3, up:.55, move:1.5, down2:.5, release:.3, up2:.45, back:1.4};
+
+  function rc(){ return COLS[Math.floor(Math.random()*3)]; }
+
+  function ik(x, y){
+    var ddx = x - bx, ddy = y - sy, d2 = ddx*ddx + ddy*ddy;
+    var c = Math.max(-1, Math.min(1, (d2 - 2*L*L) / (2*L*L)));
+    var th = Math.atan2(ddy, ddx), best = null;
+    [-1, 1].forEach(function(sg){
+      var a2 = sg*Math.acos(c), al = Math.atan2(L*Math.sin(a2), L + L*Math.cos(a2)), a1 = th - al;
+      var ey = sy + L*Math.sin(a1);
+      if (!best || ey < best.ey) best = {a1:a1, a2:a2, ey:ey};
+    });
+    var a1 = best.a1;
+    while (a1 > Math.PI/2) a1 -= 2*Math.PI;
+    while (a1 <= -1.5*Math.PI) a1 += 2*Math.PI;
+    return {a1:a1, a2:best.a2};
+  }
+
+  function layout(){
+    var d = Math.min(devicePixelRatio || 1, 2);
+    w = cv.clientWidth; h = cv.clientHeight;
+    cv.width = w*d; cv.height = h*d; cx.setTransform(d,0,0,d,0,0);
+    sz = Math.max(14, Math.min(22, w*0.028)); s = sz*1.1; gh = s*0.7;
+    ground = h*0.88; beltTop = ground - sz*2.6;
+    bx = w/2; sy = beltTop - s*0.5;
+    dx = Math.min(w*0.36, (sy - 14)*0.82); L = dx/1.64;
+    pickX = bx - dx; placeX = bx + dx; beltEnd = pickX + s*1.6;
+    binFloor = ground - sz*0.6; trayW = s*1.25*3 + s*0.6; v = (pickX + s)/1.8;
+    var pickTop = beltTop - s;
+    PA = ik(pickX, pickTop - gh - s*1.8); PP = ik(pickX, pickTop - gh);
+    PBs = []; PSs = []; slotX = []; slotTop = [];
+    for (var i = 0; i < 9; i++){
+      var c = i % 3, r = Math.floor(i/3), sx = placeX + (c - 1)*s*1.25, top = binFloor - s - r*(s + 3);
+      slotX[i] = sx; slotTop[i] = top;
+      PSs[i] = ik(sx, top - gh); PBs[i] = ik(sx, top - gh - s*1.8);
+    }
+    belt = [{x:-s, c:rc()}]; held = null; placed = []; slot = 0; ph = 0; pt = 0; off = 0;
+  }
+
+  function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+  function lp(a, b, e){ return {a1:a.a1 + (b.a1 - a.a1)*e, a2:a.a2 + (b.a2 - a.a2)*e}; }
+  function lg(a, b, e){ return a + (b - a)*e; }
+
+  function pose(){
+    var name = ORDER[ph], u = name === 'wait' ? 0 : Math.min(pt/DUR[name], 1), e = ease(u), k = slot;
+    switch (name){
+      case 'wait':    return {p:PA, g:.8};
+      case 'down':    return {p:lp(PA, PP, e), g:lg(.8, 1, e)};
+      case 'grip':    return {p:PP, g:lg(1, 0, e)};
+      case 'up':      return {p:lp(PP, PA, e), g:0};
+      case 'move':    return {p:lp(PA, PBs[k], e), g:0};
+      case 'down2':   return {p:lp(PBs[k], PSs[k], e), g:0};
+      case 'release': return {p:PSs[k], g:lg(0, 1, e)};
+      case 'up2':     return {p:lp(PSs[k], PBs[k], e), g:lg(1, .8, e)};
+      default:        return {p:lp(PBs[k], PA, e), g:.8};
+    }
+  }
+
+  function update(dt){
+    var moving = false;
+    belt.forEach(function(it){ if (it.x < pickX){ it.x = Math.min(pickX, it.x + v*dt); moving = true; } });
+    if (moving) off = (off + v*dt) % 18;
+    var name = ORDER[ph];
+    if (name === 'wait'){
+      if (belt.length && belt[0].x >= pickX - 0.5){ ph = 1; pt = 0; }
+      return;
+    }
+    pt += dt;
+    if (pt >= DUR[name]){
+      pt = 0;
+      if (name === 'grip'){ held = belt.shift(); belt.push({x:-s, c:rc()}); }
+      if (name === 'release'){
+        if (slot === 0) placed = [];
+        placed.push({x:slotX[slot], y:slotTop[slot] + s/2, c:held.c}); held = null;
+      }
+      if (name === 'back'){ slot = (slot + 1) % 9; ph = 0; } else ph++;
+    }
+  }
+
+  function line(x1, y1, x2, y2){ cx.beginPath(); cx.moveTo(x1, y1); cx.lineTo(x2, y2); cx.stroke(); }
+  function sq(x, y, c){ cx.fillStyle = c; cx.fillRect(x - s/2, y - s/2, s, s); }
+  function dot(x, y, r){ cx.beginPath(); cx.arc(x, y, r, 0, 6.283); cx.fillStyle = '#2b323c'; cx.fill(); cx.strokeStyle = ACC; cx.lineWidth = 2; cx.stroke(); }
+
+  function draw(){
+    cx.clearRect(0, 0, w, h);
+    cx.lineCap = 'butt'; cx.lineWidth = 2; cx.strokeStyle = RAIL;
+    line(0, ground, w, ground);
+
+    var bt = sz*0.9;
+    cx.fillStyle = BAND; cx.fillRect(0, beltTop, beltEnd, bt);
+    cx.lineWidth = 1; cx.strokeStyle = RAIL; line(0, beltTop, beltEnd, beltTop); line(0, beltTop + bt, beltEnd, beltTop + bt);
+    cx.strokeStyle = '#1f252d';
+    for (var x = -off; x < beltEnd; x += 18) if (x > 0) line(x, beltTop + 3, x, beltTop + bt - 3);
+    cx.lineWidth = 2; cx.strokeStyle = RAIL;
+    line(sz, beltTop + bt, sz, ground); line(beltEnd - sz*0.6, beltTop + bt, beltEnd - sz*0.6, ground);
+
+    cx.fillStyle = BAND; cx.fillRect(placeX - trayW/2, binFloor, trayW, ground - binFloor);
+    cx.strokeStyle = RAIL; cx.strokeRect(placeX - trayW/2, binFloor, trayW, ground - binFloor);
+    var wallH = s*3.5;
+    line(placeX - trayW/2, binFloor, placeX - trayW/2, binFloor - wallH);
+    line(placeX + trayW/2, binFloor, placeX + trayW/2, binFloor - wallH);
+
+    cx.font = '13px "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+    cx.fillStyle = SUB; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+    cx.fillText('取料', pickX, ground + sz*0.9);
+    cx.fillText('收料', placeX, ground + sz*0.9);
+
+    placed.forEach(function(it){ sq(it.x, it.y, it.c); });
+    belt.forEach(function(it){ sq(it.x, beltTop - s/2, it.c); });
+
+    cx.fillStyle = '#1b2028'; cx.strokeStyle = '#3a4350'; cx.lineWidth = 2;
+    cx.fillRect(bx - sz*0.9, sy, sz*1.8, ground - sy); cx.strokeRect(bx - sz*0.9, sy, sz*1.8, ground - sy);
+    cx.fillRect(bx - sz*2.2, ground - sz*0.7, sz*4.4, sz*0.7); cx.strokeRect(bx - sz*2.2, ground - sz*0.7, sz*4.4, sz*0.7);
+
+    var st = pose(), a1 = st.p.a1, a2 = st.p.a2;
+    var ex = bx + L*Math.cos(a1), ey = sy + L*Math.sin(a1);
+    var wx = ex + L*Math.cos(a1 + a2), wy = ey + L*Math.sin(a1 + a2);
+    cx.lineCap = 'round'; cx.lineJoin = 'round';
+    cx.strokeStyle = ARM; cx.lineWidth = sz*0.8;
+    cx.beginPath(); cx.moveTo(bx, sy); cx.lineTo(ex, ey); cx.lineTo(wx, wy); cx.stroke();
+    cx.strokeStyle = '#6b727c'; cx.lineWidth = Math.max(2, sz*0.14);
+    cx.beginPath(); cx.moveTo(bx, sy); cx.lineTo(ex, ey); cx.lineTo(wx, wy); cx.stroke();
+    cx.lineCap = 'butt';
+    dot(bx, sy, sz*0.62); dot(ex, ey, sz*0.5); dot(wx, wy, sz*0.38);
+
+    var ty = wy + gh;
+    if (held) sq(wx, ty + s/2, held.c);
+    var gw = s*1.05 + st.g*s*0.5;
+    cx.fillStyle = ARM; cx.fillRect(wx - s*0.4, wy, s*0.8, gh*0.5);
+    cx.strokeStyle = '#cfd3d9'; cx.lineWidth = 3; cx.lineCap = 'round';
+    line(wx - gw/2, wy + gh*0.5, wx - gw/2, ty + s*0.55);
+    line(wx + gw/2, wy + gh*0.5, wx + gw/2, ty + s*0.55);
+    line(wx - gw/2, wy + gh*0.5, wx + gw/2, wy + gh*0.5);
+    cx.lineCap = 'butt';
+  }
+
+  function still(){ for (var n = 0; n < 300; n++) update(0.05); draw(); }
+  var last = 0;
+  function loop(t){ var dt = Math.min((t - last)/1000 || 0, 0.05); last = t; update(dt); draw(); requestAnimationFrame(loop); }
+  layout();
+  if (reduce) still(); else requestAnimationFrame(loop);
+  var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){ layout(); if (reduce) still(); }, 150); });
+})();
+</script>
+<footer class="copyright">
+  <p>版權所有 © 2026 DavidDaDa，保留所有權利。</p>
+</footer>
+</body>
+</html>

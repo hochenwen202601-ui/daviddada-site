@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="富士電機 MONITOUCH V10 人機介面介紹：處理速度提升、規格重點、V9 換機相容性與適用場合。">
+<link rel="canonical" href="https://daviddada.vercel.app/fuji.html">
+<title>富士電機 MONITOUCH V10 | 大衛工控資訊站</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.trend{fill:none;stroke:#e5483d;stroke-width:3;stroke-linejoin:round;stroke-dasharray:640;animation:draw 5s infinite linear}
+@keyframes draw{0%{stroke-dashoffset:640}70%,100%{stroke-dashoffset:0}}
+.g{transform-box:fill-box;transform-origin:left;animation:gauge 3.6s infinite ease-in-out}
+.g2{animation-delay:-1.2s}.g3{animation-delay:-2.4s}
+@keyframes gauge{0%,100%{transform:scaleX(.35)}50%{transform:scaleX(.9)}}
+.btn{fill:#1b2028;stroke:#3a4350}
+.press{animation:press 5s infinite}
+@keyframes press{0%,74%{fill:#1b2028}80%,90%{fill:#e5483d}96%,100%{fill:#1b2028}}
+.ripple{fill:none;stroke:#e5483d;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;animation:ripple 5s infinite}
+@keyframes ripple{0%,76%{opacity:0;transform:scale(.3)}80%{opacity:.9}92%,100%{opacity:0;transform:scale(1.8)}}
+</style>
+</head>
+<body class="fuji sub">
+<div class="wrap">
+  <nav class="nav">
+    <a href="index.html">首頁</a>
+    <a href="turck.html">TURCK</a>
+    <a href="fuji.html" aria-current="page">富士電機</a>
+      <a href="modbus.html">Modbus 模擬器</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1>MONITOUCH<br>V10</h1>
+      <p class="lead">富士電機的新一代高速人機介面。圍繞畫面繪製、操作、通訊、啟動、傳輸與自訂程式這六件事提速，目標是操作時不必再等。</p>
+    </div>
+    <svg viewBox="0 0 560 360" role="img" aria-label="人機介面面板動畫：趨勢曲線逐步繪出，按鈕被點按">
+      <rect x="20" y="20" width="520" height="320" rx="22" fill="#181c22" stroke="#3a4350" stroke-width="2"/>
+      <rect x="50" y="50" width="460" height="260" rx="8" fill="#0b0e12"/>
+      <rect x="70" y="68" width="150" height="8" rx="2" fill="#2b323c"/><rect class="g" x="70" y="68" width="150" height="8" rx="2" fill="#e5483d"/>
+      <rect x="70" y="88" width="150" height="8" rx="2" fill="#2b323c"/><rect class="g g2" x="70" y="88" width="150" height="8" rx="2" fill="#e5483d"/>
+      <rect x="70" y="108" width="150" height="8" rx="2" fill="#2b323c"/><rect class="g g3" x="70" y="108" width="150" height="8" rx="2" fill="#e5483d"/>
+      <path d="M70 140H490M70 190H490M70 240H490" stroke="#1f252d"/>
+      <path class="trend" d="M70 230L130 205L190 218L250 160L310 178L370 128L430 146L490 100"/>
+      <rect class="btn" x="70" y="258" width="90" height="34" rx="6"/>
+      <rect class="btn" x="172" y="258" width="90" height="34" rx="6"/>
+      <rect class="btn press" x="274" y="258" width="90" height="34" rx="6"/>
+      <circle class="ripple" cx="319" cy="275" r="26"/>
+    </svg>
+  </div>
+
+  <section>
+    <h2>速度，原廠公布的倍率</h2>
+    <p class="note" style="margin-top:6px">以前一代為基準 1，條長代表倍率。這是原廠說明的約略數字，實際依畫面內容與使用條件而異。</p>
+    <div class="bars">
+      <div class="bar"><span class="t">通訊</span><div class="tr"><i class="base" style="--w:20%"></i><i class="v" style="--w:100%"></i></div><span class="x">約 5 倍</span></div>
+      <div class="bar"><span class="t">啟動</span><div class="tr"><i class="base" style="--w:20%"></i><i class="v" style="--w:60%"></i></div><span class="x">約 3 倍</span></div>
+      <div class="bar"><span class="t">畫面繪製</span><div class="tr"><i class="base" style="--w:20%"></i><i class="v" style="--w:60%"></i></div><span class="x">約 3 倍</span></div>
+      <div class="bar"><span class="t">操作回應</span><div class="tr"><i class="base" style="--w:20%"></i><i class="v" style="--w:30%"></i></div><span class="x">約 1.5 倍</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>規格重點</h2>
+    <div class="facts">
+      <div><b>處理器</b><span>四核心 CPU，搭配 eMMC 儲存，縮短啟動與畫面傳輸時間</span></div>
+      <div><b>尺寸</b><span>8.4 吋到 15 吋</span></div>
+      <div><b>介面</b><span>Gigabit 乙太網路 1 埠、序列埠 3 組、USB 3.0 Type-A 與 mini-B、SD 卡槽、音訊輸出</span></div>
+      <div><b>網路功能</b><span>Web Server、VPN、E-mail、QR 碼產生</span></div>
+      <div><b>10.4 吋 V1010</b><span>前面板 IP66，尺寸 303.8 × 231.0 × 53.8 mm，使用溫度 0 到 50 °C，電源依機型為 100–240 V AC 或 24 V DC</span></div>
+      <div><b>船舶版</b><span>通過 NK、LR、ABS、DNV 認證，128 階調光，日夜都清楚</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>從 V9 換過來</h2>
+    <div class="rows">
+      <div class="row"><b>硬體相容</b><span>面板開孔尺寸相容，特殊機型的規格不變。V9 的通訊單元（CUR 系列）可以繼續使用。</span></div>
+      <div class="row"><b>軟體相容</b><span>V9 的畫面資料可以轉換給 V10 使用，不必從頭重做。</span></div>
+      <div class="row"><b>先在電腦上測</b><span>用 V-SFT 組態軟體的模擬功能，V10 與 V9 的畫面可以在電腦上測試，不必先接上 HMI 或 PLC。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>適用場合</h2>
+    <p class="lead" style="margin-top:10px">成型機、組裝機、包裝機、沖壓機、迴焊爐、半導體製膜設備、充填機，以及淨水與污水處理廠。畫面多、資料量大的設備，最能感受到速度差異。</p>
+  </section>
+
+  <section>
+    <h2>在台灣</h2>
+    <p class="lead" style="margin-top:10px">展誼國際代理富士電機／HAKKO 的人機介面，並提供技術支援與客製畫面程式撰寫。V10 的機種與供貨情形，請洽展誼。</p>
+    <p class="note"><a href="http://www.jachyi.com/" target="_blank" rel="noopener">www.jachyi.com</a></p>
+  </section>
+</div>
+<footer class="copyright">
+  <p>版權所有 © 2026 DavidDaDa，保留所有權利。</p>
+</footer>
+</body>
+</html>
