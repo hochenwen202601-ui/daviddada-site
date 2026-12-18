@@ -17,6 +17,7 @@ ALLOWED_ORIGINS = {
     "http://127.0.0.1:8502",
     "http://localhost:8502",
 }
+ALLOWED_HOSTS = {"127.0.0.1:8502", "localhost:8502"}
 FC = {"coil": 1, "discrete": 2, "holding": 3, "input": 4}
 EXC = {1: "非法功能碼", 2: "非法資料位址", 3: "非法資料值", 4: "從站裝置故障"}
 
@@ -86,6 +87,20 @@ class Handler(BaseHTTPRequestHandler):
             return True
         return False
 
+    def _origin_allowed(self, require_origin=False):
+        """伺服器端強制檢查 Host 與 Origin，不只靠 CORS 標頭。
+
+        POST（讀寫裝置）必須帶白名單內的 Origin；其他網站送來的
+        請求（包含表單式的簡單請求）一律拒絕。換自訂網域時，
+        記得把新網域的 Origin 加進 ALLOWED_ORIGINS。
+        """
+        if self.headers.get("Host", "") not in ALLOWED_HOSTS:
+            return False
+        origin = self.headers.get("Origin", "")
+        if not origin:
+            return not require_origin
+        return origin in ALLOWED_ORIGINS
+
     def _send(self, code, obj):
         data = json.dumps(obj, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
@@ -100,17 +115,27 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
 
     def do_GET(self):
+        if not self._origin_allowed():
+            return self._send(403, {"ok": False, "error": "來源不允許"})
         self._send(200, {"ok": True, "bridge": "modbus-tcp"})
 
     def do_POST(self):
+        if not self._origin_allowed(require_origin=True):
+            return self._send(403, {"ok": False, "error": "來源不允許"})
         if self.path != "/api/op":
             return self._send(404, {"ok": False, "error": "找不到路徑"})
+        if "application/json" not in self.headers.get("Content-Type", ""):
+            return self._send(415, {"ok": False, "error": "需要 application/json"})
         try:
             req = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
             host, port = str(req["host"]).strip(), int(req.get("port", 502))
             unit, area, addr = int(req.get("unit", 1)), req["area"], int(req["addr"])
             if area not in FC:
                 raise ModbusError("區域代號錯誤")
+            if not 1 <= port <= 65535:
+                raise ModbusError("埠號需在 1 到 65535 之間")
+            if not 0 <= unit <= 247:
+                raise ModbusError("Unit ID 需在 0 到 247 之間")
             if not 0 <= addr <= 65535:
                 raise ModbusError("位址需在 0 到 65535 之間")
             if req["op"] == "read":
@@ -118,12 +143,20 @@ class Handler(BaseHTTPRequestHandler):
                 limit = 2000 if area in ("coil", "discrete") else 125
                 if not 1 <= count <= limit:
                     raise ModbusError(f"數量需在 1 到 {limit} 之間")
+                if addr + count > 65536:
+                    raise ModbusError("起始位址加數量超出範圍")
                 data = read_values(host, port, unit, area, addr, count)
                 return self._send(200, {"ok": True, "data": data})
             if req["op"] == "write":
                 values = [int(v) for v in req["values"]]
                 if not 1 <= len(values) <= 123:
                     raise ModbusError("一次寫入 1 到 123 筆")
+                if addr + len(values) > 65536:
+                    raise ModbusError("起始位址加數量超出範圍")
+                if area == "coil" and any(v not in (0, 1) for v in values):
+                    raise ModbusError("線圈寫入值需為 0 或 1")
+                if area == "holding" and any(not 0 <= v <= 65535 for v in values):
+                    raise ModbusError("暫存器寫入值需在 0 到 65535 之間")
                 write_values(host, port, unit, area, addr, values)
                 return self._send(200, {"ok": True})
             raise ModbusError("不支援的操作")
