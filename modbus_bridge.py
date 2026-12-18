@@ -13,6 +13,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 LISTEN = ("127.0.0.1", 8502)
 ALLOWED_ORIGINS = {
+    "https://daviddada.jachyi.com",
     "https://daviddada.vercel.app",
     "http://127.0.0.1:8502",
     "http://localhost:8502",
