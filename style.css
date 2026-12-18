@@ -11,7 +11,17 @@ body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,san
 a{color:inherit}
 .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px 48px;flex:1;display:flex;flex-direction:column}
 
-.nav{display:flex;gap:28px;padding:22px 0;font-size:15px;border-bottom:1px solid var(--rail)}
+.nav{display:flex;gap:28px;padding:22px 0;font-size:15px;border-bottom:1px solid var(--rail);position:relative;z-index:50}
+.navitem{position:relative;display:flex;align-items:center;gap:2px}
+.subbtn{background:none;border:0;color:var(--sub);font-size:11px;cursor:pointer;padding:6px 2px;line-height:1}
+.subbtn:hover{color:var(--ink)}
+.submenu{position:absolute;top:calc(100% + 10px);left:-12px;min-width:260px;background:var(--panel);border:1px solid var(--rail);border-radius:10px;padding:8px;box-shadow:0 14px 34px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s,transform .16s,visibility .16s}
+.submenu::before{content:"";position:absolute;top:-12px;left:0;right:0;height:12px}
+.navitem:hover .submenu,.navitem:focus-within .submenu,.navitem.open .submenu{opacity:1;visibility:visible;transform:none}
+.submenu a{display:block;padding:10px 12px;border:0;border-radius:7px;color:var(--ink)}
+.submenu a:hover{background:rgba(255,255,255,.06);color:var(--acc)}
+.submenu a small{display:block;color:var(--sub);font-size:.82rem;margin-top:1px}
+.submenu .subhead{padding:6px 12px 2px;color:var(--sub);font-size:.78rem;letter-spacing:.08em}
 .nav a{text-decoration:none;color:var(--sub);padding:4px 0;border-bottom:2px solid transparent}
 .nav a:hover{color:var(--ink)}
 .nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--acc)}
