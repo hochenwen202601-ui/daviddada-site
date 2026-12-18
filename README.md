@@ -39,3 +39,5 @@ python3 -m http.server 8000
 | `fatek-b1.html` | 永宏 B1／B1z／HB1 系列 PLC 全產品 |
 
 - 永宏 HMI：`fatek-p5.html`（P5 HMI 系列）、`fatek-zenit.html`（ZENIT 品牌與方案）
+
+- Pro-face：`proface.html` 總覽，進階／基礎／入門三分類與 13 個系列頁（`proface-*.html`）

@@ -6,6 +6,7 @@
 body.turck{--acc:#f2c230}
 body.fuji{--acc:#e5483d}
 body.fatek{--acc:#3fae6a}
+body.proface{--acc:#4da3e8}
 *,*::before,*::after{box-sizing:inherit}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;line-height:1.7}
