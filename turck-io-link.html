@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="IO-Link 知識介紹：IEC 61131-9 點對點感測器通訊、主站與裝置、SIO 模式、COM1／COM2／COM3、IODD、參數備份與診斷，以及 TURCK TBEN-S2-4IOL 主站應用。">
+<link rel="canonical" href="https://daviddada.jachyi.com/turck-io-link.html">
+<title>IO-Link 是什麼 | TURCK 圖爾克 | 大衛工控資訊站</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.crumb{margin-top:26px;color:var(--sub);font-size:.92rem}
+.crumb a{text-decoration:none}
+.crumb a:hover{color:var(--acc)}
+.crumb .sep{margin:0 8px;color:var(--rail)}
+.tree{margin-top:18px;border:1px solid var(--rail);border-radius:10px;padding:18px 20px;background:var(--panel);font-size:.98rem;line-height:2}
+.tree a{text-decoration:none}
+.tree a:hover{color:var(--acc)}
+.tree .lv1{padding-left:22px}
+.tree .lv2{padding-left:44px}
+.tree .here{color:var(--acc);font-weight:700}
+.diagram{margin-top:34px;border:1px solid var(--rail);border-radius:12px;background:var(--panel);padding:22px}
+.diagram svg{width:100%;height:auto;display:block}
+</style>
+</head>
+<body class="turck sub">
+<div class="wrap">
+  <nav class="nav">
+    <a href="index.html">首頁</a>
+    <div class="navitem">
+      <a href="turck.html" aria-current="page">TURCK</a><button class="subbtn" type="button" aria-label="展開 TURCK 產品選單" aria-expanded="false">▾</button>
+      <div class="submenu">
+        <div class="subhead">TURCK 產品</div>
+        <a href="turck.html">TURCK 總覽<small>產品線與 HMI 人機介面</small></a>
+        <a href="turck-io-link.html">IO-Link 知識<small>感測器通訊技術介紹</small></a>
+        <a href="turck-tben-s2-4iol.html">TBEN-S2-4IOL<small>IO-Link 主站模組</small></a>
+      </div>
+    </div>
+    <a href="fuji.html">富士電機</a>
+  </nav>
+
+  <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="turck.html">TURCK 圖爾克</a><span class="sep">›</span>IO-Link 知識</p>
+
+  <h1>IO-Link</h1>
+  <p class="lead">讓感測器不只回報「有」或「沒有」，還能把量測值、參數與診斷一起送回控制系統的通訊技術。傳統開關訊號只有 1 bit，IO-Link 用同一條三芯感測器線，把最後一公尺的現場訊號數位化。</p>
+
+  <div class="diagram">
+    <svg viewBox="0 0 960 250" role="img" aria-label="IO-Link 系統架構圖：PLC 經乙太網路連到 IO-Link 主站，主站每個埠點對點連接一台感測器或致動器">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f2c230"/></marker></defs>
+      <rect x="20" y="85" width="170" height="80" rx="10" fill="#101317" stroke="#3a4350"/>
+      <text x="105" y="120" text-anchor="middle" fill="#e8e5de" font-size="22" font-weight="700">PLC</text>
+      <text x="105" y="146" text-anchor="middle" fill="#8a919b" font-size="14">控制系統</text>
+      <path d="M196 125H330" stroke="#f2c230" stroke-width="3" marker-end="url(#ar)" marker-start="url(#ar)"/>
+      <text x="263" y="108" text-anchor="middle" fill="#8a919b" font-size="14">PROFINET／EtherNet/IP</text>
+      <text x="263" y="150" text-anchor="middle" fill="#8a919b" font-size="14">Modbus TCP 等</text>
+      <rect x="340" y="70" width="220" height="110" rx="10" fill="#101317" stroke="#f2c230" stroke-width="2"/>
+      <text x="450" y="112" text-anchor="middle" fill="#e8e5de" font-size="21" font-weight="700">IO-Link 主站</text>
+      <text x="450" y="140" text-anchor="middle" fill="#8a919b" font-size="14">例如 TBEN-S2-4IOL</text>
+      <g stroke="#f2c230" stroke-width="2.5">
+        <path d="M566 92H700" marker-end="url(#ar)" marker-start="url(#ar)"/>
+        <path d="M566 125H700" marker-end="url(#ar)" marker-start="url(#ar)"/>
+        <path d="M566 158H700" marker-end="url(#ar)" marker-start="url(#ar)"/>
+      </g>
+      <text x="633" y="80" text-anchor="middle" fill="#8a919b" font-size="13">點對點三芯線</text>
+      <g fill="#101317" stroke="#3a4350">
+        <rect x="710" y="58" width="225" height="48" rx="9"/>
+        <rect x="710" y="116" width="225" height="48" rx="9"/>
+        <rect x="710" y="174" width="225" height="48" rx="9"/>
+      </g>
+      <g fill="#e8e5de" font-size="17" text-anchor="middle">
+        <text x="822" y="88">感測器（壓力／距離）</text>
+        <text x="822" y="146">RFID／辨識裝置</text>
+        <text x="822" y="204">閥／指示燈／I/O Hub</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="facts">
+    <div><b>國際標準</b><span>IEC 61131-9，正式名稱 SDCI，與廠牌無關</span></div>
+    <div><b>連接方式</b><span>點對點：主站一個埠接一台裝置，不是現場匯流排</span></div>
+    <div><b>配線</b><span>標準三芯或五芯非遮蔽線，最長 20 公尺</span></div>
+    <div><b>傳輸速度</b><span>COM1 4.8、COM2 38.4、COM3 230.4 kbit/s</span></div>
+  </div>
+
+  <section>
+    <h2>IO-Link 是什麼</h2>
+    <div class="rows">
+      <div class="row"><b>不是另一種現場匯流排</b><span>IO-Link 是主站與單一感測器／致動器之間的點對點連線，沒有位址設定、不用共用匯流排。主站再用 PROFINET、EtherNet/IP、Modbus TCP 等既有網路把資料送給 PLC，所以換 PLC 廠牌不必換感測器。</span></div>
+      <div class="row"><b>三個組成</b><span>主站（Master）負責與每台裝置通訊並轉送到控制網路；裝置（Device）是感測器、閥、RFID、指示燈或 I/O Hub；中間是標準感測器線。I/O Hub 可把多個一般開關訊號集中到一個 IO-Link 埠。</span></div>
+      <div class="row"><b>雙向通訊</b><span>不只裝置往上送量測值，PLC 也能往下寫參數，例如改感測器的動作點、濾波時間、輸出模式，不必爬到機台旁按按鈕或轉旋鈕。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>傳送的三種資料</h2>
+    <div class="rows">
+      <div class="row"><b>製程資料</b><span>每個通訊週期固定交換的即時資料，例如距離、壓力、溫度量測值與開關狀態，每方向最多 32 bytes。PLC 程式直接讀這些值，不必再用類比輸入卡換算。</span></div>
+      <div class="row"><b>參數資料</b><span>需要時才讀寫的設定與身分資訊：動作點、延遲、裝置名稱、序號、應用標籤等。每個參數有固定的 Index 編號，工具軟體依 IODD 顯示成看得懂的欄位。</span></div>
+      <div class="row"><b>事件與診斷</b><span>裝置主動回報異常，例如訊號太弱、溫度過高、短路、感測面髒污。維修人員在 PLC 或 HMI 就能看到是哪一台、什麼問題，不必逐台量測。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>關鍵名詞</h2>
+    <div class="rows">
+      <div class="row"><b>SIO 模式</b><span>IO-Link 裝置開機先像一般開關感測器一樣動作（Standard I/O），接一般 PLC 輸入也能用；主站送出喚醒訊號後，才切換成 IO-Link 通訊模式。同一顆感測器可先當普通開關用，之後再升級接主站。</span></div>
+      <div class="row"><b>COM1／COM2／COM3</b><span>三種傳輸速度：4.8、38.4、230.4 kbit/s。每台裝置支援其中一種，主站自動偵測。COM3 週期最快可到約 0.4 ms 等級，實際週期由裝置的製程資料量決定。</span></div>
+      <div class="row"><b>IODD</b><span>IO Device Description，裝置廠商提供的 XML 描述檔，記載參數、製程資料格式、單位與診斷文字。設定工具讀入 IODD 後，就能用名稱和單位顯示，不必查手冊對照位元組。</span></div>
+      <div class="row"><b>參數備份（Data Storage）</b><span>IO-Link 1.1 主站可保存裝置參數。感測器故障換新時，主站自動把原參數寫回新裝置，換完即可運轉，不必重新教點與設定，大幅縮短停機時間。</span></div>
+      <div class="row"><b>埠等級 Class A／B</b><span>Class A 埠提供一組 24 V 電源與通訊；Class B 多一組輔助電源，給耗電較大的裝置（例如閥或大功率感測器）使用。選主站與裝置時要確認等級相符。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>和傳統訊號的差別</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>項目</th><th>傳統數位／類比訊號</th><th>IO-Link</th></tr></thead>
+        <tbody>
+          <tr><td>取得資料</td><td>開關狀態，或類比電流換算值</td><td>實際量測值＋狀態＋診斷</td></tr>
+          <tr><td>參數調整</td><td>到現場按按鈕、轉旋鈕</td><td>由 PLC／工具軟體遠端讀寫</td></tr>
+          <tr><td>故障判斷</td><td>只知道沒訊號，逐段量測</td><td>裝置回報異常原因與位置</td></tr>
+          <tr><td>更換裝置</td><td>重新設定、教點</td><td>主站自動回復參數</td></tr>
+          <tr><td>配線</td><td>數位、類比各拉各的線</td><td>標準三芯線，數位傳輸不受類比干擾</td></tr>
+          <tr><td>換產品規格</td><td>可能要改配線與輸入卡</td><td>同埠換裝置，改設定即可</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>常見應用</h2>
+    <div class="rows">
+      <div class="row"><b>智慧感測</b><span>壓力、流量、溫度、距離、液位感測器直接回報數值，PLC 可做趨勢監控與預警，而不只是上限／下限開關。</span></div>
+      <div class="row"><b>產線換線</b><span>不同產品需要不同感測參數時，PLC 依配方自動下載參數，換線不必逐台重新教點。</span></div>
+      <div class="row"><b>預防保養</b><span>訊號強度、裝置溫度、動作次數等診斷資料可提前發現髒污、磨耗與偏移，在停機前安排更換。</span></div>
+      <div class="row"><b>辨識與追溯</b><span>RFID 讀寫頭經 IO-Link 把標籤資料送回 PLC，用於工件辨識、站別追蹤與防呆。</span></div>
+      <div class="row"><b>分散式 I/O</b><span>主站裝在機台現場，感測器就近接線，一條乙太網路回控制箱；一般開關訊號可再經 I/O Hub 集中，減少端子與配線。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>導入前檢查清單</h2>
+    <div class="rows">
+      <div class="row"><b>主站協定</b><span>確認主站支援現場 PLC 的網路（PROFINET、EtherNet/IP、Modbus TCP 等），以及需要的埠數與埠等級。</span></div>
+      <div class="row"><b>裝置版本</b><span>主站與裝置都用 IO-Link 1.1，才能用參數備份自動回復；確認裝置的 IODD 檔案可取得。</span></div>
+      <div class="row"><b>距離與配線</b><span>主站到裝置最長 20 公尺，用標準三芯／五芯線即可；規劃主站位置時把距離算進去。</span></div>
+      <div class="row"><b>資料對應</b><span>先規劃每台裝置的製程資料在 PLC 的對應位址與標籤命名，之後維護與擴充會輕鬆很多。</span></div>
+    </div>
+    <p class="note">內容整理自 IO-Link 標準與 TURCK 技術資料，實際規格以裝置資料表與 IODD 為準。</p>
+  </section>
+
+  <section>
+    <h2>TURCK 的 IO-Link 主站</h2>
+    <div class="rows">
+      <a class="row" href="turck-tben-s2-4iol.html"><b>TBEN-S2-4IOL</b><span>緊湊型多協定 IO-Link 主站：4 個 IO-Link 通道加 4 個數位 PNP 通道，IP65／IP67／IP69K，可直接裝在機台現場。點此看產品介紹與繁體中文說明下載。</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>網站樹狀分支</h2>
+    <div class="tree">
+      <div><a href="index.html">首頁</a></div>
+      <div class="lv1">└ <a href="turck.html">TURCK 圖爾克</a></div>
+      <div class="lv2">├ <span class="here">IO-Link 知識（本頁）</span></div>
+      <div class="lv2">└ <a href="turck-tben-s2-4iol.html">TBEN-S2-4IOL IO-Link 主站模組</a></div>
+      <div class="lv1">└ <a href="fuji.html">富士電機 MONITOUCH V10</a></div>
+    </div>
+  </section>
+</div>
+<footer class="copyright">
+  <p>版權所有 © 2026 DavidDaDa，保留所有權利。產品名稱與商標屬原廠所有。</p>
+</footer>
+<script>
+document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
+</script>
+</body>
+</html>

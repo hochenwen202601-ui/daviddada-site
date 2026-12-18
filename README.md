@@ -9,6 +9,7 @@
 | --- | --- |
 | `index.html` | 首頁 |
 | `turck.html` | TURCK 圖爾克產品線與 HMI 人機介面 |
+| `turck-io-link.html` | IO-Link 知識介紹（TURCK 分支頁） |
 | `turck-tben-s2-4iol.html` | TURCK TBEN-S2-4IOL IO-Link 主站模組（TURCK 分支頁） |
 | `fuji.html` | 富士電機 MONITOUCH V10 人機介面 |
 | `style.css` | 全站共用樣式 |
