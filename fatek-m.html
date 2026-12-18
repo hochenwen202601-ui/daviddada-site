@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="永宏 M 系列 PLC：硬核架構 0.8 奈秒、24 軸運動控制，ME／MS／MU／MA／MQ 全 CPU 型號與數位、類比、溫度、通訊擴充模組規格。">
+<link rel="canonical" href="https://daviddada.jachyi.com/fatek-m.html">
+<title>永宏電機 M 系列 PLC 全產品 | 大衛工控資訊站</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.crumb{margin-top:26px;color:var(--sub);font-size:.92rem}
+.crumb a{text-decoration:none}.crumb a:hover{color:var(--acc)}
+.crumb .sep{margin:0 8px;color:var(--rail)}
+.tree{margin-top:18px;border:1px solid var(--rail);border-radius:10px;padding:18px 20px;background:var(--panel);font-size:.98rem;line-height:2}
+.tree a{text-decoration:none}.tree a:hover{color:var(--acc)}
+.tree .lv1{padding-left:22px}.tree .lv2{padding-left:44px}
+.tree .here{color:var(--acc);font-weight:700}
+
+.thumb{display:block;background:#fff;border-radius:8px;padding:4px;margin-bottom:6px;cursor:zoom-in}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:24px}
+.lightbox.open{display:flex}
+.lightbox figure{text-align:center;max-width:min(92vw,760px)}
+.lightbox img{width:100%;height:auto;background:#fff;border-radius:12px;padding:16px}
+.lightbox figcaption{color:#fff;margin-top:14px;font-size:1.05rem}
+</style>
+</head>
+<body class="fuji sub">
+<div class="wrap">
+  <nav class="nav">
+    <a href="index.html">首頁</a>
+    <div class="navitem">
+      <a href="turck.html">TURCK</a><button class="subbtn" type="button" aria-label="展開 TURCK 產品選單" aria-expanded="false">▾</button>
+      <div class="submenu">
+        <div class="subhead">TURCK 產品</div>
+        <a href="turck.html">TURCK 總覽<small>產品線與 HMI 人機介面</small></a>
+        <a href="turck-io-link.html">IO-Link 知識<small>感測器通訊技術介紹</small></a>
+        <a href="turck-tben-s2-4iol.html">TBEN-S2-4IOL<small>IO-Link 主站模組</small></a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a href="fuji.html" aria-current="page">富士電機</a><button class="subbtn" type="button" aria-label="展開富士電機產品選單" aria-expanded="false">▾</button>
+      <div class="submenu">
+        <div class="subhead">富士電機產品</div>
+        <a href="fuji.html">富士電機總覽<small>MONITOUCH 人機介面</small></a>
+        <a href="fuji-v10.html">V10 系列<small>全產品介紹</small></a>
+        <a href="fuji-v9.html">V9 系列<small>全產品介紹</small></a>
+        <a href="fuji-ts.html">TS 系列<small>TECHNOSHOT 全產品</small></a>
+        <a href="fuji-ts4000.html">TS4000 系列<small>全產品介紹</small></a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a href="fatek.html">永宏電機</a><button class="subbtn" type="button" aria-label="展開永宏電機產品選單" aria-expanded="false">▾</button>
+      <div class="submenu">
+        <div class="subhead">永宏 PLC 系列</div>
+        <a href="fatek.html">永宏電機總覽<small>PLC 三大系列</small></a>
+        <a href="fatek-m.html">M 系列 PLC<small>硬核架構運動控制</small></a>
+        <a href="fatek-fbs.html">FBs 系列 PLC<small>旗艦型微型 PLC</small></a>
+        <a href="fatek-b1.html">B1／B1z／HB1 系列<small>高品質經濟型 PLC</small></a>
+      </div>
+    </div>
+  </nav>
+
+  <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fatek.html">永宏電機</a><span class="sep">›</span>M 系列 PLC</p>
+
+  <h1>M 系列 PLC</h1>
+  <p class="lead">永宏獨家硬核（Hard PLC）架構，專為自動化控制設計的高效能硬體，指令處理速度達 0.8 奈秒。運動控制與邏輯程序各有獨立晶片運作，互不影響掃描週期。</p>
+  <div class="facts">
+    <div><b>指令速度</b><span>0.8 奈秒（LD），中斷延遲約 3 微秒</span></div>
+    <div><b>運動控制</b><span>最多 24 軸同動：16 軸 EtherCAT＋8 軸脈衝（200 kHz）</span></div>
+    <div><b>本地 I/O</b><span>最高數位 2048 點、類比 256 點；擴充最多 64 台模組</span></div>
+    <div><b>通訊</b><span>乙太網路（Modbus TCP、MQTT）、RS-485 ×2、USB Type-C</span></div>
+  </div>
+  <section><h2>系列特點</h2><div class="rows">
+      <div class="row"><b>免運動模組</b><span>直線／圓弧／螺旋補間、電子齒輪／電子凸輪（追飛剪）、同步軸、S 曲線加減速、中斷定長／定角，全部內建。</span></div>
+      <div class="row"><b>程式語言</b><span>階梯圖 LD、結構化文字 ST、功能區塊 FB、步進階梯 STP、Motion Flow，軟體 UperLogic 免費。</span></div>
+      <div class="row"><b>五個子系列</b><span>ME 最高階（24 軸、EtherCAT、3D 補間）、MS 進階運動、MU 通用運動（內建 2 通道 12-bit 類比輸入）、MA 高功能、MQ 精選型（插件擴充，一台可插 2 片）。</span></div>
+  </div></section>
+  <section><h2>CPU 主機一覽</h2>
+    <p class="note">全型號內建 16 點輸入＋16 點輸出（型號尾碼 -1616，尾字為輸出型式）；程式記憶體 PLC 80 KB、運動程式依型號 370 KB～3 MB。軸數與 I/O 上限依型號遞減，逐型號請查原廠手冊。</p>
+    <div class="tablewrap"><table><thead><tr><th>子系列</th><th>型號</th><th>定位</th></tr></thead><tbody>
+      <tr><td>ME</td><td>ME3C6、ME2C5、ME2C4、ME2C3</td><td>最高階，24 軸、EtherCAT 16 軸、3D 補間</td></tr>
+      <tr><td>MS</td><td>MS3C6、MS2C5、MS2C4、MS2C3、MS1C2、MS1C1</td><td>進階運動，24～7 軸</td></tr>
+      <tr><td>MU</td><td>MU3C6、MU3C5、MU3C4、MU3C3、MU3C2、MU2C6、MU2C4</td><td>通用運動，內建類比輸入</td></tr>
+      <tr><td>MA</td><td>MA1I4、MA1N3、MA1N0</td><td>高功能型</td></tr>
+      <tr><td>MQ</td><td>MQ2M6、MQ2M3、MQ2M1、MQ2M0</td><td>精選型，Plug-in 插件擴充</td></tr>
+    </tbody></table></div></section>
+  <section><h2>擴充模組規格</h2><div class="rows">
+      <div class="row"><b>電源模組</b><span>MPA024-24（100～240 VAC 入、24 VDC 1 A 出）、MPA048-24（24 VDC 2 A 出）</span></div>
+      <div class="row"><b>數位模組</b><span>M16X（16 點輸入）；M16YT／M16YJ／M16YR（16 點電晶體 NPN／PNP／繼電器輸出）；M1616XYT／XYJ／XYR（16 入＋16 出）</span></div>
+      <div class="row"><b>類比輸入</b><span>M04AD（4 通道 14-bit）、M04ADS／M08ADS（4／8 通道高解析）、M04ADR（4 通道 18-bit）；±10 V、±20 mA 等訊號</span></div>
+      <div class="row"><b>類比輸出／混合</b><span>M04DA（4 通道）、M04DAR（4 通道 16-bit）、M0202AH（2 入＋2 出）</span></div>
+      <div class="row"><b>溫度模組</b><span>M04TC／M04TCR（4 通道熱電偶 K/J/T/E/R/B/N/S，精度 ±0.5%／±0.2%）、M04RTD（Pt100／Pt1000，±0.1%）、M0202TH（2 RTD＋2 熱電偶）</span></div>
+      <div class="row"><b>荷重元</b><span>M02LC（2 通道 24-bit）、M02LCR（高精度 ±0.01%）</span></div>
+      <div class="row"><b>高速通訊模組</b><span>MHCM22（RS232 ×2）、MHCM55（RS485 ×2）、MHCM25（RS232＋RS485），ME／MS／MA 專用、最多 6 台</span></div>
+      <div class="row"><b>MQ 插件</b><span>MB-CB2／CB5（RS232／RS485）、MB-4X（4 入）、MB-2HSC（高速計數）、MB-4YT／4YJ（4 出）、MB-2PSOT／2PSOJ（200 kHz 脈波輸出）、MB-2ADL／2DAL（類比入／出）、MB-RTC（萬年曆）</span></div>
+      <div class="row"><b>延伸與遠端</b><span>MRPWE-AC 中繼模組、MRGH／MRGT 分支頭尾、MC0EN 遠端 I/O 耦合器（Modbus TCP＋EtherNet/IP）、MRE 終端、MFM06 專用 Micro-SD</span></div>
+  </div><p class="note">資料整理自永宏電機官方網站與原廠手冊；逐型號官方照片無法確認對應者不放照片，外觀與供貨以原廠最新型錄為準。</p></section>
+  <section><h2>官方資料</h2><div class="rows">
+      <a class="row" href="https://www.fatek.com/zh-tw/product.php?act=category&amp;cid=1" target="_blank" rel="noopener"><b>M 系列官方頁</b><span>永宏電機 PLC 產品分類</span></a>
+  </div></section>
+  <section><h2>網站樹狀分支</h2><div class="tree">
+      <div><a href="index.html">首頁</a></div>
+      <div class="lv1">├ <a href="turck.html">TURCK 圖爾克</a></div>
+      <div class="lv1">├ <a href="fuji.html">富士電機</a></div>
+      <div class="lv1">└ <a href="fatek.html">永宏電機</a></div>
+      <div class="lv2">├ <span class="here">M 系列 PLC（本頁）</span></div>
+      <div class="lv2">├ <a href="fatek-fbs.html">FBs 系列 PLC</a></div>
+      <div class="lv2">└ <a href="fatek-b1.html">B1／B1z／HB1 系列</a></div>
+  </div></section>
+
+</div>
+<footer class="copyright">
+  <p>版權所有 © 2026 DavidDaDa，保留所有權利。產品名稱與商標屬原廠所有。</p>
+</footer>
+<script>
+document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
+</script>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="放大照片"><figure><img alt=""><figcaption></figcaption></figure></div>
+<script>
+var lb=document.getElementById('lightbox');
+document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('click',function(){lb.querySelector('img').src=t.src;lb.querySelector('img').alt=t.alt;lb.querySelector('figcaption').textContent=t.alt+'（點任意處關閉）';lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>

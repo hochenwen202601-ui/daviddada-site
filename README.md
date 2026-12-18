@@ -32,3 +32,8 @@ python3 -m http.server 8000
 與搜尋引擎驗證檔請勿刪除。
 
 版權所有 © 2026 DavidDaDa，保留所有權利。
+
+| `fatek.html` | 永宏電機總覽（PLC 三大系列） |
+| `fatek-m.html` | 永宏 M 系列 PLC 全產品 |
+| `fatek-fbs.html` | 永宏 FBs 系列 PLC 全產品 |
+| `fatek-b1.html` | 永宏 B1／B1z／HB1 系列 PLC 全產品 |
