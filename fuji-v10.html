@@ -15,6 +15,13 @@
 .tree a{text-decoration:none}.tree a:hover{color:var(--acc)}
 .tree .lv1{padding-left:22px}.tree .lv2{padding-left:44px}
 .tree .here{color:var(--acc);font-weight:700}
+
+.thumb{display:block;background:#fff;border-radius:8px;padding:4px;margin-bottom:6px;cursor:zoom-in}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:24px}
+.lightbox.open{display:flex}
+.lightbox figure{text-align:center;max-width:min(92vw,760px)}
+.lightbox img{width:100%;height:auto;background:#fff;border-radius:12px;padding:16px}
+.lightbox figcaption{color:#fff;margin-top:14px;font-size:1.05rem}
 </style>
 </head>
 <body class="fuji sub">
@@ -59,14 +66,14 @@
       <table>
         <thead><tr><th>機種</th><th>尺寸／解析度</th><th>電源</th><th>說明</th></tr></thead>
         <tbody>
-          <tr><td>V1008iSD</td><td>8.4 吋／800 × 600</td><td>24 V DC</td><td>最小尺寸，適合小型設備與控制箱門板</td></tr>
-          <tr><td>V1010iS／V1010iSD</td><td>10.4 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>主力尺寸，V9 的 V9100iS 後繼</td></tr>
-          <tr><td>V1012iS／V1012iSD</td><td>12.1 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>畫面資訊量大的產線監控</td></tr>
-          <tr><td>V1015iS／V1015iSD</td><td>15 吋／1024 × 768</td><td>100–240 V AC／24 V DC</td><td>最大尺寸，XGA 高解析度</td></tr>
+          <tr><td><img class="thumb" src="https://americas.fujielectric.com/wp-content/uploads/2023/05/V10-2MB.png" alt="MONITOUCH V10 8.4 吋 人機介面" style="width:58px" loading="lazy">V1008iSD</td><td>8.4 吋／800 × 600</td><td>24 V DC</td><td>最小尺寸，適合小型設備與控制箱門板</td></tr>
+          <tr><td><img class="thumb" src="https://americas.fujielectric.com/wp-content/uploads/2023/05/V10-2MB.png" alt="MONITOUCH V10 10.4 吋 人機介面" style="width:70px" loading="lazy">V1010iS／V1010iSD</td><td>10.4 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>主力尺寸，V9 的 V9100iS 後繼</td></tr>
+          <tr><td><img class="thumb" src="https://americas.fujielectric.com/wp-content/uploads/2023/05/V10-2MB.png" alt="MONITOUCH V10 12.1 吋 人機介面" style="width:82px" loading="lazy">V1012iS／V1012iSD</td><td>12.1 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>畫面資訊量大的產線監控</td></tr>
+          <tr><td><img class="thumb" src="https://americas.fujielectric.com/wp-content/uploads/2023/05/V10-2MB.png" alt="MONITOUCH V10 15 吋 人機介面" style="width:96px" loading="lazy">V1015iS／V1015iSD</td><td>15 吋／1024 × 768</td><td>100–240 V AC／24 V DC</td><td>最大尺寸，XGA 高解析度</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">以上為淺灰色外殼基本型。型號後綴代表規格變化，見下方型號讀法；實際供貨機種以原廠與代理商最新資料為準。</p>
+    <p class="note">照片為 V10 系列外觀，縮圖大小依螢幕尺寸比例縮放，點照片可放大。以上為淺灰色外殼基本型。型號後綴代表規格變化，見下方型號讀法；實際供貨機種以原廠與代理商最新資料為準。</p>
   </section>
 
   <section>
@@ -85,7 +92,7 @@
   <section>
     <h2>系列特點</h2>
     <div class="rows">
-      <div class="row"><b>六件事提速</b><span>原廠以畫面繪製、操作回應、通訊、啟動、資料傳輸、自訂程式六項提速為設計目標，通訊約達前代 5 倍、啟動與繪製約 3 倍（原廠說明值，依條件而異）。</span></div>
+      <div class="row"><b>六項效能全面提升</b><span>原廠把人機介面的六項基本效能全部提升：畫面繪製更快、觸控回應更快、與 PLC 通訊更快、開機啟動更快、畫面資料傳輸更快、自訂程式（巨集）執行更快，通訊約達前代 5 倍、啟動與繪製約 3 倍（原廠說明值，依條件而異）。</span></div>
       <div class="row"><b>網路功能</b><span>Web Server、VPN、E-mail 通知、QR 碼產生，可從辦公室或手機查看設備狀態。</span></div>
       <div class="row"><b>擴充單元</b><span>可加裝通訊擴充單元連接各種 PLC 與現場匯流排；V9 的 CUR 通訊單元可沿用（相容機種依型號確認）。</span></div>
       <div class="row"><b>前面板防護</b><span>前面板 IP66（加防水墊圈），使用溫度 0～50 °C。</span></div>
@@ -98,7 +105,7 @@
       <table>
         <thead><tr><th>V9 機種</th><th>V10 後繼</th><th>尺寸</th><th>開孔</th></tr></thead>
         <tbody>
-          <tr><td>V9080iSD（Standard）</td><td>V1008iSD</td><td>8.4 吋</td><td>相同</td></tr>
+          <tr><td>V9080iSD（Standard）</td><td><img class="thumb" src="https://americas.fujielectric.com/wp-content/uploads/2023/05/V10-2MB.png" alt="MONITOUCH V10 8.4 吋 人機介面" style="width:58px" loading="lazy">V1008iSD</td><td>8.4 吋</td><td>相同</td></tr>
           <tr><td>V9100iSD（Standard）</td><td>V1010iSD</td><td>10.4 吋</td><td>相同</td></tr>
           <tr><td>V9120iSD（Standard）</td><td>V1012iSD</td><td>12.1 吋</td><td>相同</td></tr>
           <tr><td>V9150iXD（Standard）</td><td>V1015iSD</td><td>15 吋</td><td>相同</td></tr>
@@ -135,6 +142,14 @@
 <script>
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
+</script>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="放大照片"><figure><img alt=""><figcaption></figcaption></figure></div>
+<script>
+var lb=document.getElementById('lightbox');
+document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('click',function(){lb.querySelector('img').src=t.src;lb.querySelector('img').alt=t.alt;lb.querySelector('figcaption').textContent=t.alt+'（點任意處關閉）';lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
 </script>
 </body>
 </html>
