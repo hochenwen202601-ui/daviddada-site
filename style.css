@@ -114,3 +114,21 @@ footer a{color:#fff}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{transition:none!important;animation:none!important}}
 @media(max-width:700px){main section{padding:26px 20px}}
+
+/* 對比修正：區塊不在 main 內的頁面一併適用 */
+section{background:#fff;color:#111;padding:36px 32px;margin-top:28px}
+section:nth-of-type(even){background:#ECF6FF}
+section h1,section h2,section h3,section p,section li,section td,section b,section span{color:#111}
+section .lead,section .note,section .row span{color:#525252}
+section a{color:#A81010}
+section a.row b{color:#111}
+section a.row:hover b{color:#A81010}
+.tree{background:transparent!important;border:0!important;border-radius:0!important;color:#111!important;padding:8px 0!important}
+.tree a{color:#111!important;text-decoration:none}
+.tree a:hover{color:#A81010!important}
+.tree .here{color:#A81010!important;font-weight:700}
+.facts b{color:#A81010}
+.bar .t,.bar .x{color:#111}
+.bar .x{color:#A81010}
+.copyright{color:#aeb9c6;border-top-color:rgba(255,255,255,.14)}
+@media(max-width:700px){section{padding:26px 20px}}
