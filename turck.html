@@ -30,7 +30,15 @@
         <a href="turck-tben-s2-4iol.html">TBEN-S2-4IOL<small>IO-Link 主站模組</small></a>
       </div>
     </div>
-    <a href="fuji.html">富士電機</a>
+    <div class="navitem">
+      <a href="fuji.html">富士電機</a><button class="subbtn" type="button" aria-label="展開富士電機產品選單" aria-expanded="false">▾</button>
+      <div class="submenu">
+        <div class="subhead">富士電機產品</div>
+        <a href="fuji.html">富士電機總覽<small>MONITOUCH 人機介面</small></a>
+        <a href="fuji-v10.html">V10 系列<small>全產品介紹</small></a>
+        <a href="fuji-v9.html">V9 系列<small>全產品介紹</small></a>
+      </div>
+    </div>
   </nav>
 
   <div class="hero">
@@ -100,5 +108,9 @@
 <footer class="copyright">
   <p>版權所有 © 2026 DavidDaDa，保留所有權利。</p>
 </footer>
+<script>
+document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
+</script>
 </body>
 </html>
