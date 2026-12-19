@@ -412,3 +412,5 @@
 - [TURCK 震動感測器](https://david.jachyi.com/turck-sensors-vibration.html)
 - [TURCK CMVT-QR20-IOLX3-H1141](https://david.jachyi.com/turck-cmvt-qr20-iolx3-h1141.html)
 - [常見問題](https://david.jachyi.com/faq.html)
+
+- [TURCK BC5-QF5.5-Y1X/S250](https://david.jachyi.com/turck-bc5-qf55.html)：超薄方形電容式感測器，NAMUR 防爆型
