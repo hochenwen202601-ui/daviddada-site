@@ -414,3 +414,5 @@
 - [常見問題](https://david.jachyi.com/faq.html)
 
 - [TURCK BC5-QF5.5-Y1X/S250](https://david.jachyi.com/turck-bc5-qf55.html)：超薄方形電容式感測器，NAMUR 防爆型
+
+- [TURCK BC10-QF5.5-AN6X2](https://david.jachyi.com/turck-bc10-qf55.html)：超薄方形電容式感測器，10 mm NPN
