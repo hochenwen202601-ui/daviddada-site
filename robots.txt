@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://daviddada.jachyi.com/sitemap.xml
+Sitemap: https://david.jachyi.com/sitemap.xml

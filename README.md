@@ -1,7 +1,7 @@
 # 大衛工控資訊站
 
 整理工業自動化產品資訊的靜態網站，部署於 Vercel：
-<https://daviddada.jachyi.com/>（備援：<https://daviddada.vercel.app/>）
+<https://david.jachyi.com/>（備援：<https://daviddada.vercel.app/>）
 
 ## 頁面
 
