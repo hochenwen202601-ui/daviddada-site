@@ -151,5 +151,5 @@
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 </script>
-<script src="images.js"></script><script src="images-turck.js"></script></body>
+<script defer src="images.js"></script><script defer src="images-turck.js"></script></body>
 </html>
