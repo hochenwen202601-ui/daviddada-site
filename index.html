@@ -40,17 +40,17 @@ body.home .wrap,body.home #faq,body.home .copyright{position:relative;z-index:1}
  background:linear-gradient(92deg,#fff 30%,#bcd6f2 70%,#d8b56f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .home-hero .lead{max-width:44em;font-size:clamp(1.02rem,2.6vw,1.2rem);color:#d6dde7}
 .home-rule{height:2px;margin:34px 0 0;background:linear-gradient(90deg,#d8b56f,rgba(216,181,111,0))}
-.site-search{margin-top:34px;position:relative;z-index:3}
-.site-search input{width:100%;box-sizing:border-box;padding:16px 20px;font-size:1.05rem;border-radius:12px;border:1px solid #39424f;background:rgba(255,255,255,.06);color:#fff;outline:none}
+.site-search{position:relative;z-index:5;margin-left:auto}.site-search input{width:150px}
+.site-search input{box-sizing:border-box;padding:7px 12px;font-size:.92rem;border-radius:12px;border:1px solid #39424f;background:rgba(255,255,255,.06);color:#fff;outline:none}
 .site-search input:focus{border-color:#d8b56f}
 .site-search input::placeholder{color:#c3cad4}
-#search-results{margin-top:10px;border:1px solid #2e3642;border-radius:12px;overflow:hidden;display:none;background:#141a22}
+#search-results{position:absolute;right:0;top:calc(100% + 8px);width:min(420px,86vw);margin-top:0;box-shadow:0 18px 40px rgba(0,0,0,.5);border:1px solid #2e3642;border-radius:12px;overflow:hidden;display:none;background:#141a22}
 #search-results a{display:block;padding:13px 18px;text-decoration:none;border-bottom:1px solid #232b36}
 #search-results a:last-child{border-bottom:none}
 #search-results a:hover{background:rgba(255,255,255,.05)}
 #search-results b{color:#fff;display:block}
 #search-results span{color:#c3cad4;font-size:.9rem}
-#search-count{color:#c3cad4;margin:10px 2px 0;font-size:.92rem}
+#search-count{position:absolute;right:0;top:calc(100% + 8px);color:#c3cad4;margin:0;font-size:.85rem;white-space:nowrap}
 .home-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:30px 0 6px}
 .home-stats div{border-top:1px solid #39424f;padding-top:14px}
 .home-stats b{display:block;font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.15;color:#fff;font-variant-numeric:tabular-nums}
@@ -191,6 +191,11 @@ body.home .wrap,body.home #faq,body.home .copyright{position:relative;z-index:1}
     </div>
     <a href="faq.html">常見問題</a>
     <a href="contact.html">聯絡我</a>
+    <div class="site-search">
+      <input id="site-search-input" type="search" placeholder="搜尋型號…" aria-label="搜尋產品">
+      <div id="search-results"></div>
+      <p id="search-count"></p>
+    </div>
   </nav>
 
   <div class="home-hero">
@@ -198,9 +203,6 @@ body.home .wrap,body.home #faq,body.home .copyright{position:relative;z-index:1}
     <h1>大衛工控資訊站</h1>
     <p class="lead">德國 TURCK 感測與連接技術、富士電機 MONITOUCH 人機介面、永宏電機 FATEK PLC 與 HMI、MOXA 工業交換器、Pro-face 人機介面、WAGO 端子台與 I/O 系統。</p>
     <div class="home-rule"></div>
-    <div class="site-search">
-      <input id="site-search-input" type="search" placeholder="搜尋產品型號或關鍵字，例如 BC10、EDS-405A、V10、震動" aria-label="搜尋產品">
-      <div id="search-results"></div>
       <p id="search-count"></p>
     </div>
     <div class="home-stats">
