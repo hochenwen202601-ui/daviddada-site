@@ -33,6 +33,7 @@ h1{margin:7vh 0 0;font-weight:900;line-height:1.06;letter-spacing:.02em;
   font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif;
   font-size:clamp(1.8rem,4.6vw,2.9rem)}
 .sub h1{margin-top:5vh}
+.hero h1{white-space:nowrap;font-size:clamp(2rem,7.5vw,3.4rem)}
 h2{margin:0 0 6px;font-size:1.35rem;font-weight:700;font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif}
 .lead{margin:24px 0 0;max-width:32em;color:var(--sub);font-size:clamp(1rem,2.6vw,1.15rem);line-height:1.9}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
