@@ -418,3 +418,5 @@
 - [TURCK BC10-QF5.5-AN6X2](https://david.jachyi.com/turck-bc10-qf55.html)：超薄方形電容式感測器，10 mm NPN
 
 - [Pro-face PFXGP4501TADW（停產）](https://david.jachyi.com/proface-pfxgp4501tadw.html)：GP-4501TW 10.4吋，2025-06-30停售
+
+- [Pro-face PFXGM4301TAD（停產）](https://david.jachyi.com/proface-pfxgm4301tad.html)：GP4000M 模組型 5.7吋
