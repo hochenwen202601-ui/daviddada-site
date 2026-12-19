@@ -396,3 +396,4 @@
 - [TURCK M12 電感式近接開關型號規格表](https://daviddada.jachyi.com/turck-sensors-inductive-m12.html)
 - [TURCK M18 電感式近接開關型號規格表](https://daviddada.jachyi.com/turck-sensors-inductive-m18.html)
 - [TURCK M30 電感式近接開關型號規格表](https://daviddada.jachyi.com/turck-sensors-inductive-m30.html)
+- [TURCK NI50U 方形長距離電感式與 BIM-UNT 磁性感測器規格表](https://daviddada.jachyi.com/turck-sensors-ni50u-bim-unt.html)
