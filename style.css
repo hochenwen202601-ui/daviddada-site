@@ -86,3 +86,12 @@ img{max-width:100%;height:auto}
 @media (hover:none){.navitem:hover .submenu{opacity:0;visibility:hidden;transform:translateY(4px)}.navitem.open .submenu{opacity:1;visibility:visible;transform:none}}
 
 body.wago{--acc:#3ecf6e}
+
+@media(max-width:700px){
+body.proface .tablewrap{overflow-x:visible;border:none}
+body.proface table{min-width:0}
+body.proface thead{display:none}
+body.proface tbody tr{display:block;border:1px solid var(--rail);border-radius:10px;padding:14px 16px;margin-bottom:14px}
+body.proface tbody td{display:block;border:none;padding:4px 0}
+body.proface tbody td[data-label]:not(:first-child)::before{content:attr(data-label)"：";color:#c3cad4;font-weight:600}
+}
