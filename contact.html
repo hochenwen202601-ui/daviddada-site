@@ -89,7 +89,7 @@
   </section>
   <section>
     <h2>留言表單</h2>
-    <p>填好後按「送出留言」，會開啟你的郵件程式並帶入內容，確認後寄出即可。</p>
+    <p>填好後按「送出留言」，會開啟您的郵件程式並帶入內容，確認後寄出即可。</p>
     <form class="cform" id="cform">
       <label for="cname">姓名</label><input id="cname" required autocomplete="name">
       <label for="cemail">電子郵件</label><input id="cemail" type="email" required autocomplete="email">
@@ -102,7 +102,7 @@
 <script>
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
-document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('cname').value,m=document.getElementById('cemail').value,t=document.getElementById('cmsg').value;location.href='mailto:jachyi@jachyi.com?subject='+encodeURIComponent('網站留言：'+n)+'&body='+encodeURIComponent('姓名：'+n+'\n電子郵件：'+m+'\n\n'+t);});
+document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('cname').value,m=document.getElementById('cemail').value,t=document.getElementById('cmsg').value;location.href='mailto:jachyi@jachyi.com?subject='+encodeURIComponent('大衛工控資訊站-線上聯絡'+n)+'&body='+encodeURIComponent('姓名：'+n+'\n電子郵件：'+m+'\n\n'+t);});
 </script>
 <script src="images.js"></script></body>
 </html>
