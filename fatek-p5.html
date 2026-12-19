@@ -214,12 +214,12 @@ document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('cli
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 </script>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="放大照片"><figure><img alt=""><figcaption></figcaption></figure></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="放大照片"><figure><img loading="lazy" decoding="async" alt=""><figcaption></figcaption></figure></div>
 <script>
 var lb=document.getElementById('lightbox');
 document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('click',function(){lb.querySelector('img').src=t.src;lb.querySelector('img').alt=t.alt;lb.querySelector('figcaption').textContent=t.alt+'（點任意處關閉）';lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
 </script>
-<script src="images.js"></script><script src="images-turck.js"></script></body>
+<script defer src="images.js"></script><script defer src="images-turck.js"></script></body>
 </html>

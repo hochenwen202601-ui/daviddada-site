@@ -168,5 +168,5 @@ document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('cli
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('cname').value,m=document.getElementById('cemail').value,t=document.getElementById('cmsg').value;location.href='mailto:david@jachyi.com?subject='+encodeURIComponent('大衛工控資訊站-線上聯絡')+'&body='+encodeURIComponent('姓名：'+n+'\n電子郵件：'+m+'\n\n'+t);});
 </script>
-<script src="images.js"></script><script src="images-turck.js"></script></body>
+<script defer src="images.js"></script><script defer src="images-turck.js"></script></body>
 </html>
