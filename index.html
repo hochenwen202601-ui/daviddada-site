@@ -40,6 +40,17 @@ body.home .wrap,body.home #faq,body.home .copyright{position:relative;z-index:1}
  background:linear-gradient(92deg,#fff 30%,#bcd6f2 70%,#d8b56f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .home-hero .lead{max-width:44em;font-size:clamp(1.02rem,2.6vw,1.2rem);color:#d6dde7}
 .home-rule{height:2px;margin:34px 0 0;background:linear-gradient(90deg,#d8b56f,rgba(216,181,111,0))}
+.site-search{margin-top:34px;position:relative;z-index:3}
+.site-search input{width:100%;box-sizing:border-box;padding:16px 20px;font-size:1.05rem;border-radius:12px;border:1px solid #39424f;background:rgba(255,255,255,.06);color:#fff;outline:none}
+.site-search input:focus{border-color:#d8b56f}
+.site-search input::placeholder{color:#c3cad4}
+#search-results{margin-top:10px;border:1px solid #2e3642;border-radius:12px;overflow:hidden;display:none;background:#141a22}
+#search-results a{display:block;padding:13px 18px;text-decoration:none;border-bottom:1px solid #232b36}
+#search-results a:last-child{border-bottom:none}
+#search-results a:hover{background:rgba(255,255,255,.05)}
+#search-results b{color:#fff;display:block}
+#search-results span{color:#c3cad4;font-size:.9rem}
+#search-count{color:#c3cad4;margin:10px 2px 0;font-size:.92rem}
 .home-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:30px 0 6px}
 .home-stats div{border-top:1px solid #39424f;padding-top:14px}
 .home-stats b{display:block;font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.15;color:#fff;font-variant-numeric:tabular-nums}
@@ -187,6 +198,11 @@ body.home .wrap,body.home #faq,body.home .copyright{position:relative;z-index:1}
     <h1>大衛工控資訊站</h1>
     <p class="lead">德國 TURCK 感測與連接技術、富士電機 MONITOUCH 人機介面、永宏電機 FATEK PLC 與 HMI、MOXA 工業交換器、Pro-face 人機介面、WAGO 端子台與 I/O 系統。</p>
     <div class="home-rule"></div>
+    <div class="site-search">
+      <input id="site-search-input" type="search" placeholder="搜尋產品型號或關鍵字，例如 BC10、EDS-405A、V10、震動" aria-label="搜尋產品">
+      <div id="search-results"></div>
+      <p id="search-count"></p>
+    </div>
     <div class="home-stats">
       <div><b>400+</b><span>產品資訊頁</span></div>
       <div><b>6</b><span>大控制品牌</span></div>
@@ -371,5 +387,19 @@ body.home .wrap,body.home #faq,body.home .copyright{position:relative;z-index:1}
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 </script>
-<script defer src="images.js"></script><script defer src="images-turck.js"></script><script defer src="images-wago.js"></script></body>
+<script defer src="images.js"></script><script defer src="images-turck.js"></script><script defer src="images-wago.js"></script><script defer src="search-index.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var inp=document.getElementById('site-search-input'),box=document.getElementById('search-results'),cnt=document.getElementById('search-count');
+ inp.addEventListener('input',function(){
+  var q=inp.value.trim().toLowerCase();
+  if(!q||typeof SEARCH_INDEX==='undefined'){box.style.display='none';cnt.textContent='';return}
+  var hits=SEARCH_INDEX.filter(function(r){return (r[0]+' '+r[1]+' '+r[2]).toLowerCase().indexOf(q)>-1}).slice(0,20);
+  box.innerHTML=hits.map(function(r){return '<a href="'+r[0]+'"><b>'+r[1]+'</b><span>'+r[2]+'</span></a>'}).join('');
+  box.style.display=hits.length?'block':'none';
+  cnt.textContent=hits.length?('找到 '+hits.length+' 筆'+(hits.length>=20?'（只顯示前 20 筆，請打更完整的型號）':'')):'找不到，換個型號或關鍵字試試';
+ });
+});
+</script>
+</body>
 </html>
