@@ -395,3 +395,4 @@
 - [TURCK M8 電感式近接開關型號規格表](https://daviddada.jachyi.com/turck-sensors-inductive-m8.html)
 - [TURCK M12 電感式近接開關型號規格表](https://daviddada.jachyi.com/turck-sensors-inductive-m12.html)
 - [TURCK M18 電感式近接開關型號規格表](https://daviddada.jachyi.com/turck-sensors-inductive-m18.html)
+- [TURCK M30 電感式近接開關型號規格表](https://daviddada.jachyi.com/turck-sensors-inductive-m30.html)
