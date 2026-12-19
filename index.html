@@ -394,7 +394,7 @@ document.addEventListener('DOMContentLoaded',function(){
  inp.addEventListener('input',function(){
   var q=inp.value.trim().toLowerCase();
   if(!q||typeof SEARCH_INDEX==='undefined'){box.style.display='none';cnt.textContent='';return}
-  var hits=SEARCH_INDEX.filter(function(r){return (r[0]+' '+r[1]+' '+r[2]).toLowerCase().indexOf(q)>-1}).slice(0,20);
+  var hits=SEARCH_INDEX.filter(function(r){return (r[0]+' '+r[1]+' '+r[2]+' '+(r[3]||'')).toLowerCase().indexOf(q)>-1}).slice(0,20);
   box.innerHTML=hits.map(function(r){return '<a href="'+r[0]+'"><b>'+r[1]+'</b><span>'+r[2]+'</span></a>'}).join('');
   box.style.display=hits.length?'block':'none';
   cnt.textContent=hits.length?('找到 '+hits.length+' 筆'+(hits.length>=20?'（只顯示前 20 筆，請打更完整的型號）':'')):'找不到，換個型號或關鍵字試試';
