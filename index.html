@@ -393,14 +393,17 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <script>
 document.addEventListener('DOMContentLoaded',function(){
  var inp=document.getElementById('site-search-input'),box=document.getElementById('search-results'),cnt=document.getElementById('search-count');
- inp.addEventListener('input',function(){
+ function run(){
   var q=inp.value.trim().toLowerCase();
   if(!q||typeof SEARCH_INDEX==='undefined'){box.style.display='none';cnt.textContent='';return}
   var hits=SEARCH_INDEX.filter(function(r){return (r[0]+' '+r[1]+' '+r[2]+' '+(r[3]||'')).toLowerCase().indexOf(q)>-1}).slice(0,20);
   box.innerHTML=hits.map(function(r){return '<a href="'+r[0]+'"><b>'+r[1]+'</b><span>'+r[2]+'</span></a>'}).join('');
   box.style.display=hits.length?'block':'none';
   cnt.textContent=hits.length?('找到 '+hits.length+' 筆'+(hits.length>=20?'（只顯示前 20 筆，請打更完整的型號）':'')):'找不到，換個型號或關鍵字試試';
- });
+ }
+ inp.addEventListener('input',run);inp.addEventListener('focus',run);
+ document.getElementById('site-search-clear').addEventListener('click',function(){inp.value='';box.style.display='none';cnt.textContent='';});
+ ['click','touchstart'].forEach(function(ev){document.addEventListener(ev,function(e){if(!e.target.closest('.site-search')){box.style.display='none';cnt.textContent='';}})});
 });
 </script>
 </body>
