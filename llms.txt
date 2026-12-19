@@ -409,6 +409,5 @@
 - [TURCK 溫度感測器](https://daviddada.jachyi.com/turck-sensors-temperature.html)
 - [TURCK 液位感測器](https://daviddada.jachyi.com/turck-sensors-level.html)
 - [TURCK 流量感測器](https://daviddada.jachyi.com/turck-sensors-flow.html)
-- [TURCK 狀態監測感測器](https://daviddada.jachyi.com/turck-sensors-condition.html)
 - [TURCK 震動感測器](https://daviddada.jachyi.com/turck-sensors-vibration.html)
 - [TURCK CMVT-QR20-IOLX3-H1141](https://daviddada.jachyi.com/turck-cmvt-qr20-iolx3-h1141.html)
