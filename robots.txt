@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://daviddada.vercel.app/sitemap.xml
+Sitemap: https://daviddada.jachyi.com/sitemap.xml
