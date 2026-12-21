@@ -11,7 +11,9 @@
 | `turck.html` | TURCK 圖爾克產品線與 HMI 人機介面 |
 | `turck-io-link.html` | IO-Link 知識介紹（TURCK 分支頁） |
 | `turck-tben-s2-4iol.html` | TURCK TBEN-S2-4IOL IO-Link 主站模組（TURCK 分支頁） |
-| `fuji.html` | 富士電機 MONITOUCH 人機介面總覽 |
+| `fuji.html` | 富士電機總覽（HMI 人機界面與 PLC） |
+| `fuji-hmi.html` | 富士電機 HMI 人機界面總覽 |
+| `fuji-plc.html` | 富士電機 MICREX-SX PLC 總覽（分類與型號頁 fuji-plc-*.html） |
 | `fuji-v10.html` | MONITOUCH V10 系列全產品（富士電機分支頁） |
 | `fuji-ts.html` | TECHNOSHOT TS 系列全產品（富士電機分支頁） |
 | `fuji-ts4000.html` | MONITOUCH TS4000 系列全產品（富士電機分支頁） |
