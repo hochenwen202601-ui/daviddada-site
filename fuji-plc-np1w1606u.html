@@ -6,7 +6,7 @@
 <meta name="description" content="富士電機 NP1W1606U 數位輸入／輸出模組：DC24V Sink 輸入 8 點＋DC12–24V 電晶體 Source 輸出 8 點，螺絲端子。屬 MICREX-SX PLC 標準 I/O 模組，規格重點、相關型號與原廠資料連結。">
 <link rel="canonical" href="https://david.jachyi.com/fuji-plc-np1w1606u.html">
 <title>NP1W1606U 數位輸入／輸出模組｜富士電機 MICREX-SX PLC｜大衛工控資訊站</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261222">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="展誼國際有限公司">
 <meta name="keywords" content="工業自動化,富士電機,MONITOUCH,TECHNOSHOT,MICREX-SX,SPH3000,SPH3000MM,HMI,PLC,NP1W1606U,標準 I/O 模組">
@@ -193,6 +193,11 @@ a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
     </div>
     <a href="faq.html">常見問題</a>
     <a href="contact.html">聯絡我</a>
+    <div class="site-search">
+      <span style="position:relative;display:inline-block"><input id="site-search-input" type="search" placeholder="搜尋型號…" aria-label="搜尋產品"><button type="button" id="site-search-clear" aria-label="清除搜尋" style="position:absolute;right:4px;top:50%;transform:translateY(-50%);background:none;border:0;color:#c3cad4;font-size:1rem;cursor:pointer;padding:4px 6px">✕</button></span>
+      <div id="search-results"></div>
+      <p id="search-count"></p>
+    </div>
   </nav>
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-plc.html">PLC 可程式控制器</a><span class="sep">›</span><a href="fuji-plc-sph.html">MICREX-SX SPH 系列</a><span class="sep">›</span><a href="fuji-plc-io.html">標準 I/O 模組</a><span class="sep">›</span>NP1W1606U</p>
   <h1>NP1W1606U</h1>
@@ -215,7 +220,32 @@ a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 </script>
-<script defer src="images.js"></script><script defer src="images-fuji-plc.js?v=20261222"></script><script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script>
+<script defer src="images.js"></script><script defer src="images-fuji-plc.js?v=20261222"></script><script>
+(function(){
+ var inp=document.getElementById('site-search-input');if(!inp)return;
+ var box=document.getElementById('search-results'),cnt=document.getElementById('search-count'),loading=false;
+ function run(){
+  var q=inp.value.trim().toLowerCase();
+  if(!q){box.style.display='none';cnt.textContent='';return}
+  if(typeof SEARCH_INDEX==='undefined'){cnt.textContent='搜尋目錄載入中…';return}
+  var hits=SEARCH_INDEX.filter(function(r){return (r[0]+' '+r[1]+' '+r[2]+' '+(r[3]||'')).toLowerCase().indexOf(q)>-1}).slice(0,20);
+  box.innerHTML=hits.map(function(r){return '<a href="'+r[0]+'"><b>'+r[1]+'</b><span>'+r[2]+'</span></a>'}).join('');
+  box.style.display=hits.length?'block':'none';
+  cnt.textContent=hits.length?('找到 '+hits.length+' 筆'+(hits.length>=20?'（只顯示前 20 筆，請打更完整的型號）':'')):'找不到，換個型號或關鍵字試試';
+ }
+ function load(){
+  if(loading||typeof SEARCH_INDEX!=='undefined')return;loading=true;
+  var s=document.createElement('script');s.src='search-index.js?v=20261222b';
+  s.onload=function(){run()};s.onerror=function(){loading=false;cnt.textContent='搜尋目錄載入失敗，請檢查網路後再試'};
+  document.head.appendChild(s);
+ }
+ inp.addEventListener('focus',function(){load();run()});
+ inp.addEventListener('input',function(){load();run()});
+ document.getElementById('site-search-clear').addEventListener('click',function(){inp.value='';box.style.display='none';cnt.textContent='';inp.focus()});
+ ['click','touchstart'].forEach(function(ev){document.addEventListener(ev,function(e){if(!e.target.closest('.site-search')){box.style.display='none';cnt.textContent=''}})});
+})();
+</script>
+<script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
