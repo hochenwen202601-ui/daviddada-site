@@ -73,6 +73,7 @@ body.home .wrap,body.home #faq,body.home .copyright{position:relative;z-index:1}
 @media(max-width:700px){.brand-grid{grid-template-columns:1fr}.home-stats{grid-template-columns:repeat(2,1fr)}
  .home-hero{padding-top:40px}.brand-card img{height:130px}#faq{padding:8px 16px}}
 @media (prefers-reduced-motion:reduce){.brand-card{transition:none}.brand-card:hover{transform:none}}
+.stage{margin-top:32px}canvas#c{height:clamp(150px,22vh,220px)}
 html,body{overflow-x:hidden;max-width:100vw}.site-search{max-width:100%}#search-results{position:fixed;left:12px;right:12px;top:auto;width:auto;max-width:none}*{box-sizing:border-box}html,body{overflow-x:hidden!important;max-width:100vw}.wrap{width:100%!important}</style>
 </head>
 <body class="home">
@@ -276,7 +277,7 @@ html,body{overflow-x:hidden;max-width:100vw}.site-search{max-width:100%}#search-
     var d = Math.min(devicePixelRatio || 1, 2);
     w = cv.clientWidth; h = cv.clientHeight;
     cv.width = w*d; cv.height = h*d; cx.setTransform(d,0,0,d,0,0);
-    sz = Math.max(14, Math.min(22, w*0.028)); s = sz*1.1; gh = s*0.7;
+    sz = Math.max(10, Math.min(22, w*0.028, h*0.07)); s = sz*1.1; gh = s*0.7;
     ground = h*0.88; beltTop = ground - sz*2.6;
     bx = w/2; sy = beltTop - s*0.5;
     dx = Math.min(w*0.36, (sy - 14)*0.82); L = dx/1.64;
