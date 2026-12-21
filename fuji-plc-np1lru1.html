@@ -42,7 +42,7 @@
 table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:normal;hyphens:none}
 .model-table td:first-child{white-space:nowrap}.sub h1{font-size:clamp(1.55rem,7vw,2.2rem)}}
 @media (prefers-reduced-motion:reduce){.fuji-card{transition:none}.fuji-card:hover{transform:none}}
-</style>
+.hero-photo img{cursor:zoom-in}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;box-sizing:border-box}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88vh;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}</style>
 </head>
 <body class="fuji sub">
 <div class="wrap">
@@ -195,7 +195,7 @@ table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:no
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-plc.html">PLC 可程式控制器</a><span class="sep">›</span><a href="fuji-plc-esx.html">E-SX 匯流排產品</a><span class="sep">›</span>NP1L-RU1</p>
   <h1>NP1L-RU1</h1>
   <p class="lead">富士電機 E-SX 集合介面模組（2011 型錄當時標示開發中），屬 MICREX-SX PLC「E-SX 匯流排產品」分類。裝於既有 SPH 底板，使其管理的 SX 匯流排機器作為 E-SX 匯流排上的模組使用；連接台數最大 8 台／1 組態；SX 節拍週期 1、1.5、2、3、4、5（預設）、6、7、8、9、10 ms；擴充 SX 匯流排最大 512 word（I/O 不可擴充）；可管理直結 I/O 模組、人機介面、變頻器、伺服（CPU、通訊、遠端 I/O 模組不可）；上位 E-SX 與下位 SX 間 I/O 資料與訊息交換；SX 系統 RAS 縮退管理並通知上位；USB 載入器連接；適用標準・高性能底板 NP1B□-□□ 與附站號設定底板 NP1B□-□□S，熱插拔底板 NP1B□-□□D 不可；消耗電流 360 mA 以下；約 420 g</p>
-  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-esx-if.jpg" alt="E-SX 集合介面模組（型錄照片）" style="width:520px;max-width:100%"><figcaption class="figcap">E-SX 集合介面模組（型錄照片），裁自 SPH3000 型錄。</figcaption></figure>
+  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-photo-np1lru1.jpg" alt="E-SX 集合介面模組照片（日本富士電機官網）" style="width:420px;max-width:100%"><figcaption class="figcap">E-SX 集合介面模組照片（日本富士電機官網），點圖可放大。</figcaption></figure>
   <section><h2>規格重點</h2><div class="tablewrap"><table class="spec-table"><tbody>
 <tr><td>型號</td><td>NP1L-RU1</td></tr>
 <tr><td>中文名稱</td><td>E-SX 集合介面模組（2011 型錄當時標示開發中）</td></tr>
@@ -218,5 +218,12 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script>try{navigator.sendBeacon('/api/visit?page='+encodeURIComponent(location.pathname));}catch(e){}</script>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
+</script>
 </body>
 </html>
