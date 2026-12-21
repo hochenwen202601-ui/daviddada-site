@@ -424,6 +424,6 @@
 ## ACI 超音波流量計
 
 - [ACI 超音波流量計總覽](https://david.jachyi.com/aci.html)：A-EX6／A-X6／A-X3 三個系列
-- [A-EX6 系列超音波能量計（ACI-EX6）](https://david.jachyi.com/aci-a-ex6.html)：冷熱雙向獨立計量，流量精度 ±1.0%，管徑 25～2000 mm
+- [A-EX6 系列超音波能量計（ACI-EX6）](https://david.jachyi.com/aci-a-ex6.html)：冷暖兩用能量計，冷氣冷量與暖氣熱量分開累計，流量精度 ±1.0%，管徑 25～2000 mm
 - [A-X6 系列超音波流量計（ACI-X6／AX6）](https://david.jachyi.com/aci-a-x6.html)：時差式，精度 ±1.0%，管徑 25～2000 mm
 - [A-X3 系列外夾式流量計（ACI-X3）](https://david.jachyi.com/aci-a-x3.html)：ETM 外夾式免切管，管外徑 Φ6.35～Φ90，精度 ±2.0%
