@@ -1,6 +1,6 @@
 # 大衛工控資訊站
 
-展誼國際有限公司的工業自動化產品資訊站，整理 TURCK、富士電機 MONITOUCH、永宏電機 FATEK、MOXA、Pro-face、WAGO 的產品系列、型號與規格。聯絡：david@jachyi.com
+展誼國際有限公司的工業自動化產品資訊站，整理 TURCK、富士電機 MONITOUCH、永宏電機 FATEK、MOXA、Pro-face、WAGO、ACI 超音波流量計的產品系列、型號與規格。聯絡：david@jachyi.com
 
 ## 主要頁面
 
@@ -420,3 +420,10 @@
 - [Pro-face PFXGP4501TADW（停產）](https://david.jachyi.com/proface-pfxgp4501tadw.html)：GP-4501TW 10.4吋，2025-06-30停售
 
 - [Pro-face PFXGM4301TAD（停產）](https://david.jachyi.com/proface-pfxgm4301tad.html)：GP4000M 模組型 5.7吋
+
+## ACI 超音波流量計
+
+- [ACI 超音波流量計總覽](https://david.jachyi.com/aci.html)：A-EX6／A-X6／A-X3 三個系列
+- [A-EX6 系列超音波能量計（ACI-EX6）](https://david.jachyi.com/aci-a-ex6.html)：冷熱雙向獨立計量，流量精度 ±1.0%，管徑 25～2000 mm
+- [A-X6 系列超音波流量計（ACI-X6／AX6）](https://david.jachyi.com/aci-a-x6.html)：時差式，精度 ±1.0%，管徑 25～2000 mm
+- [A-X3 系列外夾式流量計（ACI-X3）](https://david.jachyi.com/aci-a-x3.html)：ETM 外夾式免切管，管外徑 Φ6.35～Φ90，精度 ±2.0%
