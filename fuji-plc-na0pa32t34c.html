@@ -42,7 +42,22 @@
 table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:normal;hyphens:none}
 .model-table td:first-child{white-space:nowrap}.sub h1{font-size:clamp(1.55rem,7vw,2.2rem)}}
 @media (prefers-reduced-motion:reduce){.fuji-card{transition:none}.fuji-card:hover{transform:none}}
-.hero-photo img{cursor:zoom-in}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;box-sizing:border-box}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88vh;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}</style>
+.hero-photo img{cursor:zoom-in}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;box-sizing:border-box}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88vh;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}
+/* 富士 PLC 可點連結強化（2026-12-22） */
+.fuji-guide{color:#ff7a6e;font-weight:700;margin:18px 0 0}
+.rows{display:grid;gap:12px;border-top:none}
+a.row{position:relative;border:1px solid #2e3642;border-left:3px solid #e5483d;border-radius:12px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015));padding:16px 48px 16px 18px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+a.row::after{content:"\2192";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:#ff7a6e;font-weight:700;font-size:1.35rem;line-height:1}
+a.row:hover,a.row:focus-visible{border-color:#e5483d;background:linear-gradient(160deg,rgba(229,72,61,.10),rgba(255,255,255,.02));padding-left:18px;transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.4)}
+a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
+.model-table td:first-child a,.rel-list a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:700;white-space:nowrap;border:1px solid #3a434f;border-radius:9px;background:rgba(229,72,61,.08);padding:7px 12px;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.model-table td:first-child a::after,.rel-list a::after{content:"\2192";color:#ff7a6e;font-weight:700}
+.model-table td:first-child a:hover,.model-table td:first-child a:focus-visible,.rel-list a:hover,.rel-list a:focus-visible{color:#fff;border-color:#e5483d;background:rgba(229,72,61,.22);transform:translateY(-1px)}
+.rel-list{display:flex;flex-wrap:wrap;gap:10px;line-height:1.5}
+.rel-list a{margin-right:0}
+@media(max-width:700px){a.row{padding:14px 42px 14px 14px}.model-table td:first-child a{padding:7px 10px}}
+@media (prefers-reduced-motion:reduce){a.row,.model-table td:first-child a,.rel-list a{transition:none}a.row:hover,.model-table td:first-child a:hover,.rel-list a:hover{transform:none}}
+</style>
 </head>
 <body class="fuji sub">
 <div class="wrap">
