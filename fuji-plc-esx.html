@@ -42,7 +42,7 @@
 table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:normal;hyphens:none}
 .model-table td:first-child{white-space:nowrap}.sub h1{font-size:clamp(1.55rem,7vw,2.2rem)}}
 @media (prefers-reduced-motion:reduce){.fuji-card{transition:none}.fuji-card:hover{transform:none}}
-</style>
+.hero-photo img{cursor:zoom-in}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;box-sizing:border-box}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88vh;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}</style>
 </head>
 <body class="fuji sub">
 <div class="wrap">
@@ -205,6 +205,7 @@ table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:no
 <tr><td><a href="fuji-plc-np1lru1.html">NP1L-RU1</a></td><td>E-SX 集合介面模組（2011 型錄當時標示開發中）<br><span style="color:var(--sub)">裝於既有 SPH 底板，使其管理的 SX 匯流排機器作為 E-SX 匯流排上的模組使用；連接台數最大 8 台／1 組態；SX 節拍週期 1、1.5、2、3、4、5（預設）、6、7、8、9、10 ms；擴充 SX 匯流排最大 512 word（I/O 不可擴充）；可管理直結 I/O 模組、人機介面、變頻器、伺服（CPU、通訊、遠端 I/O 模組不可）；上位 E-SX 與下位 SX 間 I/O 資料與訊息交換；SX 系統 RAS 縮退管理並通知上位；USB 載入器連接；適用標準・高性能底板 NP1B□-□□ 與附站號設定底板 NP1B□-□□S，熱插拔底板 NP1B□-□□D 不可；消耗電流 360 mA 以下；約 420 g</span></td></tr>
 <tr><td><a href="fuji-plc-nu2vpa1.html">NU2V-PA1</a></td><td>E-SX 匯流排電源輔助單元（分離式）<br><span style="color:var(--sub)">對 E-SX 電纜供給 DC24V；CPU 的 E-SX 連接器接 5 台以上 E-SX 單元時使用；E-SX 上最多 10 台（單元間最大 8 m），約每 5 台 E-SX 機器配 1 台；輸入 DC24V（外部電源，須 DC24V 1.1A 以上 UL 規格交換式電源），容許 DC22.8–27V；過電流時停止供給、按重置開關恢復；消耗電流無負載 70 mA 以下、接 10 台時 1A 以下；50×95×95 mm；約 150 g</span></td></tr>
 </tbody></table></div></section>
+<figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-esx-dim.jpg" alt="E-SX 數位輸入／輸出、高速計數單元外形尺寸圖" style="width:700px;max-width:100%"><figcaption class="figcap">E-SX 數位輸入／輸出單元、高速計數單元外形尺寸圖（裁自 SPH3000 型錄，240×65×60 mm），點圖可放大。</figcaption></figure>
   <p class="note">日本官網現行集合介面為 NP1L-RU1H（雙重化對應，型錄為 NP1L-RU1）。E-SX 延長電纜 NU1C 系列（配件）：NU1C-P3（300 mm）、NU1C-P6（600 mm）、NU1C-P8（800 mm）、NU1C-02（2,000 mm）、NU1C-05（5,000 mm）、NU1C-10（10,000 mm）、NU1C-15（15,000 mm）、NU1C-25（25,000 mm）、NU1C-50（50,000 mm）、NU1C-A0（100,000 mm）。</p>
   <p class="note">本站 PLC 資料主要整理自富士電機 MICREX-SX SPH3000 型錄（2011 年，文件編號 LH992a），並與日本富士電機官網分類交叉核對；規格、版本與供貨狀態請以原廠最新型錄為準。日本富士電機官網分類頁：<a href="https://www.fujielectric.co.jp/products/drive_ctrl_equipment/plc/product_series/sph_product_information_esxbus.html" target="_blank" rel="noopener">E-SX 匯流排產品（日文）</a>。</p>
   <p><a href="fuji-plc.html">← 回 PLC 總覽</a></p>
@@ -220,5 +221,12 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script>try{navigator.sendBeacon('/api/visit?page='+encodeURIComponent(location.pathname));}catch(e){}</script>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
+</script>
 </body>
 </html>
