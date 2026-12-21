@@ -6,7 +6,7 @@
 <meta name="description" content="MOXA EDS-308-MM-SC-T：8 埠非網管型工業乙太網路交換器：6×10/100BaseT(X) RJ45＋2×100BaseFX 多模光纖（SC 接頭），工作溫度 -40~75°C（寬溫型）。本系列已公告 2027-09-30 起停產（EoL），繼任產品為 EDS-2008-ML 系列，目前仍可訂購。">
 <link rel="canonical" href="https://david.jachyi.com/moxa-eds-308-mm-sc-t.html">
 <title>MOXA EDS-308-MM-SC-T｜大衛工控資訊站</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261222">
 <style>
 .crumb{margin-top:26px;color:var(--sub);font-size:.92rem}
 .crumb a{text-decoration:none}.crumb a:hover{color:var(--acc)}
@@ -166,6 +166,11 @@
     </div>
     <a href="faq.html">常見問題</a>
     <a href="contact.html">聯絡我</a>
+    <div class="site-search">
+      <span style="position:relative;display:inline-block"><input id="site-search-input" type="search" placeholder="搜尋型號…" aria-label="搜尋產品"><button type="button" id="site-search-clear" aria-label="清除搜尋" style="position:absolute;right:4px;top:50%;transform:translateY(-50%);background:none;border:0;color:#c3cad4;font-size:1rem;cursor:pointer;padding:4px 6px">✕</button></span>
+      <div id="search-results"></div>
+      <p id="search-count"></p>
+    </div>
   </nav>
   <p class="crumb"><a href="index.html">首頁</a> › <a href="moxa.html">MOXA</a> › <a href="moxa-unmanaged.html">非網管型</a> › <a href="moxa-eds-308.html">EDS-308</a> › EDS-308-MM-SC-T</p>
   <h1>EDS-308-MM-SC-T</h1>
@@ -187,7 +192,32 @@ document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('clic
 lb.addEventListener('click',function(){lb.classList.remove('open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
 </script>
-<script defer src="images.js"></script><script defer src="images-turck.js"></script><script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script>
+<script defer src="images.js"></script><script defer src="images-turck.js"></script><script>
+(function(){
+ var inp=document.getElementById('site-search-input');if(!inp)return;
+ var box=document.getElementById('search-results'),cnt=document.getElementById('search-count'),loading=false;
+ function run(){
+  var q=inp.value.trim().toLowerCase();
+  if(!q){box.style.display='none';cnt.textContent='';return}
+  if(typeof SEARCH_INDEX==='undefined'){cnt.textContent='搜尋目錄載入中…';return}
+  var hits=SEARCH_INDEX.filter(function(r){return (r[0]+' '+r[1]+' '+r[2]+' '+(r[3]||'')).toLowerCase().indexOf(q)>-1}).slice(0,20);
+  box.innerHTML=hits.map(function(r){return '<a href="'+r[0]+'"><b>'+r[1]+'</b><span>'+r[2]+'</span></a>'}).join('');
+  box.style.display=hits.length?'block':'none';
+  cnt.textContent=hits.length?('找到 '+hits.length+' 筆'+(hits.length>=20?'（只顯示前 20 筆，請打更完整的型號）':'')):'找不到，換個型號或關鍵字試試';
+ }
+ function load(){
+  if(loading||typeof SEARCH_INDEX!=='undefined')return;loading=true;
+  var s=document.createElement('script');s.src='search-index.js?v=20261222b';
+  s.onload=function(){run()};s.onerror=function(){loading=false;cnt.textContent='搜尋目錄載入失敗，請檢查網路後再試'};
+  document.head.appendChild(s);
+ }
+ inp.addEventListener('focus',function(){load();run()});
+ inp.addEventListener('input',function(){load();run()});
+ document.getElementById('site-search-clear').addEventListener('click',function(){inp.value='';box.style.display='none';cnt.textContent='';inp.focus()});
+ ['click','touchstart'].forEach(function(ev){document.addEventListener(ev,function(e){if(!e.target.closest('.site-search')){box.style.display='none';cnt.textContent=''}})});
+})();
+</script>
+<script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
