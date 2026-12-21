@@ -42,7 +42,7 @@
 table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:normal;hyphens:none}
 .model-table td:first-child{white-space:nowrap}.sub h1{font-size:clamp(1.55rem,7vw,2.2rem)}}
 @media (prefers-reduced-motion:reduce){.fuji-card{transition:none}.fuji-card:hover{transform:none}}
-</style>
+.hero-photo img{cursor:zoom-in}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;box-sizing:border-box}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88vh;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}</style>
 </head>
 <body class="fuji sub">
 <div class="wrap">
@@ -195,7 +195,7 @@ table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:no
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-plc.html">PLC 可程式控制器</a><span class="sep">›</span><a href="fuji-plc-esx.html">E-SX 匯流排產品</a><span class="sep">›</span>NU2X3206-W</p>
   <h1>NU2X3206-W</h1>
   <p class="lead">富士電機 E-SX 數位輸入單元，屬 MICREX-SX PLC「E-SX 匯流排產品」分類。Sink／Source 共用 32 點（8 點共同端 ×4 回路）；額定 DC24V、最大容許 DC30V、漣波率 5% 以下；7 mA（DC24V 時）；動作範圍 OFF→ON 15–30V、ON→OFF 0–5V；輸入延遲 OFF→ON 25 µs 以下、ON→OFF 75 µs 以下（硬體＋軟體濾波時間）；光耦合隔離；消耗電流運轉 260 mA 以下、旁路 93 mA；約 430 g；輸入濾波 0–100 ms 可變</p>
-  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-esx-di.jpg" alt="E-SX 數位輸入單元（型錄照片）" style="width:520px;max-width:100%"><figcaption class="figcap">E-SX 數位輸入單元（型錄照片），裁自 SPH3000 型錄。</figcaption></figure>
+  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-photo-nu2x.jpg" alt="NU2X3206-W 照片（日本富士電機官網）" style="width:420px;max-width:100%"><figcaption class="figcap">NU2X3206-W 照片（日本富士電機官網），點圖可放大。</figcaption></figure>
   <section><h2>規格重點</h2><div class="tablewrap"><table class="spec-table"><tbody>
 <tr><td>型號</td><td>NU2X3206-W</td></tr>
 <tr><td>中文名稱</td><td>E-SX 數位輸入單元</td></tr>
@@ -218,5 +218,12 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script>try{navigator.sendBeacon('/api/visit?page='+encodeURIComponent(location.pathname));}catch(e){}</script>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
+</script>
 </body>
 </html>

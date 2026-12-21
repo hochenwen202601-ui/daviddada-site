@@ -42,7 +42,7 @@
 table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:normal;hyphens:none}
 .model-table td:first-child{white-space:nowrap}.sub h1{font-size:clamp(1.55rem,7vw,2.2rem)}}
 @media (prefers-reduced-motion:reduce){.fuji-card{transition:none}.fuji-card:hover{transform:none}}
-</style>
+.hero-photo img{cursor:zoom-in}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;box-sizing:border-box}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88vh;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}</style>
 </head>
 <body class="fuji sub">
 <div class="wrap">
@@ -196,9 +196,9 @@ table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:no
   <h1>MICREX-SX PLC</h1>
   <p class="lead">富士電機 PLC 共三個系列：MICREX-SX SPH 積木式整合控制器、MICREX-SX SPF 小型區塊型控制器、ASC 板卡客製控制器。點選系列卡片進入，或直接往下依 SPH 分類找模組與型號。</p>
   <div class="fuji-grid">
-    <a class="fuji-card" href="#sph"><img loading="lazy" decoding="async" src="assets/fuji-plc-hero.jpg" alt="MICREX-SX SPH 系列（系列示意圖）"><b>SPH 系列</b><span>控制、監視、操作整合控制器：高速高精度運動系統到雙重化監視控制，積木式自由擴充。現行 CPU SPH3300／SPH2200／SPH5000，SPH3000 型錄世代內容完整保留。</span><em>查看詳細說明 →</em></a>
-    <a class="fuji-card" href="fuji-plc-spf.html"><b>SPF 系列</b><span>CPU、電源、I/O 一體基本單元加增設單元的小型區塊型控制器，成本效益與運算性能兼顧，I/O 14～60 點。</span><em>查看詳細說明 →</em></a>
-    <a class="fuji-card" href="fuji-plc-asc.html"><b>ASC 板卡控制器</b><span>CPU 平台板加專用底板的半客製控制器，貼合您的設備用途，開發快、長期穩定供貨。</span><em>查看詳細說明 →</em></a>
+    <a class="fuji-card" href="#sph"><img loading="lazy" decoding="async" src="assets/fuji-plc-photo-lineup-sph.jpg" alt="MICREX-SX SPH 系列（系列示意圖）"><b>SPH 系列</b><span>控制、監視、操作整合控制器：高速高精度運動系統到雙重化監視控制，積木式自由擴充。現行 CPU SPH3300／SPH2200／SPH5000，SPH3000 型錄世代內容完整保留。</span><em>查看詳細說明 →</em></a>
+    <a class="fuji-card" href="fuji-plc-spf.html"><img loading="lazy" decoding="async" src="assets/fuji-plc-photo-lineup-spf.jpg" alt="MICREX-SX SPF 系列"><b>SPF 系列</b><span>CPU、電源、I/O 一體基本單元加增設單元的小型區塊型控制器，成本效益與運算性能兼顧，I/O 14～60 點。</span><em>查看詳細說明 →</em></a>
+    <a class="fuji-card" href="fuji-plc-asc.html"><img loading="lazy" decoding="async" src="assets/fuji-plc-photo-lineup-asc.jpg" alt="ASC 板卡控制器"><b>ASC 板卡控制器</b><span>CPU 平台板加專用底板的半客製控制器，貼合您的設備用途，開發快、長期穩定供貨。</span><em>查看詳細說明 →</em></a>
   </div>
   <section id="sph"><h2>SPH 系列</h2><p>SPH3000 繼承並進化 SPH300，SPH3000MM 以 E-SX 匯流排對應更高速、高精度的裝置；現行世代為 SPH3300／SPH2200／SPH5000EC・M・H 與 BACnet MS/TP CPU，SPH2000、SPH300 仍在官網現行清單。請依分類進入，底下列出代表型號。</p></section>
   <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-hero.jpg" alt="富士電機 MICREX-SX SPH3000 系列 PLC" style="width:700px;max-width:100%"><figcaption class="figcap">MICREX-SX SPH3000 系列機組（型錄照片，系列示意，非單一型號）。</figcaption></figure>
@@ -252,5 +252,12 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script>try{navigator.sendBeacon('/api/visit?page='+encodeURIComponent(location.pathname));}catch(e){}</script>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
+</script>
 </body>
 </html>

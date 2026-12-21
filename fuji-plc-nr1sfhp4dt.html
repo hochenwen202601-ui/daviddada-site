@@ -42,7 +42,7 @@
 table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:normal;hyphens:none}
 .model-table td:first-child{white-space:nowrap}.sub h1{font-size:clamp(1.55rem,7vw,2.2rem)}}
 @media (prefers-reduced-motion:reduce){.fuji-card{transition:none}.fuji-card:hover{transform:none}}
-</style>
+.hero-photo img{cursor:zoom-in}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;box-sizing:border-box}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88vh;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}</style>
 </head>
 <body class="fuji sub">
 <div class="wrap">
@@ -195,6 +195,8 @@ table{min-width:0}th,td{padding:12px 10px;overflow-wrap:break-word;word-break:no
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-plc.html">PLC 可程式控制器</a><span class="sep">›</span><a href="fuji-plc-positioning.html">定位模組</a><span class="sep">›</span>NR1SF-HP4DT</p>
   <h1>NR1SF-HP4DT</h1>
   <p class="lead">富士電機 SX 匯流排脈波列輸出端子，屬 MICREX-SX PLC「定位模組」分類。脈波列指令 250 kHz，4 軸（2 點／軸）</p>
+  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-photo-nr1sfhp4.jpg" alt="NR1SF-HP4DT 照片（日本富士電機官網）" style="width:420px;max-width:100%"><figcaption class="figcap">NR1SF-HP4DT 照片（日本富士電機官網），點圖可放大。</figcaption></figure>
+  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-photo-nr1.jpg" alt="NR1 系列遠端 I/O 端子照片（日本富士電機官網，面板色分輸入／輸出／混合）" style="width:420px;max-width:100%"><figcaption class="figcap">NR1 系列遠端 I/O 端子照片（日本富士電機官網，面板色分輸入／輸出／混合），點圖可放大。</figcaption></figure>
   
   <section><h2>規格重點</h2><div class="tablewrap"><table class="spec-table"><tbody>
 <tr><td>型號</td><td>NR1SF-HP4DT</td></tr>
@@ -219,5 +221,12 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script>try{navigator.sendBeacon('/api/visit?page='+encodeURIComponent(location.pathname));}catch(e){}</script>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
+</script>
 </body>
 </html>
