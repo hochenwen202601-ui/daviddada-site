@@ -280,18 +280,28 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 (function(){
  var inp=document.getElementById('site-search-input');if(!inp)return;
  var box=document.getElementById('search-results'),cnt=document.getElementById('search-count'),loading=false;
+ function norm(s){return (s||'').toLowerCase().replace(/[-\s\/]/g,'')}
  function run(){
-  var q=inp.value.trim().toLowerCase();
-  if(!q){box.style.display='none';cnt.textContent='';return}
+  var raw=inp.value.trim(),q=norm(raw);
+  if(raw.length<2){box.style.display='none';cnt.textContent=raw?'請至少輸入 2 個字元':'';return}
   if(typeof SEARCH_INDEX==='undefined'){cnt.textContent='搜尋目錄載入中…';return}
-  var hits=SEARCH_INDEX.filter(function(r){return (r[0]+' '+r[1]+' '+r[2]+' '+(r[3]||'')).toLowerCase().indexOf(q)>-1}).slice(0,20);
+  var scored=[];
+  SEARCH_INDEX.forEach(function(r){
+   var score=-1;
+   if(norm(r[1]).indexOf(q)>-1)score=0;
+   else if(norm(r[2]).indexOf(q)>-1)score=1;
+   else if(norm(r[0]+' '+(r[3]||'')).indexOf(q)>-1)score=2;
+   if(score>-1)scored.push([score,r]);
+  });
+  scored.sort(function(a,b){return a[0]-b[0]||a[1][1].length-b[1][1].length});
+  var hits=scored.slice(0,12).map(function(x){return x[1]});
   box.innerHTML=hits.map(function(r){return '<a href="'+r[0]+'"><b>'+r[1]+'</b><span>'+r[2]+'</span></a>'}).join('');
   box.style.display=hits.length?'block':'none';
-  cnt.textContent=hits.length?('找到 '+hits.length+' 筆'+(hits.length>=20?'（只顯示前 20 筆，請打更完整的型號）':'')):'找不到，換個型號或關鍵字試試';
+  cnt.textContent=hits.length?('找到 '+scored.length+' 筆'+(scored.length>12?'（只顯示前 12 筆，請打更完整的型號）':'')):'找不到，換個型號或關鍵字試試';
  }
  function load(){
   if(loading||typeof SEARCH_INDEX!=='undefined')return;loading=true;
-  var s=document.createElement('script');s.src='search-index.js?v=20261222b';
+  var s=document.createElement('script');s.src='search-index.js?v=20261222c';
   s.onload=function(){run()};s.onerror=function(){loading=false;cnt.textContent='搜尋目錄載入失敗，請檢查網路後再試'};
   document.head.appendChild(s);
  }
@@ -300,6 +310,7 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
  document.getElementById('site-search-clear').addEventListener('click',function(){inp.value='';box.style.display='none';cnt.textContent='';inp.focus()});
  ['click','touchstart'].forEach(function(ev){document.addEventListener(ev,function(e){if(!e.target.closest('.site-search')){box.style.display='none';cnt.textContent=''}})});
 })();
+
 </script>
 <script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
