@@ -1,13 +1,402 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://david.jachyi.com/</loc></url>
+<url><loc>https://david.jachyi.com/aci-a-ex6.html</loc></url>
+<url><loc>https://david.jachyi.com/aci-a-x3.html</loc></url>
+<url><loc>https://david.jachyi.com/aci-a-x6.html</loc></url>
+<url><loc>https://david.jachyi.com/aci.html</loc></url>
 <url><loc>https://david.jachyi.com/contact.html</loc></url>
+<url><loc>https://david.jachyi.com/faq.html</loc></url>
 <url><loc>https://david.jachyi.com/fatek-b1.html</loc></url>
 <url><loc>https://david.jachyi.com/fatek-fbs.html</loc></url>
 <url><loc>https://david.jachyi.com/fatek-m.html</loc></url>
 <url><loc>https://david.jachyi.com/fatek-p5.html</loc></url>
 <url><loc>https://david.jachyi.com/fatek-zenit.html</loc></url>
 <url><loc>https://david.jachyi.com/fatek.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1070.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1070i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1070s.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1070si.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1071i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1100.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1100i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1100si.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts1101i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts2060.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts2060i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4070i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4071i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4071pi.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4100i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4101i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4101pi.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4120i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4121i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4121pi.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4150i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4151i.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-ts4151pi.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008islbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008islbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008islbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isldc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isldg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isrbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1008isrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010is.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isb.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isbg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010islbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010islbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010islbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isldc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isldg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isrbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1010isrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012is.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isb.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isbg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012islbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012islbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012islbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isldc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isldg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isrbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1012isrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015is.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isb.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isbg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015islbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015islbdc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015islbdg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isldc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isldg.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isrbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v1015isrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9060itbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9060itd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9070iwld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9070iwrld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9071iwld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9071iwrld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080icbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080icd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080isbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080isd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080islbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080isld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080isrbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9080isrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100ic.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100icb.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100icbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100icd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100is.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100isb.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100isbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100isd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100islbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100isld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100isrbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100isrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100iwld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9100iwrld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9101iwld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9101iwrld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120is.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120isb.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120isbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120isd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120islbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120isld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120isrbd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9120isrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9150ix.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9150ixd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9150ixld.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi-v9150ixrd.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-hmi.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-asc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-base.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-cases.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-comm-ctrl.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-comm-device.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-comm-pc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-comm-sx.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-cpu.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-esx.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-expert.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-fb.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-fnc160ac20.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-fnc360ac20.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-function.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-io.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0aw06mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0ax06mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0ax06pt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0ax16tc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0ay02mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e08r3.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e08t0.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e08t3.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e08x3.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e16r0.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e16t0.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e24r34.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0e24t31.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0falc1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0flc1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0laet1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0lars3.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0lars5.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa14t34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa24t31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa24t34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa32t31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa32t34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa40t31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa40t34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa60t31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pa60t34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb14r34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb24r31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb24r34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb32r31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb32r34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb40r31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb40r34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb60r31c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0pb60r34c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0s2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na0s4.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na3aw03mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na3ay02mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na3laet1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na3lars1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na3lars3.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na3lars5.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-na3lawe1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1awh6mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ax04mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ax08imr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ax08vmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh4dgmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh4mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh4pt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh4tc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh6gpt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh8gtc.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh8igmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh8imr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh8vgmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1axh8vmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ay02mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh2mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh4igmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh4imr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh4vgmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh4vmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh8imr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh8vhrmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ayh8vmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bp13.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bp13d.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bp13s.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs03.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs06.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs08.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs08d.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs08s.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs11.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs11d.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs11s.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs13.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs13d.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1bs13s.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fdmy.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fhc2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fhc2mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fhc2mr1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fhc8.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fhp2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fma2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fmm1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fmp2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fmu1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1fpi4.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1las2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ldn1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lds1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1let1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lfl3.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ljp1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ljs1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lle1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lll2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1llw1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lol1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lol2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lpd1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lpe1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lpl1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lps1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrd1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrj1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrm1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrp1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrs1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrs2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrs3.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrs4.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrs5.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lrt1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lru1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lsl1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ltl1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lts1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1lwe1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1096e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1128e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1256e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1512e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1c096e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1c128e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1c256e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pa1c512e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ph08.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ph16.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pm048en.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pm048rn.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pm256e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pm256h.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pm48e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pm48r.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ps117r.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ps245r.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ps32.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ps32r.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ps74d.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1ps74r.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu048e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu048en.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu096en.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu128en.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu1512h.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu2048e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu2256e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu256e.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pu256en.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1pubm048c.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1s22.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1s42.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1s81.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1s91.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1w1606t.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1w1606u.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1w3206t.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1w3206u.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1w6406t.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1w6406u.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x0810.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x0811.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x1606w.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x1607w.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x1610.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x1611ri.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x3202w.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x3206a.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x3206w.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1x6406w.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y08r00.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y08r04.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y08s.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y08t0902.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y08u0902.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y16r08.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y16t09p6.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y16t10p2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y16u09p6.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y32t09p1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y32t09p1a.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y32u09p1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y64t09p1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np1y64u09p1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np2lbh1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np2loe1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-np2lrp1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1dw16t65dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1dx1606dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1dy08r07dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1dy16t05dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1jw16t65dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1jx1606dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1jy08r07dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1jy16t05dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1lw11r80dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1lx1606dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1ly08r07dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1sfhp4dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1sw16t65dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1sx1606dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1sy08r07dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1sy16t05dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1tw16t65dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1tx1606dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1ty08r07dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr1ty16t05dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2dw32t65dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2dx3206dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2dy16r07dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2dy32t05dt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2jax08imrdt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2jax08vmrdt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2jay04imrdt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nr2jay04vmrdt.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nu2axh2mr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nu2ayh2vmr.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nu2fhc2.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nu2vpa1.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nu2x3206w.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-nu2y32t09p6.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-optical.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-positioning.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-power.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-spf.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-sph.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-sph3000.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc-standard.html</loc></url>
+<url><loc>https://david.jachyi.com/fuji-plc.html</loc></url>
 <url><loc>https://david.jachyi.com/fuji-ts.html</loc></url>
 <url><loc>https://david.jachyi.com/fuji-ts4000.html</loc></url>
 <url><loc>https://david.jachyi.com/fuji-v10.html</loc></url>
@@ -201,6 +590,8 @@
 <url><loc>https://david.jachyi.com/proface-gp4100.html</loc></url>
 <url><loc>https://david.jachyi.com/proface-gp6000.html</loc></url>
 <url><loc>https://david.jachyi.com/proface-lt4000m.html</loc></url>
+<url><loc>https://david.jachyi.com/proface-pfxgm4301tad.html</loc></url>
+<url><loc>https://david.jachyi.com/proface-pfxgp4501tadw.html</loc></url>
 <url><loc>https://david.jachyi.com/proface-sp5000.html</loc></url>
 <url><loc>https://david.jachyi.com/proface-sp5000x.html</loc></url>
 <url><loc>https://david.jachyi.com/proface-st6000.html</loc></url>
@@ -211,6 +602,8 @@
 <url><loc>https://david.jachyi.com/turck-b2n85h-qr20.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-b8141.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-bc10-m30k.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-bc10-qf55.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-bc5-qf55.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-bi8-m18-safety.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-bi8u-m18-ap6x.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-bim-unt-ap6x.html</loc></url>
@@ -221,6 +614,7 @@
 <url><loc>https://david.jachyi.com/turck-cabinet.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-cloud.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-cmvt-m8.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-cmvt-qr20-iolx3-h1141.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-connectivity.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-control.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-dr15s-m30e.html</loc></url>
@@ -261,6 +655,24 @@
 <url><loc>https://david.jachyi.com/turck-ru130u-m18e.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-safety.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-sc26-2e.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-capacitive.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-cylinder.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-flow.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-inclination.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-inductive-m12.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-inductive-m18.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-inductive-m30.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-inductive-m8.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-inductive.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-level.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-ni50u-bim-unt.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-photoelectric.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-position.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-pressure.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-radar.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-temperature.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-ultrasonic.html</loc></url>
+<url><loc>https://david.jachyi.com/turck-sensors-vibration.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-sensors.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-slsr14-450.html</loc></url>
 <url><loc>https://david.jachyi.com/turck-ssa-eb1p.html</loc></url>
@@ -383,283 +795,4 @@
 <url><loc>https://david.jachyi.com/wago-topjob-s.html</loc></url>
 <url><loc>https://david.jachyi.com/wago-x-com.html</loc></url>
 <url><loc>https://david.jachyi.com/wago.html</loc></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-inductive-m8.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-inductive-m12.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-inductive-m18.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-inductive-m30.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-ni50u-bim-unt.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-inductive.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-photoelectric.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-capacitive.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-cylinder.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-ultrasonic.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-radar.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-position.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-inclination.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-pressure.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-temperature.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-level.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-flow.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-sensors-vibration.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-cmvt-qr20-iolx3-h1141.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/faq.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://david.jachyi.com/turck-bc5-qf55.html</loc></url>
-  <url><loc>https://david.jachyi.com/turck-bc10-qf55.html</loc></url>
-  <url><loc>https://david.jachyi.com/proface-pfxgp4501tadw.html</loc></url>
-  <url><loc>https://david.jachyi.com/proface-pfxgm4301tad.html</loc></url>
-  <url><loc>https://david.jachyi.com/aci.html</loc></url>
-  <url><loc>https://david.jachyi.com/aci-a-ex6.html</loc></url>
-  <url><loc>https://david.jachyi.com/aci-a-x6.html</loc></url>
-  <url><loc>https://david.jachyi.com/aci-a-x3.html</loc></url>
-  <url><loc>https://david.jachyi.com/fuji-hmi.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-base.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-cases.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-comm-ctrl.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-comm-device.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-comm-pc.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-comm-sx.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-cpu.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-esx.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-expert.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-fb.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-fnc160ac20.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-fnc360ac20.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-function.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-io.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1awh6mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ax04mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ax08imr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ax08vmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh4dgmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh4mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh4pt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh4tc.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh6gpt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh8gtc.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh8igmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh8imr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh8vgmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1axh8vmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ay02mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh2mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh4igmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh4imr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh4vgmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh4vmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh8imr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh8vhrmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ayh8vmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bp13.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bp13d.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bp13s.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs03.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs06.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs08.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs08d.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs08s.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs11.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs11d.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs11s.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs13.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs13d.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1bs13s.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fdmy.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fhc2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fhc2mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fhc2mr1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fhc8.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fhp2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fma2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fmm1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fmp2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fmu1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1fpi4.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1las2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ldn1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lds1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1let1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lfl3.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ljp1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ljs1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lle1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lll2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1llw1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lol1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lol2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lpd1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lpe1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lpl1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lps1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrd1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrj1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrm1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrp1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrs1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrs2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrs3.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrs4.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrs5.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lrt1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lru1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lsl1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ltl1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lts1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1lwe1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ph08.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ph16.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pm256e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pm256h.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pm48e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pm48r.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ps117r.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ps245r.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ps32.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ps32r.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ps74d.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1ps74r.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu048e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu2048e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu2256e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu256e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1s22.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1s42.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1s81.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1s91.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1w1606t.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1w1606u.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1w3206t.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1w3206u.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1w6406t.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1w6406u.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x0810.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x0811.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x1606w.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x1607w.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x1610.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x1611ri.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x3202w.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x3206a.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x3206w.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1x6406w.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y08r00.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y08r04.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y08s.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y08t0902.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y08u0902.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y16r08.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y16t09p6.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y16t10p2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y16u09p6.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y32t09p1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y32t09p1a.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y32u09p1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y64t09p1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1y64u09p1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np2lbh1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np2loe1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np2lrp1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1dw16t65dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1dx1606dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1dy08r07dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1dy16t05dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1jw16t65dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1jx1606dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1jy08r07dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1jy16t05dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1lw11r80dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1lx1606dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1ly08r07dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1sfhp4dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1sw16t65dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1sx1606dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1sy08r07dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1sy16t05dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1tw16t65dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1tx1606dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1ty08r07dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr1ty16t05dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2dw32t65dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2dx3206dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2dy16r07dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2dy32t05dt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2jax08imrdt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2jax08vmrdt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2jay04imrdt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nr2jay04vmrdt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nu2axh2mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nu2ayh2vmr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nu2fhc2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nu2vpa1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nu2x3206w.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-nu2y32t09p6.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-optical.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-positioning.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-power.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-standard.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-asc.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0aw06mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0ax06mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0ax06pt.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0ax16tc.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0ay02mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e08r3.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e08t0.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e08t3.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e08x3.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e16r0.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e16t0.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e24r34.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0e24t31.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0falc1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0flc1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0laet1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0lars3.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0lars5.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa14t34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa24t31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa24t34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa32t31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa32t34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa40t31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa40t34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa60t31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pa60t34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb14r34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb24r31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb24r34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb32r31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb32r34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb40r31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb40r34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb60r31c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0pb60r34c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0s2.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na0s4.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na3aw03mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na3ay02mr.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na3laet1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na3lars1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na3lars3.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na3lars5.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-na3lawe1.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1096e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1c096e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pm048en.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pm048rn.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu048en.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu096en.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu128en.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu1512h.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pu256en.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pubm048c.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-spf.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-sph.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1c128e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1c256e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1c512e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1128e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1256e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-np1pa1512e.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://david.jachyi.com/fuji-plc-sph3000.html</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
