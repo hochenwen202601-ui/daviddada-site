@@ -111,3 +111,14 @@ body.aci{--acc:#22b8cf}
 #search-results span{color:#c3cad4;font-size:.9rem}
 #search-count{position:absolute;right:0;top:calc(100% + 8px);color:#c3cad4;margin:0;font-size:.85rem;white-space:normal;text-align:right;max-width:calc(100vw - 32px)}
 @media(max-width:700px){.site-search input{width:132px}#search-results{width:min(420px,calc(100vw - 32px))}}
+
+/* 手機水平溢出修復（2026-12-22）：Pro-face 卡片表格第一欄長型號串、下拉選單靠右溢出 */
+@media(max-width:700px){
+body.proface tbody td:first-child{white-space:normal}
+td,th,p,li,small{overflow-wrap:anywhere}
+figure{margin-left:0;margin-right:0}
+.navitem{position:static}
+.submenu{left:0;right:0;min-width:0;max-width:100%}
+.aci-nav .submenu{left:0;right:0}
+.tablewrap{max-width:100%}
+}
