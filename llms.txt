@@ -17,6 +17,7 @@
 - [富士電機 MONITOUCH V9 系列全產品 | 大衛工控資訊站](https://david.jachyi.com/fuji-v9.html)
 - [富士電機 HMI 人機界面與 PLC 可程式控制器｜大衛工控資訊站](https://david.jachyi.com/fuji.html)
 - [富士電機 HMI 人機界面總覽｜MONITOUCH／TECHNOSHOT｜大衛工控資訊站](https://david.jachyi.com/fuji-hmi.html)
+- [富士電機 HMI 停產說明 | 大衛工控資訊站](https://david.jachyi.com/fuji-hmi-discontinued.html)
 - [富士電機 底板｜MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-base.html)
 - [富士電機 PLC 適用案例｜SPH3000MM｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-cases.html)
 - [富士電機 控制器層級通訊模組｜MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-comm-ctrl.html)
