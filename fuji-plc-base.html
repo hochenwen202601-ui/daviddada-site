@@ -6,7 +6,7 @@
 <meta name="description" content="富士電機 MICREX-SX PLC 底板：NP1BS-03、NP1BS-06、NP1BS-08、NP1BS-11、NP1BS-13、NP1BP-13、NP1BS-08S、NP1BS-11S 等 14 個型號的名稱與關鍵規格，點選型號看詳細頁。">
 <link rel="canonical" href="https://david.jachyi.com/fuji-plc-base.html">
 <title>富士電機 底板｜MICREX-SX PLC｜大衛工控資訊站</title>
-<link rel="stylesheet" href="style.css?v=20261222d">
+<link rel="stylesheet" href="style.css?v=20261222h">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="展誼國際有限公司">
 <meta name="keywords" content="工業自動化,富士電機,MONITOUCH,TECHNOSHOT,MICREX-SX,SPH3000,SPH3000MM,HMI,PLC,NP1BS-03,NP1BS-06,NP1BS-08,NP1BS-11,NP1BS-13,NP1BP-13,NP1BS-08S,NP1BS-11S,NP1BS-13S,NP1BP-13S">
@@ -203,7 +203,7 @@ a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-plc.html">PLC 可程式控制器</a><span class="sep">›</span><a href="fuji-plc-sph.html">MICREX-SX SPH 系列</a><span class="sep">›</span>底板</p>
   <h1>底板</h1>
   <p class="lead">安裝電源、CPU 與各種模組的底板，分標準型、高性能型、附站號設定開關型與熱插拔型，插槽數 3～13 槽。底板左端必須裝電源模組。</p>
-  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-system.jpg" alt="SPH3000MM 系統構成" style="width:320px;max-width:100%"><figcaption class="figcap">SPH3000MM 系統構成（型錄圖）：電源模組與各種模組裝於底板（SX BUS），SPH3000MM 以 E-SX BUS連接。</figcaption></figure>
+  <figure class="hero-photo"><picture><source type="image/avif" srcset="/api/img?p=fuji-plc-system-c3af7616-350w.avif 350w, /api/img?p=fuji-plc-system-c3af7616-700w.avif 700w" sizes="(max-width:640px) 92vw, 700px"><source type="image/webp" srcset="/api/img?p=fuji-plc-system-c3af7616-350w.webp 350w, /api/img?p=fuji-plc-system-c3af7616-700w.webp 700w" sizes="(max-width:640px) 92vw, 700px"><img data-full="/api/img?p=fuji-plc-system-c3af7616-700w.webp" width="700" height="695" loading="lazy" decoding="async" src="/api/img?p=fuji-plc-system-c3af7616-700w.jpg" alt="SPH3000MM 系統構成" style="width:320px;max-width:100%"></picture><figcaption class="figcap">SPH3000MM 系統構成（型錄圖）：電源模組與各種模組裝於底板（SX BUS），SPH3000MM 以 E-SX BUS連接。</figcaption></figure>
   <section><h2>標準／高性能底板</h2><div class="tablewrap"><table class="model-table"><thead><tr><th>型號</th><th>名稱與關鍵規格</th></tr></thead><tbody>
 <tr><td><a href="fuji-plc-np1bs03.html">NP1BS-03</a></td><td>標準底板<br><span style="color:var(--sub)">3 插槽，處理器匯流排 2 插槽；附安裝金具</span></td></tr>
 <tr><td><a href="fuji-plc-np1bs06.html">NP1BS-06</a></td><td>標準底板<br><span style="color:var(--sub)">6 插槽，處理器匯流排 4 插槽</span></td></tr>
@@ -234,7 +234,7 @@ a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 </script>
-<script defer src="images.js"></script><script defer src="images-fuji-plc.js?v=20261222"></script><script>
+<script>
 (function(){
  var inp=document.getElementById('site-search-input');if(!inp)return;
  var box=document.getElementById('search-results'),cnt=document.getElementById('search-count'),loading=false;
@@ -278,7 +278,7 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <div class="lightbox" id="lightbox"><img alt=""></div>
 <script>
 (function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
-document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.dataset.full||i.currentSrc||i.src;im.alt=i.alt;lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
 </script>

@@ -6,7 +6,7 @@
 <meta name="description" content="富士電機 MICREX-SX PLC CPU 模組：NP1PU-048E、NP1PU-256E、NP1PU2-048E、NP1PU2-256E、NP1PM-48R、NP1PM-48E、NP1PM-256E、NP1PM-256H 等 16 個型號的名稱與關鍵規格，點選型號看詳細頁。">
 <link rel="canonical" href="https://david.jachyi.com/fuji-plc-cpu.html">
 <title>富士電機 CPU 模組｜MICREX-SX PLC｜大衛工控資訊站</title>
-<link rel="stylesheet" href="style.css?v=20261222d">
+<link rel="stylesheet" href="style.css?v=20261222h">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="展誼國際有限公司">
 <meta name="keywords" content="工業自動化,富士電機,MONITOUCH,TECHNOSHOT,MICREX-SX,SPH3000,SPH3000MM,HMI,PLC,NP1PU-048E,NP1PU-256E,NP1PU2-048E,NP1PU2-256E,NP1PM-48R,NP1PM-48E,NP1PM-256E,NP1PM-256H,NP1PS-32,NP1PS-32R">
@@ -203,7 +203,7 @@ a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-plc.html">PLC 可程式控制器</a><span class="sep">›</span><a href="fuji-plc-sph.html">MICREX-SX SPH 系列</a><span class="sep">›</span>CPU 模組</p>
   <h1>CPU 模組</h1>
   <p class="lead">MICREX-SX SPH 系列的 CPU 模組：SPH3000 與高速 E-SX BUS型 SPH3000MM 為型錄主推機種，現行世代 SPH3300／SPH2200／SPH5000 與仍在販售的 SPH2000、SPH300 一併列出，SPH200／SPH300EX 為舊系列供對照與換機參考。點選型號可看詳細規格。</p>
-  <figure class="hero-photo"><img loading="lazy" decoding="async" src="assets/fuji-plc-hero.jpg" alt="MICREX-SX SPH3000 系列" style="width:320px;max-width:100%"><figcaption class="figcap">MICREX-SX SPH3000 系列機組（型錄照片，系列示意，非單一型號）。</figcaption></figure>
+  <figure class="hero-photo"><picture><source type="image/avif" srcset="/api/img?p=fuji-plc-hero-4cf2ca6e-350w.avif 350w, /api/img?p=fuji-plc-hero-4cf2ca6e-570w.avif 570w" sizes="(max-width:640px) 92vw, 700px"><source type="image/webp" srcset="/api/img?p=fuji-plc-hero-4cf2ca6e-350w.webp 350w, /api/img?p=fuji-plc-hero-4cf2ca6e-570w.webp 570w" sizes="(max-width:640px) 92vw, 700px"><img data-full="/api/img?p=fuji-plc-hero-4cf2ca6e-570w.webp" width="570" height="959" loading="lazy" decoding="async" src="/api/img?p=fuji-plc-hero-4cf2ca6e-570w.jpg" alt="MICREX-SX SPH3000 系列" style="width:320px;max-width:100%"></picture><figcaption class="figcap">MICREX-SX SPH3000 系列機組（型錄照片，系列示意，非單一型號）。</figcaption></figure>
   <section><h2>現行世代 CPU（SPH3300／SPH2200／SPH5000）</h2><div class="tablewrap"><table class="model-table"><thead><tr><th>型號</th><th>名稱與關鍵規格</th></tr></thead><tbody>
 <tr><td><a href="fuji-plc-np1pu048en.html">NP1PU-048EN</a></td><td>SPH3300 CPU 模組<br><span style="color:var(--sub)">48K 步，5 ns 起</span></td></tr>
 <tr><td><a href="fuji-plc-np1pu096en.html">NP1PU-096EN</a></td><td>SPH3300 CPU 模組<br><span style="color:var(--sub)">96K 步，5 ns 起</span></td></tr>
@@ -254,7 +254,7 @@ a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 </script>
-<script defer src="images.js"></script><script defer src="images-fuji-plc.js?v=20261222"></script><script>
+<script>
 (function(){
  var inp=document.getElementById('site-search-input');if(!inp)return;
  var box=document.getElementById('search-results'),cnt=document.getElementById('search-count'),loading=false;
@@ -298,7 +298,7 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <div class="lightbox" id="lightbox"><img alt=""></div>
 <script>
 (function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
-document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.dataset.full||i.currentSrc||i.src;im.alt=i.alt;lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
 </script>

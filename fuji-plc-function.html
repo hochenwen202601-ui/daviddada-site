@@ -6,7 +6,7 @@
 <meta name="description" content="富士電機 MICREX-SX PLC 功能模組：NP1F-MU1、NP1F-PI4、NP1F-MM1、NP1F-DMY 等 4 個型號的名稱與關鍵規格，點選型號看詳細頁。">
 <link rel="canonical" href="https://david.jachyi.com/fuji-plc-function.html">
 <title>富士電機 功能模組｜MICREX-SX PLC｜大衛工控資訊站</title>
-<link rel="stylesheet" href="style.css?v=20261222d">
+<link rel="stylesheet" href="style.css?v=20261222h">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="展誼國際有限公司">
 <meta name="keywords" content="工業自動化,富士電機,MONITOUCH,TECHNOSHOT,MICREX-SX,SPH3000,SPH3000MM,HMI,PLC,NP1F-MU1,NP1F-PI4,NP1F-MM1,NP1F-DMY">
@@ -219,7 +219,7 @@ a.row b{font-size:clamp(1.25rem,3vw,1.6rem)}
 document.querySelectorAll('.subbtn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=b.closest('.navitem');var o=i.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(){document.querySelectorAll('.navitem.open').forEach(function(i){i.classList.remove('open')})});
 </script>
-<script defer src="images.js"></script><script defer src="images-fuji-plc.js?v=20261222"></script><script>
+<script>
 (function(){
  var inp=document.getElementById('site-search-input');if(!inp)return;
  var box=document.getElementById('search-results'),cnt=document.getElementById('search-count'),loading=false;
@@ -263,7 +263,7 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <div class="lightbox" id="lightbox"><img alt=""></div>
 <script>
 (function(){var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
-document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('open')})});
+document.querySelectorAll('.hero-photo img').forEach(function(i){i.addEventListener('click',function(){im.src=i.dataset.full||i.currentSrc||i.src;im.alt=i.alt;lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')})})();
 </script>
