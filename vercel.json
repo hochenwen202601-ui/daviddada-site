@@ -37,7 +37,7 @@
       "has": [
         {
           "type": "host",
-          "value": "daviddada.jachyi.com"
+          "value": "daviddada\\.jachyi\\.com"
         }
       ],
       "destination": "https://david.jachyi.com/:path*",
