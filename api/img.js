@@ -10,7 +10,7 @@ function shardOf(name) {
     crc ^= name.charCodeAt(i);
     for (let k = 0; k < 8; k++) crc = (crc >>> 1) ^ (0xedb88320 & -(crc & 1));
   }
-  return ((crc ^ 0xffffffff) >>> 0) % 8 + 1;
+  return ((crc ^ 0xffffffff) >>> 0) % 32 + 1;
 }
 
 const TYPES = { avif: 'image/avif', webp: 'image/webp', jpg: 'image/jpeg' };
@@ -41,9 +41,9 @@ export default async function handler(req, res) {
   } else {
     let pipe = sharp(src);
     if (width && width < srcW) pipe = pipe.resize({ width });
-    if (ext === 'avif') pipe = pipe.avif({ quality: 55, effort: 4 });
+    if (ext === 'avif') pipe = pipe.avif({ quality: 55, effort: 1 });
     else if (ext === 'webp') pipe = pipe.webp({ quality: 80 });
-    else pipe = pipe.jpeg({ quality: 82, mozjpeg: true });
+    else pipe = pipe.jpeg({ quality: 82 });
     out = await pipe.toBuffer();
   }
   res.setHeader('Content-Type', TYPES[ext]);
