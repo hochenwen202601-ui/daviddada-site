@@ -122,3 +122,5 @@ figure{margin-left:0;margin-right:0}
 .aci-nav .submenu{left:0;right:0}
 .tablewrap{max-width:100%}
 }
+
+picture{display:contents}

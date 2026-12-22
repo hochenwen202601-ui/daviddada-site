@@ -6,7 +6,7 @@
 <meta name="description" content="Pro-face（普羅菲斯）人機介面總覽：進階型、基礎型、入門型三大等級，GP6000、ST6000、GP4000、SP5000、ET6000 等系列型號與規格介紹。">
 <link rel="canonical" href="https://david.jachyi.com/proface.html">
 <title>Pro-face 總覽｜Pro-face｜大衛工控資訊站</title>
-<link rel="stylesheet" href="style.css?v=20261222d">
+<link rel="stylesheet" href="style.css?v=20261222h">
 <style>
 .crumb{margin-top:26px;color:var(--sub);font-size:.92rem}
 .crumb a{text-decoration:none}.crumb a:hover{color:var(--acc)}
@@ -202,9 +202,9 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(77,163,232,.22);border-ra
 
 <p class="lead">Pro-face（普羅菲斯）人機介面分三個等級：進階型功能最完整、基礎型主力機種、入門型剛好夠用。依等級往下選系列，再看詳細型號。</p>
 <div class="rows">
-<a class="row" href="proface-advanced.html"><img class="thumb" src="assets/img-37b30d474e.jpg" alt="進階型 HMI" style="width:150px;max-width:100%" loading="lazy"><b>進階型 HMI</b><span>GP6000、SP5000、SP5000X、GP4000H、GP4000R</span></a>
-<a class="row" href="proface-basic.html"><img class="thumb" src="assets/img-9bf2d15c1d.jpg" alt="基礎型 HMI" style="width:150px;max-width:100%" loading="lazy"><b>基礎型 HMI</b><span>GP4000、ST6000、STM6000、STC6000、STW6000、LT4000M、GP4100</span></a>
-<a class="row" href="proface-entry.html"><img class="thumb" src="assets/img-46a96c1da5.jpg" alt="入門型 HMI" style="width:150px;max-width:100%" loading="lazy"><b>入門型 HMI</b><span>ET6000 系列</span></a>
+<a class="row" href="proface-advanced.html"><picture><source type="image/avif" srcset="/api/img?p=img-37b30d474e-98cbcf56-350w.avif 350w, /api/img?p=img-37b30d474e-98cbcf56-700w.avif 700w" sizes="(max-width:640px) 92vw, 700px"><source type="image/webp" srcset="/api/img?p=img-37b30d474e-98cbcf56-350w.webp 350w, /api/img?p=img-37b30d474e-98cbcf56-700w.webp 700w" sizes="(max-width:640px) 92vw, 700px"><img data-full="/api/img?p=img-37b30d474e-98cbcf56-700w.webp" width="700" height="531" class="thumb" src="/api/img?p=img-37b30d474e-98cbcf56-700w.jpg" alt="進階型 HMI" style="width:150px;max-width:100%" loading="lazy"></picture><b>進階型 HMI</b><span>GP6000、SP5000、SP5000X、GP4000H、GP4000R</span></a>
+<a class="row" href="proface-basic.html"><picture><source type="image/avif" srcset="/api/img?p=img-9bf2d15c1d-8ee0e285-350w.avif 350w, /api/img?p=img-9bf2d15c1d-8ee0e285-700w.avif 700w" sizes="(max-width:640px) 92vw, 700px"><source type="image/webp" srcset="/api/img?p=img-9bf2d15c1d-8ee0e285-350w.webp 350w, /api/img?p=img-9bf2d15c1d-8ee0e285-700w.webp 700w" sizes="(max-width:640px) 92vw, 700px"><img data-full="/api/img?p=img-9bf2d15c1d-8ee0e285-700w.webp" width="700" height="466" class="thumb" src="/api/img?p=img-9bf2d15c1d-8ee0e285-700w.jpg" alt="基礎型 HMI" style="width:150px;max-width:100%" loading="lazy"></picture><b>基礎型 HMI</b><span>GP4000、ST6000、STM6000、STC6000、STW6000、LT4000M、GP4100</span></a>
+<a class="row" href="proface-entry.html"><picture><source type="image/avif" srcset="/api/img?p=img-46a96c1da5-7edef272-350w.avif 350w, /api/img?p=img-46a96c1da5-7edef272-700w.avif 700w" sizes="(max-width:640px) 92vw, 700px"><source type="image/webp" srcset="/api/img?p=img-46a96c1da5-7edef272-350w.webp 350w, /api/img?p=img-46a96c1da5-7edef272-700w.webp 700w" sizes="(max-width:640px) 92vw, 700px"><img data-full="/api/img?p=img-46a96c1da5-7edef272-700w.webp" width="700" height="531" class="thumb" src="/api/img?p=img-46a96c1da5-7edef272-700w.jpg" alt="入門型 HMI" style="width:150px;max-width:100%" loading="lazy"></picture><b>入門型 HMI</b><span>ET6000 系列</span></a>
 </div>
 <footer class="copyright">
   <p>版權所有 © 2026 <a href="contact.html">大衛工控資訊站</a>，保留所有權利。產品名稱與商標屬原廠所有。</p>
@@ -217,11 +217,11 @@ document.addEventListener('click',function(){document.querySelectorAll('.navitem
 <div class="lightbox" id="lightbox" role="dialog" aria-label="放大照片"><figure><img loading="lazy" decoding="async" alt=""><figcaption></figcaption></figure></div>
 <script>
 var lb=document.getElementById('lightbox');
-document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('click',function(){lb.querySelector('img').src=t.src;lb.querySelector('img').alt=t.alt;lb.querySelector('figcaption').textContent=t.alt+'（點任意處關閉）';lb.classList.add('open')})});
+document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('click',function(){lb.querySelector('img').src=t.dataset.full||t.currentSrc||t.src;lb.querySelector('img').alt=t.alt;lb.querySelector('figcaption').textContent=t.alt+'（點任意處關閉）';lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
 </script>
-<script defer src="images.js"></script><script defer src="images-turck.js"></script><script>
+<script>
 (function(){
  var inp=document.getElementById('site-search-input');if(!inp)return;
  var box=document.getElementById('search-results'),cnt=document.getElementById('search-count'),loading=false;
