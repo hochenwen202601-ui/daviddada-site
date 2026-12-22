@@ -1,13 +1,13 @@
 export default function middleware(request) {
-  const host = request.headers.get('host') || '';
-  if (host === 'daviddada.jachyi.com') {
-    const url = new URL(request.url);
+  const url = new URL(request.url);
+  if (url.hostname === 'daviddada.jachyi.com') {
     url.protocol = 'https:';
-    url.host = 'david.jachyi.com';
+    url.hostname = 'david.jachyi.com';
+    url.port = '';
     return Response.redirect(url.toString(), 308);
   }
 }
 
 export const config = {
-  matcher: '/:path*',
+  matcher: '/(.*)',
 };
