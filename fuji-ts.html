@@ -55,7 +55,18 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
 @media(max-width:700px){a.row{padding:14px 42px 14px 14px}h3 a,section ul:has(>li>a) li a{padding:8px 10px}}
 @media (prefers-reduced-motion:reduce){a.row,h3 a,section ul:has(>li>a) li a,td a,.rel-list a,.tree a{transition:none}a.row:hover,h3 a:hover,section ul:has(>li>a) li a:hover,td a:hover,.rel-list a:hover,.tree a:hover{transform:none}}
 </style>
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261222c"><link rel="apple-touch-icon" href="favicon.svg?v=20261222c"><meta property="og:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"></head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261222c"><link rel="apple-touch-icon" href="favicon.svg?v=20261222c"><meta property="og:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"><style>
+.hmi-models{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:16px 0}
+.hmi-models a{display:block;border:1.5px solid #e5483d;border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit;background:var(--panel);transition:transform .15s,box-shadow .15s}
+.hmi-models a:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(229,72,61,.35)}
+.hmi-models b{display:block;font-size:1.05rem}
+.hmi-models span{display:block;color:var(--sub);font-size:.9rem;margin-top:4px}
+.hmi-models img{display:block;width:100%;height:150px;object-fit:contain;background:#fff;border-radius:8px;padding:6px;box-sizing:border-box;margin-bottom:10px}
+.hmi-models .go{color:#e5483d;font-weight:700;margin-top:8px}
+.catlink{color:#e5483d;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.catlink:hover{text-shadow:0 0 8px rgba(229,72,61,.55)}
+</style>
+</head>
 <body class="fuji sub">
 <div class="wrap">
   <nav class="nav">
@@ -200,7 +211,7 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-hmi.html">HMI 人機界面</a><span class="sep">›</span>TS 系列</p>
 
   <h1>TECHNOSHOT TS 系列</h1>
-  <p class="lead">富士電機（HAKKO 電機）的小型人機介面系列，包含 5.7 吋的 TS2000 與 7／10.2 吋寬螢幕的 TS1000 Smart。體積小、價格親民，適合小型設備與舊型 5.7 吋人機的換機。</p>
+  <p class="lead">富士電機（発紘電機）的小型人機介面系列，包含 5.7 吋的 TS2000 與 7／10.2 吋寬螢幕的 TS1000 Smart。體積小、價格親民，適合小型設備與舊型 5.7 吋人機的換機。</p>
   <div class="facts">
     <div><b>兩個子系列</b><span>TS2000（5.7 吋）、TS1000 Smart（7／10.2 吋寬螢幕）</span></div>
     <div><b>顯示</b><span>TFT 彩色 LCD，65,536 色，類比電阻式觸控</span></div>
@@ -212,22 +223,26 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
     <div class="tablewrap"><table>
       <thead><tr><th>機種</th><th>尺寸／解析度</th><th>乙太網路</th><th>說明</th><th>開孔（mm）</th></tr></thead>
       <tbody>
-        <tr><td><img class="thumb" src="assets/img-03fb10eb7b.jpg" alt="TECHNOSHOT TS2060 5.7 吋人機介面" style="width:52px" loading="lazy">TS2060</td><td>5.7 吋／320 × 240</td><td>無</td><td>畫面記憶體 2.5 MB，USB mini-B</td><td>174.0×131.0</td></tr>
-        <tr><td><img class="thumb" src="assets/img-03fb10eb7b.jpg" alt="TECHNOSHOT TS2060i 5.7 吋人機介面" style="width:52px" loading="lazy">TS2060i</td><td>5.7 吋／320 × 240</td><td>有</td><td>畫面記憶體 10.5 MB，另有 SD 卡槽與 USB-A</td><td>174.0×131.0</td></tr>
+        <tr><td><img class="thumb" src="assets/img-03fb10eb7b.jpg" alt="TECHNOSHOT TS2060 5.7 吋人機介面" style="width:52px" loading="lazy"><a class="catlink" href="fuji-ts-ts2060.html">TS2060 →</a></td><td>5.7 吋／320 × 240</td><td>無</td><td>畫面記憶體 2.5 MB，USB mini-B</td><td>174.0×131.0</td></tr>
+        <tr><td><img class="thumb" src="assets/img-03fb10eb7b.jpg" alt="TECHNOSHOT TS2060i 5.7 吋人機介面" style="width:52px" loading="lazy"><a class="catlink" href="fuji-ts-ts2060.html">TS2060i →</a></td><td>5.7 吋／320 × 240</td><td>有</td><td>畫面記憶體 10.5 MB，另有 SD 卡槽與 USB-A</td><td>174.0×131.0</td></tr>
       </tbody></table></div>
     <p class="note">面板開孔與舊型 5.7 吋 MONITOUCH 相容，舊設備換機不必改鈑金；正面有 6 顆功能鍵。</p>
   </section>
+  <section><h3>TS2000（5.7 吋） 分類入口</h3><p>先選尺寸／型式分類，再進下一層看全部變化型 →</p><div class="hmi-models"><a href="fuji-ts-ts2060.html"><img src="assets/img-03fb10eb7b.jpg" alt="TS2060／TS2060i 人機介面" loading="lazy"><b>TS2060／TS2060i</b><span>TS2000・5.7 吋・320×240・共 2 型</span><span class="go">查看本分類全部型號 →</span></a></div></section>
+
   <section>
     <h2>TS1000 Smart（7／10.2 吋寬螢幕）</h2>
     <div class="tablewrap"><table>
       <thead><tr><th>機種</th><th>尺寸／解析度</th><th>乙太網路</th><th>面板開孔</th></tr></thead>
       <tbody>
-        <tr><td><img class="thumb" src="assets/img-f2b77dcfc9.jpg" alt="TECHNOSHOT TS1070S 7 吋寬螢幕人機介面" style="width:62px" loading="lazy">TS1070S</td><td>7 吋寬螢幕／800 × 480</td><td>無</td><td>189 × 134 mm</td></tr>
-        <tr><td><img class="thumb" src="assets/img-f2b77dcfc9.jpg" alt="TECHNOSHOT TS1070Si 7 吋寬螢幕人機介面" style="width:62px" loading="lazy">TS1070Si</td><td>7 吋寬螢幕／800 × 480</td><td>有</td><td>189 × 134 mm</td></tr>
-        <tr><td><img class="thumb" src="assets/img-4c781e00f1.jpg" alt="TECHNOSHOT TS1100Si 10.2 吋寬螢幕人機介面" style="width:80px" loading="lazy">TS1100Si</td><td>10.2 吋寬螢幕／800 × 480</td><td>有</td><td>257 × 199 mm</td></tr>
+        <tr><td><img class="thumb" src="assets/img-f2b77dcfc9.jpg" alt="TECHNOSHOT TS1070S 7 吋寬螢幕人機介面" style="width:62px" loading="lazy"><a class="catlink" href="fuji-ts-ts1070.html">TS1070S →</a></td><td>7 吋寬螢幕／800 × 480</td><td>無</td><td>189 × 134 mm</td></tr>
+        <tr><td><img class="thumb" src="assets/img-f2b77dcfc9.jpg" alt="TECHNOSHOT TS1070Si 7 吋寬螢幕人機介面" style="width:62px" loading="lazy"><a class="catlink" href="fuji-ts-ts1070.html">TS1070Si →</a></td><td>7 吋寬螢幕／800 × 480</td><td>有</td><td>189 × 134 mm</td></tr>
+        <tr><td><img class="thumb" src="assets/img-4c781e00f1.jpg" alt="TECHNOSHOT TS1100Si 10.2 吋寬螢幕人機介面" style="width:80px" loading="lazy"><a class="catlink" href="fuji-ts-ts1100.html">TS1100Si →</a></td><td>10.2 吋寬螢幕／800 × 480</td><td>有</td><td>257 × 199 mm</td></tr>
       </tbody></table></div>
     <p class="note">照片為原廠系列外觀，縮圖大小依螢幕尺寸比例縮放，點照片可放大。另有黑色邊框無標誌型（型號尾碼 U126）。舊 TS1000 系列已停產，由 TS1000 Smart 接替。</p>
   </section>
+  <section><h3>TS1000 Smart（7／10.2 吋寬螢幕） 分類入口</h3><p>先選尺寸／型式分類，再進下一層看全部變化型 →</p><div class="hmi-models"><a href="fuji-ts-ts1070.html"><img src="assets/img-f2b77dcfc9.jpg" alt="TS1070S／TS1070Si 人機介面" loading="lazy"><b>TS1070S／TS1070Si</b><span>TS1000 Smart・7 吋寬螢幕・800×480（含已停產型號）・共 5 型</span><span class="go">查看本分類全部型號 →</span></a><a href="fuji-ts-ts1100.html"><img src="assets/img-4c781e00f1.jpg" alt="TS1100Si 人機介面" loading="lazy"><b>TS1100Si</b><span>TS1000 Smart・10.2 吋寬螢幕・800×480（含已停產型號）・共 4 型</span><span class="go">查看本分類全部型號 →</span></a></div></section>
+
   <section>
     <h2>系列特點</h2>
     <div class="rows">
@@ -238,13 +253,7 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
     </div>
     <p class="note">各機種供貨情形請以原廠與代理商最新資料為準；需要更大畫面或完整網路功能可評估 TS4000 或 V10。</p>
   </section>
-  <section>
-    <h2>官方資料</h2>
-    <div class="rows">
-      <a class="row" href="https://www.monitouch.fujielectric.com/site/technoshot-t/" target="_blank" rel="noopener"><b>TECHNOSHOT 官方頁</b><span>富士電機／HAKKO 電機 TS 系列產品資訊</span></a>
-      <a class="row" href="fuji-ts4000.html"><b>TS4000 系列全產品</b><span>寬螢幕基本型 7～15.6 吋全機種</span></a>
-    </div>
-  </section>
+  
   <section><h2>網站樹狀分支</h2><div class="tree">
       <div><a href="index.html">首頁</a></div>
       <div class="lv1">├ <a href="turck.html">TURCK 圖爾克</a></div>
@@ -253,18 +262,17 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
       <div class="lv2">├ <a href="fuji-v9.html">V9 系列</a></div>
       <div class="lv2">├ <span class="here">TS 系列（本頁）</span></div>
       <div class="lv2">└ <a href="fuji-ts4000.html">TS4000 系列</a></div>
-  </div></section>
+  
+  <section>
+    <h2>官方資料</h2>
+    <div class="rows">
+      <a class="row" href="https://www.monitouch.fujielectric.com/site/technoshot-t/" target="_blank" rel="noopener"><b>TECHNOSHOT 官方頁</b><span>富士電機／発紘電機 TS 系列產品資訊</span></a>
+      <a class="row" href="fuji-ts4000.html"><b>TS4000 系列全產品</b><span>寬螢幕基本型 7～15.6 吋全機種</span></a>
+    </div>
+  </section>
+</div></section>
 
-</div>
-<style>
-.hmi-models{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:16px 0}
-.hmi-models a{display:block;border:1.5px solid #e5483d;border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit;background:var(--panel);transition:transform .15s,box-shadow .15s}
-.hmi-models a:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(229,72,61,.35)}
-.hmi-models b{display:block;font-size:1.05rem}
-.hmi-models span{display:block;color:var(--sub);font-size:.9rem;margin-top:4px}
-.hmi-models .go{color:#e5483d;font-weight:700;margin-top:8px}
-</style>
-<section><h2>TS 全部型號（11 型）</h2><p>點選型號卡片，進入單機詳細介紹頁 →</p><div class="hmi-models"><a href="fuji-hmi-ts2060.html"><b>TS2060</b><span>5.7吋・320 × 240</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts2060i.html"><b>TS2060i</b><span>5.7吋・320 × 240</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1070s.html"><b>TS1070S（已停產）</b><span>7.0吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1070si.html"><b>TS1070Si（已停產）</b><span>7.0吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1100si.html"><b>TS1100Si（已停產）</b><span>10.2吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1070.html"><b>TS1070（已停產）</b><span>7.0吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1070i.html"><b>TS1070i（已停產）</b><span>7.0吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1071i.html"><b>TS1071i（已停產）</b><span>7.0吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1100.html"><b>TS1100（已停產）</b><span>10.2吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1100i.html"><b>TS1100i（已停產）</b><span>10.2吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-ts1101i.html"><b>TS1101i（已停產）</b><span>10.2吋寬螢幕・800 × 480</span><span class="go">查看詳細說明 →</span></a></div></section>
+
 <footer class="copyright">
   <p>版權所有 © 2026 <a href="contact.html">大衛工控資訊站</a>，保留所有權利。產品名稱與商標屬原廠所有。</p>
 </footer>

@@ -55,7 +55,18 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
 @media(max-width:700px){a.row{padding:14px 42px 14px 14px}h3 a,section ul:has(>li>a) li a{padding:8px 10px}}
 @media (prefers-reduced-motion:reduce){a.row,h3 a,section ul:has(>li>a) li a,td a,.rel-list a,.tree a{transition:none}a.row:hover,h3 a:hover,section ul:has(>li>a) li a:hover,td a:hover,.rel-list a:hover,.tree a:hover{transform:none}}
 </style>
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261222c"><link rel="apple-touch-icon" href="favicon.svg?v=20261222c"><meta property="og:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"></head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261222c"><link rel="apple-touch-icon" href="favicon.svg?v=20261222c"><meta property="og:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://david.jachyi.com/api/og-logo?v=20261222c"><style>
+.hmi-models{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:16px 0}
+.hmi-models a{display:block;border:1.5px solid #e5483d;border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit;background:var(--panel);transition:transform .15s,box-shadow .15s}
+.hmi-models a:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(229,72,61,.35)}
+.hmi-models b{display:block;font-size:1.05rem}
+.hmi-models span{display:block;color:var(--sub);font-size:.9rem;margin-top:4px}
+.hmi-models img{display:block;width:100%;height:150px;object-fit:contain;background:#fff;border-radius:8px;padding:6px;box-sizing:border-box;margin-bottom:10px}
+.hmi-models .go{color:#e5483d;font-weight:700;margin-top:8px}
+.catlink{color:#e5483d;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.catlink:hover{text-shadow:0 0 8px rgba(229,72,61,.55)}
+</style>
+</head>
 <body class="fuji sub">
 <div class="wrap">
   <nav class="nav">
@@ -200,7 +211,7 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
   <p class="crumb"><a href="index.html">首頁</a><span class="sep">›</span><a href="fuji.html">富士電機</a><span class="sep">›</span><a href="fuji-hmi.html">HMI 人機界面</a><span class="sep">›</span>V10 系列</p>
 
   <h1>MONITOUCH V10 系列</h1>
-  <p class="lead">富士電機（HAKKO 電機）新一代高速人機介面，V9 Standard 的後繼機種。四核心 CPU 讓畫面繪製、操作、通訊、啟動與傳輸全面提速，面板開孔與 V9 相容，舊設備換機不必改鈑金。</p>
+  <p class="lead">富士電機（発紘電機）新一代高速人機介面，V9 Standard 的後繼機種。四核心 CPU 讓畫面繪製、操作、通訊、啟動與傳輸全面提速，面板開孔與 V9 相容，舊設備換機不必改鈑金。</p>
 
   <div class="facts">
     <div><b>尺寸</b><span>8.4、10.4、12.1、15 吋四種</span></div>
@@ -215,15 +226,17 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
       <table>
         <thead><tr><th>機種</th><th>尺寸／解析度</th><th>電源</th><th>說明</th><th>開孔（mm）</th></tr></thead>
         <tbody>
-          <tr><td><img class="thumb" src="assets/img-7af8e54e17.jpg" alt="MONITOUCH V10 8.4 吋 人機介面" style="width:58px" loading="lazy">V1008iSD</td><td>8.4 吋／800 × 600</td><td>24 V DC</td><td>最小尺寸，適合小型設備與控制箱門板</td><td>220.5×165.5</td></tr>
-          <tr><td><img class="thumb" src="assets/img-102920098a.jpg" alt="MONITOUCH V10 10.4 吋 人機介面" style="width:70px" loading="lazy">V1010iS／V1010iSD</td><td>10.4 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>主力尺寸，V9 的 V9100iS 後繼</td><td>289.0×216.2</td></tr>
-          <tr><td><img class="thumb" src="assets/img-4d58895047.jpg" alt="MONITOUCH V10 12.1 吋 人機介面" style="width:82px" loading="lazy">V1012iS／V1012iSD</td><td>12.1 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>畫面資訊量大的產線監控</td><td>313.0×246.2</td></tr>
-          <tr><td><img class="thumb" src="assets/img-6eeab5b2e8.jpg" alt="MONITOUCH V10 15 吋 人機介面" style="width:96px" loading="lazy">V1015iS／V1015iSD</td><td>15 吋／1024 × 768</td><td>100–240 V AC／24 V DC</td><td>最大尺寸，XGA 高解析度</td><td>369.4×299.4</td></tr>
+          <tr><td><img class="thumb" src="assets/img-7af8e54e17.jpg" alt="MONITOUCH V10 8.4 吋 人機介面" style="width:58px" loading="lazy"><a class="catlink" href="fuji-v10-v1008.html">V1008iSD →</a></td><td>8.4 吋／800 × 600</td><td>24 V DC</td><td>最小尺寸，適合小型設備與控制箱門板</td><td>220.5×165.5</td></tr>
+          <tr><td><img class="thumb" src="assets/img-102920098a.jpg" alt="MONITOUCH V10 10.4 吋 人機介面" style="width:70px" loading="lazy"><a class="catlink" href="fuji-v10-v1010.html">V1010iS／V1010iSD →</a></td><td>10.4 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>主力尺寸，V9 的 V9100iS 後繼</td><td>289.0×216.2</td></tr>
+          <tr><td><img class="thumb" src="assets/img-4d58895047.jpg" alt="MONITOUCH V10 12.1 吋 人機介面" style="width:82px" loading="lazy"><a class="catlink" href="fuji-v10-v1012.html">V1012iS／V1012iSD →</a></td><td>12.1 吋／800 × 600</td><td>100–240 V AC／24 V DC</td><td>畫面資訊量大的產線監控</td><td>313.0×246.2</td></tr>
+          <tr><td><img class="thumb" src="assets/img-6eeab5b2e8.jpg" alt="MONITOUCH V10 15 吋 人機介面" style="width:96px" loading="lazy"><a class="catlink" href="fuji-v10-v1015.html">V1015iS／V1015iSD →</a></td><td>15 吋／1024 × 768</td><td>100–240 V AC／24 V DC</td><td>最大尺寸，XGA 高解析度</td><td>369.4×299.4</td></tr>
         </tbody>
       </table>
     </div>
     <p class="note">照片為原廠各尺寸機種外觀（功能鍵位置與數量依尺寸不同），縮圖大小依螢幕尺寸比例縮放，點照片可放大。以上為淺灰色外殼基本型。型號後綴代表規格變化，見下方型號讀法；實際供貨機種以原廠與代理商最新資料為準。</p>
   </section>
+  <section><h3>全產品一覽（Standard 標準型） 分類入口</h3><p>先選尺寸／型式分類，再進下一層看全部變化型 →</p><div class="hmi-models"><a href="fuji-v10-v1008.html"><img src="assets/img-7af8e54e17.jpg" alt="V1008iSD 人機介面" loading="lazy"><b>V1008iSD</b><span>8.4 吋・800×600 (SVGA)・共 14 型</span><span class="go">查看本分類全部型號 →</span></a><a href="fuji-v10-v1010.html"><img src="assets/img-102920098a.jpg" alt="V1010iS／V1010iSD 人機介面" loading="lazy"><b>V1010iS／V1010iSD</b><span>10.4 吋・800×600 (SVGA)・共 18 型</span><span class="go">查看本分類全部型號 →</span></a><a href="fuji-v10-v1012.html"><img src="assets/img-4d58895047.jpg" alt="V1012iS／V1012iSD 人機介面" loading="lazy"><b>V1012iS／V1012iSD</b><span>12.1 吋・800×600 (SVGA)・共 18 型</span><span class="go">查看本分類全部型號 →</span></a><a href="fuji-v10-v1015.html"><img src="assets/img-6eeab5b2e8.jpg" alt="V1015iS／V1015iSD 人機介面" loading="lazy"><b>V1015iS／V1015iSD</b><span>15 吋・1024×768 (XGA)・共 18 型</span><span class="go">查看本分類全部型號 →</span></a></div></section>
+
 
   <section>
     <h2>型號讀法與變化型</h2>
@@ -265,13 +278,7 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
     <p class="note">V9 畫面資料可用組態軟體轉換給 V10；換機前請確認電源、通訊單元與特殊功能相容性。</p>
   </section>
 
-  <section>
-    <h2>官方資料</h2>
-    <div class="rows">
-      <a class="row" href="https://www.monitouch.fujielectric.com/site/v9-e/" target="_blank" rel="noopener"><b>MONITOUCH 官方站</b><span>富士電機／HAKKO 電機 MONITOUCH 產品資訊（V10／V9 系列）</span></a>
-      <a class="row" href="fuji-v9.html"><b>V9 系列全產品</b><span>前一代 V9 Advanced／Standard／Lite 全機種介紹</span></a>
-    </div>
-  </section>
+  
 
   <section>
     <h2>網站樹狀分支</h2>
@@ -281,19 +288,18 @@ p a:hover,p a:focus-visible{color:#fff;background:rgba(229,72,61,.22);border-rad
       <div class="lv1">└ <a href="fuji.html">富士電機</a></div>
       <div class="lv2">├ <span class="here">V10 系列（本頁）</span></div>
       <div class="lv2">└ <a href="fuji-v9.html">V9 系列</a></div>
+    
+  <section>
+    <h2>官方資料</h2>
+    <div class="rows">
+      <a class="row" href="https://www.monitouch.fujielectric.com/site/v9-e/" target="_blank" rel="noopener"><b>MONITOUCH 官方站</b><span>富士電機／発紘電機 MONITOUCH 產品資訊（V10／V9 系列）</span></a>
+      <a class="row" href="fuji-v9.html"><b>V9 系列全產品</b><span>前一代 V9 Advanced／Standard／Lite 全機種介紹</span></a>
     </div>
   </section>
-
 </div>
-<style>
-.hmi-models{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:16px 0}
-.hmi-models a{display:block;border:1.5px solid #e5483d;border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit;background:var(--panel);transition:transform .15s,box-shadow .15s}
-.hmi-models a:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(229,72,61,.35)}
-.hmi-models b{display:block;font-size:1.05rem}
-.hmi-models span{display:block;color:var(--sub);font-size:.9rem;margin-top:4px}
-.hmi-models .go{color:#e5483d;font-weight:700;margin-top:8px}
-</style>
-<section><h2>V10 全部型號（68 型）</h2><p>點選型號卡片，進入單機詳細介紹頁 →</p><div class="hmi-models"><a href="fuji-hmi-v1015is.html"><b>V1015iS</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isd.html"><b>V1015iSD</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isld.html"><b>V1015iSLD</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isrd.html"><b>V1015iSRD</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isb.html"><b>V1015iSB</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isbd.html"><b>V1015iSBD</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015islbd.html"><b>V1015iSLBD</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isrbd.html"><b>V1015iSRBD</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isg.html"><b>V1015iSG</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isdg.html"><b>V1015iSDG</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isldg.html"><b>V1015iSLDG</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isbg.html"><b>V1015iSBG</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isbdg.html"><b>V1015iSBDG</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015islbdg.html"><b>V1015iSLBDG</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isdc.html"><b>V1015iSDC</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isldc.html"><b>V1015iSLDC</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015isbdc.html"><b>V1015iSBDC</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1015islbdc.html"><b>V1015iSLBDC</b><span>15.0吋・1024×768 (XGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012is.html"><b>V1012iS</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isd.html"><b>V1012iSD</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isld.html"><b>V1012iSLD</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isrd.html"><b>V1012iSRD</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isb.html"><b>V1012iSB</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isbd.html"><b>V1012iSBD</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012islbd.html"><b>V1012iSLBD</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isrbd.html"><b>V1012iSRBD</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isg.html"><b>V1012iSG</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isdg.html"><b>V1012iSDG</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isldg.html"><b>V1012iSLDG</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isbg.html"><b>V1012iSBG</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isbdg.html"><b>V1012iSBDG</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012islbdg.html"><b>V1012iSLBDG</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isdc.html"><b>V1012iSDC</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isldc.html"><b>V1012iSLDC</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012isbdc.html"><b>V1012iSBDC</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1012islbdc.html"><b>V1012iSLBDC</b><span>12.1吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010is.html"><b>V1010iS</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isd.html"><b>V1010iSD</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isld.html"><b>V1010iSLD</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isrd.html"><b>V1010iSRD</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isb.html"><b>V1010iSB</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isbd.html"><b>V1010iSBD</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010islbd.html"><b>V1010iSLBD</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isrbd.html"><b>V1010iSRBD</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isg.html"><b>V1010iSG</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isdg.html"><b>V1010iSDG</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isldg.html"><b>V1010iSLDG</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isbg.html"><b>V1010iSBG</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isbdg.html"><b>V1010iSBDG</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010islbdg.html"><b>V1010iSLBDG</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isdc.html"><b>V1010iSDC</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isldc.html"><b>V1010iSLDC</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010isbdc.html"><b>V1010iSBDC</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1010islbdc.html"><b>V1010iSLBDC</b><span>10.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isd.html"><b>V1008iSD</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isld.html"><b>V1008iSLD</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isrd.html"><b>V1008iSRD</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isbd.html"><b>V1008iSBD</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008islbd.html"><b>V1008iSLBD</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isrbd.html"><b>V1008iSRBD</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isdg.html"><b>V1008iSDG</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isldg.html"><b>V1008iSLDG</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isbdg.html"><b>V1008iSBDG</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008islbdg.html"><b>V1008iSLBDG</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isdc.html"><b>V1008iSDC</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isldc.html"><b>V1008iSLDC</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008isbdc.html"><b>V1008iSBDC</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a><a href="fuji-hmi-v1008islbdc.html"><b>V1008iSLBDC</b><span>8.4吋・800×600 (SVGA)</span><span class="go">查看詳細說明 →</span></a></div></section>
+  </section>
+
+
 <footer class="copyright">
   <p>版權所有 © 2026 <a href="contact.html">大衛工控資訊站</a>，保留所有權利。產品名稱與商標屬原廠所有。</p>
 </footer>
