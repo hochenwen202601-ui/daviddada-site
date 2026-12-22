@@ -47,7 +47,8 @@ export default async function handler(req, res) {
     out = await pipe.toBuffer();
   }
   res.setHeader('Content-Type', TYPES[ext]);
-  res.setHeader('Cache-Control', 'public, max-age=31536000, s-maxage=31536000, immutable');
+  res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  res.setHeader('CDN-Cache-Control', 'public, s-maxage=31536000, immutable');
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.status(200).send(out);
 }
