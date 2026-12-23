@@ -131,3 +131,9 @@ body.sub h1{text-align:center}
 body.sub figure.hero-photo,body.sub figure.cat-hero{text-align:center;margin-left:auto;margin-right:auto}
 body.sub figure.hero-photo img,body.sub figure.cat-hero img,body.sub .prod img,body.sub img.thumb,body.sub .hmi-models img,body.sub a.row img{display:block;margin-left:auto;margin-right:auto}
 body.sub figcaption{text-align:center}
+
+/* 標題英文一行、中文一行（2026-12-23）：手機版分行置中，詞組不拆字 */
+@media(max-width:700px){
+body.sub h1 .tline{display:block;line-height:1.18}
+body.sub h1 .tph{display:inline-block;white-space:nowrap}
+}
