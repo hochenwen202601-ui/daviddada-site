@@ -1,6 +1,6 @@
 # 大衛工控資訊站
 
-展誼國際有限公司的工業自動化產品資訊站，整理 TURCK、富士電機 MONITOUCH 人機界面與 MICREX-SX PLC、永宏電機 FATEK、MOXA、Pro-face、WAGO、ACI 超音波流量計的產品系列、型號與規格。聯絡：david@jachyi.com
+展誼國際有限公司的工業自動化產品資訊站，整理 TURCK、富士電機 MONITOUCH 人機界面與 MICREX-SX PLC、永宏電機 FATEK、MOXA、Pro-face、WAGO、ACI 超音波流量計、PATLITE 派特萊網路型信號燈的產品系列、型號與規格。聯絡：david@jachyi.com
 
 ## 主要頁面
 
@@ -843,3 +843,29 @@
 - [富士電機 MONITOUCH V9 V9100iW／V9101iW 分類 | 大衛工控資訊站](https://david.jachyi.com/fuji-v9-v9100w.html)
 - [富士電機 MONITOUCH V9 V9120iS／V9120iSD 分類 | 大衛工控資訊站](https://david.jachyi.com/fuji-v9-v9120s.html)
 - [富士電機 MONITOUCH V9 V9150iX／V9150iXD 分類 | 大衛工控資訊站](https://david.jachyi.com/fuji-v9-v9150x.html)
+- [PATLITE 配件與支架｜大衛工控資訊站](https://david.jachyi.com/patlite-accessories.html)
+- [PATLITE ADP-001 AC 變壓器｜大衛工控資訊站](https://david.jachyi.com/patlite-adp-001.html)
+- [PATLITE 介面轉換器｜大衛工控資訊站](https://david.jachyi.com/patlite-converter.html)
+- [PATLITE LA6-PoE Φ60 智慧型信號燈（支援 PoE）｜大衛工控資訊站](https://david.jachyi.com/patlite-la6-poe.html)
+- [PATLITE 乙太網路信號燈｜大衛工控資訊站](https://david.jachyi.com/patlite-lan.html)
+- [PATLITE LR5-LAN 系列 Φ50 LED 信號燈（Ethernet／EtherNet/IP 控制）｜大衛工控資訊站](https://david.jachyi.com/patlite-lr5-lan.html)
+- [PATLITE LR6-USB USB 多層信號燈（Φ60）｜大衛工控資訊站](https://david.jachyi.com/patlite-lr6-usb.html)
+- [PATLITE NBM-ANG NBM 安裝支架｜大衛工控資訊站](https://david.jachyi.com/patlite-nbm-ang.html)
+- [PATLITE NBM-D88N 網路監視器介面轉換器｜大衛工控資訊站](https://david.jachyi.com/patlite-nbm.html)
+- [PATLITE NE-USB USB 型一燈七色指示燈｜大衛工控資訊站](https://david.jachyi.com/patlite-ne-usb.html)
+- [PATLITE NH-001 壁掛支架｜大衛工控資訊站](https://david.jachyi.com/patlite-nh-001.html)
+- [PATLITE NH-002 隔板支架｜大衛工控資訊站](https://david.jachyi.com/patlite-nh-002.html)
+- [PATLITE NH-PST 隔板支架｜大衛工控資訊站](https://david.jachyi.com/patlite-nh-pst.html)
+- [PATLITE NH-WST 壁掛安裝托架｜大衛工控資訊站](https://david.jachyi.com/patlite-nh-wst.html)
+- [PATLITE NH-WST2 壁掛支架｜大衛工控資訊站](https://david.jachyi.com/patlite-nh-wst2.html)
+- [PATLITE NHB4 / NHB6 雲端網路監控信號燈｜大衛工控資訊站](https://david.jachyi.com/patlite-nhb.html)
+- [PATLITE NHP-TF 遮光片 Ø40（5 片裝）｜大衛工控資訊站](https://david.jachyi.com/patlite-nhp-tf.html)
+- [PATLITE NHV4 / NHV6 MP3 雲端網路監控信號燈｜大衛工控資訊站](https://david.jachyi.com/patlite-nhv.html)
+- [PATLITE PHC-D08 USB／RS-232C 8 通道介面轉換器｜大衛工控資訊站](https://david.jachyi.com/patlite-phc-d08.html)
+- [PATLITE PHE-3FB3 φ40 介面轉換器型信號燈｜大衛工控資訊站](https://david.jachyi.com/patlite-phe-3fb3.html)
+- [PATLITE SZP-004W/U/K 上支架（Ø60 訊號裝置用）｜大衛工控資訊站](https://david.jachyi.com/patlite-szp-004.html)
+- [PATLITE SZW-002W 桌面安裝支架｜大衛工控資訊站](https://david.jachyi.com/patlite-szw-002w.html)
+- [PATLITE SZW-060W 桌上固定座｜大衛工控資訊站](https://david.jachyi.com/patlite-szw-060w.html)
+- [PATLITE USB／RS-232C 信號燈｜大衛工控資訊站](https://david.jachyi.com/patlite-usb.html)
+- [PATLITE WE-LAN 網路半月型壁掛式信號燈｜大衛工控資訊站](https://david.jachyi.com/patlite-we-lan.html)
+- [PATLITE 派特萊網路型產品｜大衛工控資訊站](https://david.jachyi.com/patlite.html)
