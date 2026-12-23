@@ -39,15 +39,6 @@ footer{text-align:center;color:#b9b2a0;font-size:15px;padding:10px 16px 44px}
 <p class="sub">帽子歌后 · 1953–2012 · 歌唱之旅逐年紀念</p>
 </header>
 <nav><a href="fff.html" class=on>1968–1977</a><a href="fff-1978.html">1978–1987</a><a href="fff-1988.html">1988–1997</a><a href="fff-1998.html">1998–2007</a><a href="fff-2008.html">2008–2012</a></nav>
-<div class="player">
-<p style="margin:0 0 6px;font-size:22px;font-weight:700;color:#f3d27a">🎵 《掌聲響起》</p>
-<p style="margin:0 0 14px">1986 年歌林唱片同名專輯，陳桂芬作詞、陳進興作曲</p>
-<div style="position:relative;width:100%;max-width:640px;margin:0 auto;aspect-ratio:16/9">
-<iframe id="song" src="https://www.youtube-nocookie.com/embed/lMdyf1JflHE?autoplay=1&playsinline=1&enablejsapi=1&rel=0" title="鳳飛飛《掌聲響起》" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px"></iframe>
-</div>
-<p id="songhint" style="margin:12px 0 0;font-size:19px;font-weight:700;color:#f3d27a">點任意處開始播放《掌聲響起》</p>
-<p style="margin:6px 0 0;font-size:14px;color:#b9b2a0">音源由金企鵝唱片提供至 YouTube</p>
-</div>
 <main>
 <section class="year" id="y1968">
 <h2>1968 年</h2>
@@ -128,27 +119,6 @@ footer{text-align:center;color:#b9b2a0;font-size:15px;padding:10px 16px 44px}
 var lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
 document.querySelectorAll('.year img').forEach(function(im){im.addEventListener('click',function(){lbi.src=im.src;lbc.textContent=im.alt;lb.classList.add('open');});});
 
-// autoplay attempt + one-tap fallback
-(function(){
-var f=document.getElementById('song'); if(!f) return;
-var hint=document.getElementById('songhint');
-function cmd(func,args){try{f.contentWindow.postMessage(JSON.stringify({event:'command',func:func,args:args||[]}),'https://www.youtube-nocookie.com');}catch(e){}}
-function tryPlay(){cmd('unMute');cmd('setVolume',[100]);cmd('playVideo');}
-f.addEventListener('load',function(){
-  try{f.contentWindow.postMessage(JSON.stringify({event:'listening',id:'song'}),'https://www.youtube-nocookie.com');}catch(e){}
-  tryPlay(); setTimeout(tryPlay,800); setTimeout(tryPlay,2000);
-});
-window.addEventListener('message',function(e){
-  if(e.origin!=='https://www.youtube-nocookie.com') return;
-  try{var d=typeof e.data==='string'?JSON.parse(e.data):e.data;
-    if(d && d.info && d.info.playerState===1 && hint){hint.style.display='none';}
-  }catch(err){}
-});
-document.addEventListener('pointerdown',function once(){
-  tryPlay(); if(hint) hint.style.display='none';
-  document.removeEventListener('pointerdown',once);
-});
-})();
 
 lb.addEventListener('click',function(){lb.classList.remove('open');lbi.src='';});
 </script>
