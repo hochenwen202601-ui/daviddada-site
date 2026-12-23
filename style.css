@@ -125,3 +125,9 @@ figure{margin-left:0;margin-right:0}
 }
 
 picture{display:contents}
+
+/* 全站八品牌產品標題與圖片置中（2026-12-23） */
+body.sub h1{text-align:center}
+body.sub figure.hero-photo,body.sub figure.cat-hero{text-align:center;margin-left:auto;margin-right:auto}
+body.sub figure.hero-photo img,body.sub figure.cat-hero img,body.sub .prod img,body.sub img.thumb,body.sub .hmi-models img,body.sub a.row img{display:block;margin-left:auto;margin-right:auto}
+body.sub figcaption{text-align:center}
