@@ -135,3 +135,16 @@ body.sub figcaption{text-align:center}
 /* 標題英文一行、中文一行（2026-12-23）：手機與電腦版皆分行置中，詞組不拆字 */
 body.sub h1 .tline{display:block;line-height:1.18}
 body.sub h1 .tph{display:inline-block;white-space:nowrap}
+
+/* 全站卡片文字置中（2026-12-23）：八品牌，標題與說明，手機電腦皆置中 */
+body .row,body .row b,body .row span{text-align:center}
+body .brand-card,body .aci-card,body .fuji-card,body .pat-card{text-align:center;align-items:center}
+body .brand-card b,body .brand-card span,body .brand-card em,
+body .aci-card b,body .aci-card span,body .aci-card em,
+body .fuji-card b,body .fuji-card span,body .fuji-card em,
+body .pat-card b,body .pat-card span,body .pat-card em{text-align:center}
+body .hmi-models a,body .hmi-models b,body .hmi-models span,body .hmi-models .go{text-align:center}
+body .facts div{text-align:center}
+body .rel-list,body .tree,body .chips{justify-content:center}
+body .rel-list a,body .tree a,body .chip{text-align:center;justify-content:center}
+body section ul:has(>li>a){text-align:center}
