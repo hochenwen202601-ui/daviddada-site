@@ -148,3 +148,8 @@ body .facts div{text-align:center}
 body .rel-list,body .tree,body .chips{justify-content:center}
 body .rel-list a,body .tree a,body .chip{text-align:center;justify-content:center}
 body section ul:has(>li>a){text-align:center}
+
+/* 相關型號置中卡片（2026-12-23 SEO 內鏈） */
+body .rel-list{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;line-height:1.5}
+body .rel-list a{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:10px 16px;border:1px solid var(--acc);border-radius:12px;background:var(--panel);text-decoration:none;font-weight:700;transition:transform .15s,background .15s}
+body .rel-list a:hover{transform:translateY(-2px);background:rgba(255,255,255,.06)}
