@@ -174,3 +174,31 @@ table.spec .sub{display:block;color:var(--sub);font-size:.92rem}
 table.spec a{color:#8ab4ff;text-decoration:underline}
 @media(max-width:700px){table.spec{font-size:1rem}table.spec td{padding:15px 14px}table.spec td:first-child{width:38%}.overview-box{padding:2px 16px}}
 @media(min-width:701px){table.spec td:first-child{width:28%}.feat-grid{grid-template-columns:1fr 1fr}.feat-grid div:nth-child(odd){border-right:1px solid var(--rail)}.feat-grid div:nth-last-child(2){border-bottom:0}.overview-box p{max-width:72ch;margin-left:auto;margin-right:auto}}
+/* MOXA list pages: spec-table frame, compact */
+body.moxa-list .lead{margin:10px 0 0;line-height:1.55}
+body.moxa-list h1{margin-top:18px}
+body.moxa-list .port-head{margin:18px 0 0;padding:10px 14px;background:#1d232c;border:1px solid var(--rail);border-bottom:0;border-radius:6px 6px 0 0;text-align:center;font-size:1.2rem}
+body.moxa-list .speed-head{margin:0;padding:7px 14px;background:var(--panel);border:1px solid var(--rail);border-bottom:0;text-align:center;color:var(--sub);font-size:1rem}
+body.moxa-list .model-group{margin:0;border:1px solid var(--rail);border-bottom:0;background:var(--panel)}
+body.moxa-list .model-group:last-of-type{border-bottom:1px solid var(--rail);border-radius:0 0 6px 6px;margin-bottom:6px}
+body.moxa-list .model-group>h3{margin:0;padding:8px 12px;background:#1d232c;border-bottom:1px solid var(--rail);text-align:center;font-size:1.05rem;line-height:1.35}
+body.moxa-list .model-group ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr)}
+body.moxa-list .model-group li{margin:0;padding:0;border-right:1px solid var(--rail);border-bottom:1px solid var(--rail);text-align:center}
+body.moxa-list .model-group li:nth-child(2n){border-right:0}
+body.moxa-list .model-group li a{display:block;padding:8px 6px;text-decoration:none;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+body.moxa-list .model-group li a:hover{background:rgba(255,255,255,.06);color:var(--acc)}
+body.moxa-list .managed-group .port-head{border:0;border-bottom:1px solid var(--rail);border-radius:0;margin:0}
+body.moxa-list .managed-group .rows{margin:0;border-top:0;display:grid;grid-template-columns:1fr}
+body.moxa-list .managed-group a.row{padding:10px 12px;gap:4px;border-bottom:1px solid var(--rail)}
+body.moxa-list .managed-group a.row:last-child{border-bottom:0}
+body.moxa-list .managed-group a.row b{font-size:1.25rem}
+body.moxa-list .managed-group a.row span{font-size:.92rem;line-height:1.5}
+body.moxa-list .managed-group a.row img{width:84px!important}
+@media(min-width:701px){
+ body.moxa-list .model-group ul{grid-template-columns:repeat(4,1fr)}
+ body.moxa-list .model-group li:nth-child(2n){border-right:1px solid var(--rail)}
+ body.moxa-list .model-group li:nth-child(4n){border-right:0}
+ body.moxa-list .managed-group .rows{grid-template-columns:1fr 1fr}
+ body.moxa-list .managed-group a.row:nth-child(odd){border-right:1px solid var(--rail)}
+}
+
