@@ -4,10 +4,10 @@
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 body.turck{--acc:#f2c230}
-body.fuji{--acc:#e5483d}
-body.fatek{--acc:#3fae6a}
+body.fuji{--acc:#2f8fe0}
+body.fatek{--acc:#4a6cf7}
 body.proface{--acc:#4da3e8}
-body.moxa{--acc:#e87722}
+body.moxa{--acc:#6abe30}
 *,*::before,*::after{box-sizing:inherit}
 html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden}
 body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;line-height:1.7}
@@ -97,7 +97,7 @@ body.proface tbody td[data-label]:not(:first-child)::before{content:attr(data-la
 }
 
 body.aci{--acc:#22b8cf}
-body.patlite{--acc:#ff5a3c}
+body.patlite{--acc:#ff3b30}
 .aci-nav .submenu{left:auto;right:-12px}
 @media(max-width:700px){.aci-nav .submenu{left:-8px;right:auto}}
 .site-search{position:relative;z-index:5;margin-left:auto;max-width:100%}
@@ -156,7 +156,7 @@ body .rel-list a:hover{transform:translateY(-2px);background:rgba(255,255,255,.0
 
 /* MOXA 樣板（2026-12-25）：Excel 格子規格表，分隔一目了然 */
 .spec-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 4px}
-.spec-chips span{border:1px solid var(--acc);border-radius:999px;padding:6px 16px;font-weight:700;background:rgba(232,119,34,.12)}
+.spec-chips span{border:1px solid var(--acc);border-radius:999px;padding:6px 16px;font-weight:700;background:rgba(106,190,48,.12)}
 .feat-grid{display:grid;grid-template-columns:1fr;gap:0;margin-top:14px;border:1px solid var(--rail);border-radius:6px;overflow:hidden;background:var(--panel)}
 .feat-grid div{border-bottom:1px solid var(--rail);padding:9px 14px;background:var(--panel);color:#fff;text-align:left;line-height:1.45;font-size:.98rem}
 .feat-grid .sub{color:var(--sub)!important}
@@ -224,8 +224,8 @@ body.moxa-list .managed-group a.row:last-child:nth-child(odd){grid-column:1/-1;j
 }
 
 /* MOXA list: series title in card flow, unified card bg (2026-12-25 Ho) */
-body.moxa-list .model-group li a,body.moxa-list .managed-group a.row{background:#2b211b;color:#fff}
-body.moxa-list .model-group li a:hover,body.moxa-list .model-group li a:focus-visible,body.moxa-list .managed-group a.row:hover,body.moxa-list .managed-group a.row:focus-visible{background:#2b211b;color:#fff;border-color:#e87722}
+body.moxa-list .model-group li a,body.moxa-list .managed-group a.row{background:#1e2b1b;color:#fff}
+body.moxa-list .model-group li a:hover,body.moxa-list .model-group li a:focus-visible,body.moxa-list .managed-group a.row:hover,body.moxa-list .managed-group a.row:focus-visible{background:#1e2b1b;color:#fff;border-color:#6abe30}
 body.moxa-list .model-group li.series-card a{font-size:1.02rem}
 body.moxa-list .model-group li:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 @media(min-width:701px){body.moxa-list .model-group li.series-card a{font-size:1.1rem}}
