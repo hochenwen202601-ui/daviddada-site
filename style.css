@@ -164,13 +164,13 @@ body .rel-list a:hover{transform:translateY(-2px);background:rgba(255,255,255,.0
 .overview-box{border:1px solid #2e3642;border-radius:12px;padding:6px 22px;margin-top:16px;background:var(--panel)}
 .overview-box p{line-height:1.9}
 /* MOXA 規格表白底風格（2026-12-25 Ho 截圖）：白底淺灰格線、左欄淺灰底、右欄白底、深灰大字 */
-.spec-group{margin-top:22px;border:1px solid #d7dee8;border-radius:6px;overflow:hidden;background:#fff}
-.spec-group>h3{margin:0;padding:14px 18px;background:#e8edf3;border-bottom:1px solid #d7dee8;color:#2f3a4a;font-size:1.15rem;text-align:center}
-.spec-group>h3 small{display:block;color:#64748b;font-weight:500;font-size:.88rem;margin-top:2px}
-table.spec{width:100%;min-width:0;border-collapse:collapse;background:#fff;color:#334155;font-size:1.02rem}
-table.spec td{border:1px solid #d7dee8;padding:16px 18px;vertical-align:middle;line-height:1.75;overflow-wrap:anywhere;background:#fff;color:#334155}
-table.spec td:first-child{width:34%;font-weight:600;background:#f4f6fa;color:#2f3a4a;white-space:normal}
-table.spec .sub{display:block;color:#64748b;font-size:.92rem}
-table.spec a{color:#1d4ed8;text-decoration:underline}
+.spec-group{margin-top:22px;border:1px solid var(--rail);border-radius:6px;overflow:hidden;background:var(--panel)}
+.spec-group>h3{margin:0;padding:14px 18px;background:#1d232c;border-bottom:1px solid var(--rail);color:#fff;font-size:1.15rem;text-align:center}
+.spec-group>h3 small{display:block;color:var(--sub);font-weight:500;font-size:.88rem;margin-top:2px}
+table.spec{width:100%;min-width:0;border-collapse:collapse;background:var(--panel);color:#fff;font-size:1.02rem}
+table.spec td{border:1px solid var(--rail);padding:16px 18px;vertical-align:middle;line-height:1.75;overflow-wrap:anywhere;background:var(--panel);color:#fff}
+table.spec td:first-child{width:34%;font-weight:600;background:#1d232c;color:#fff;white-space:normal}
+table.spec .sub{display:block;color:var(--sub);font-size:.92rem}
+table.spec a{color:#8ab4ff;text-decoration:underline}
 @media(max-width:700px){table.spec{font-size:1rem}table.spec td{padding:15px 14px}table.spec td:first-child{width:38%}.overview-box{padding:2px 16px}}
 @media(min-width:701px){table.spec td:first-child{width:28%}.feat-grid{grid-template-columns:1fr 1fr}.feat-grid div:nth-child(odd){border-right:1px solid var(--rail)}.feat-grid div:nth-last-child(2){border-bottom:0}.overview-box p{max-width:72ch;margin-left:auto;margin-right:auto}}
