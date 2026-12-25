@@ -245,3 +245,5 @@ body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a
 }
 
 .brand-logo-wrap{text-align:center;margin:18px auto 6px}.brand-logo{display:inline-block;height:64px;width:auto;max-width:min(280px,78vw);object-fit:contain;background:#fff;border-radius:12px;padding:10px 18px;box-sizing:content-box}
+
+.brand-logo-small{display:block;height:32px;width:auto;max-width:min(140px,60vw);object-fit:contain;background:#fff;border-radius:8px;padding:5px 9px;margin:0 auto 10px;box-sizing:content-box}
