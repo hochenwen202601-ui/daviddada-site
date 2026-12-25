@@ -260,3 +260,4 @@ body .rel-list>a.current::after{content:none}
 .inductive-table td:nth-child(2),.inductive-table th:nth-child(2){white-space:nowrap;min-width:9.5ch}
 .inductive-table td:nth-child(3){white-space:nowrap}
 @media(max-width:700px){.inductive-table td,.inductive-table th{overflow-wrap:normal}}
+body .spf-group-title{text-align:center;margin:18px 0 4px;font-size:1.05rem}
