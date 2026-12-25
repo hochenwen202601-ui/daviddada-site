@@ -244,6 +244,6 @@ body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a
  body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 }
 
-.brand-logo-wrap{text-align:center;margin:18px auto 6px}.brand-logo{display:inline-block;height:64px;width:auto;max-width:min(280px,78vw);object-fit:contain;background:#fff;border-radius:12px;padding:10px 18px;box-sizing:content-box}
+.brand-logo-wrap{text-align:center;margin:8px auto 14px}.brand-logo{display:inline-block;height:32px;width:auto;max-width:min(280px,78vw);object-fit:contain;background:#fff;border-radius:8px;padding:5px 10px;box-sizing:content-box}
 
-.brand-logo-small{display:block;height:32px;width:auto;max-width:min(140px,60vw);object-fit:contain;background:#fff;border-radius:8px;padding:5px 9px;margin:0 auto 10px;box-sizing:content-box}
+.brand-logo-small{display:block;height:16px;width:auto;max-width:min(120px,60vw);object-fit:contain;background:#fff;border-radius:6px;padding:3px 6px;margin:6px auto 8px;box-sizing:content-box}
