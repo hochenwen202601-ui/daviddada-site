@@ -222,3 +222,10 @@ body.moxa-list .managed-group a.row:last-child:nth-child(odd){grid-column:1/-1;j
  body.moxa-list .managed-group a.row span{font-size:.92rem;line-height:1.5}
  body.moxa-list .managed-group a.row img{width:84px!important}
 }
+
+/* MOXA list: series title in card flow, unified card bg (2026-12-25 Ho) */
+body.moxa-list .model-group li a,body.moxa-list .managed-group a.row{background:#2b211b;color:#fff}
+body.moxa-list .model-group li a:hover,body.moxa-list .model-group li a:focus-visible,body.moxa-list .managed-group a.row:hover,body.moxa-list .managed-group a.row:focus-visible{background:#2b211b;color:#fff;border-color:#e87722}
+body.moxa-list .model-group li.series-card a{font-size:1.02rem}
+body.moxa-list .model-group li:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+@media(min-width:701px){body.moxa-list .model-group li.series-card a{font-size:1.1rem}}
