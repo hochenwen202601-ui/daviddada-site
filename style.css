@@ -233,3 +233,13 @@ body.moxa-list .model-group li:last-child:nth-child(odd){grid-column:auto;justif
 /* MOXA managed cards: text inside frame (2026-12-25 Ho) */
 body.moxa-list .managed-group a.row{grid-template-columns:1fr;min-width:0;overflow:hidden;box-sizing:border-box}
 body.moxa-list .managed-group a.row b,body.moxa-list .managed-group a.row span{min-width:0;overflow-wrap:anywhere}
+
+/* 全站型號頁底小卡片兩兩對齊（2026-12-25 Ho）：手機兩欄等寬、長字兩行、等高 */
+body.sub section ul:has(>li>a),body.sub .rel-list,body.sub .chips{display:grid!important;grid-template-columns:repeat(2,1fr);gap:8px;list-style:none;padding:0;margin:14px 0}
+body.sub section ul:has(>li>a)>li{display:flex;margin:0;padding:0;min-width:0}
+body.sub section ul:has(>li>a)>li>a,body.sub section ul:has(>li>a)>li>b,body.sub .rel-list>a,body.sub .chips>a,body.sub .chips>.chip{display:flex!important;width:100%;height:100%;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-width:0;overflow-wrap:anywhere;word-break:break-word;line-height:1.35;padding:10px 8px}
+body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 4px)}
+@media(min-width:701px){
+ body.sub section ul:has(>li>a),body.sub .rel-list,body.sub .chips{grid-template-columns:repeat(4,1fr)}
+ body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+}
