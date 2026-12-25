@@ -153,3 +153,20 @@ body section ul:has(>li>a){text-align:center}
 body .rel-list{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;line-height:1.5}
 body .rel-list a{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:10px 16px;border:1px solid var(--acc);border-radius:12px;background:var(--panel);text-decoration:none;font-weight:700;transition:transform .15s,background .15s}
 body .rel-list a:hover{transform:translateY(-2px);background:rgba(255,255,255,.06)}
+
+/* MOXA 樣板（2026-12-25）：Excel 格子規格表，分隔一目了然 */
+.spec-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 4px}
+.spec-chips span{border:1px solid var(--acc);border-radius:999px;padding:6px 16px;font-weight:700;background:rgba(232,119,34,.12)}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:16px}
+.feat-grid div{border:1px solid #2e3642;border-left:4px solid var(--acc);border-radius:10px;padding:14px 16px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015));text-align:center;line-height:1.6}
+.overview-box{border:1px solid #2e3642;border-radius:12px;padding:6px 22px;margin-top:16px;background:var(--panel)}
+.overview-box p{line-height:1.9}
+.spec-group{margin-top:22px;border:1px solid #39424f;border-radius:10px;overflow:hidden}
+.spec-group>h3{margin:0;padding:12px 18px;background:rgba(232,119,34,.18);border-bottom:2px solid var(--acc);font-size:1.12rem;text-align:center}
+.spec-group>h3 small{display:block;color:var(--sub);font-weight:500;font-size:.85rem}
+table.spec{width:100%;min-width:0;border-collapse:collapse;font-size:.96rem}
+table.spec td{border:1px solid #2e3642;padding:11px 16px;vertical-align:top;line-height:1.65;overflow-wrap:anywhere}
+table.spec td:first-child{width:34%;font-weight:700;background:rgba(255,255,255,.04);white-space:normal}
+table.spec tr:nth-child(even) td:last-child{background:rgba(255,255,255,.02)}
+table.spec .sub{display:block;color:var(--sub);font-size:.9rem}
+@media(max-width:700px){table.spec td{padding:10px 12px}table.spec td:first-child{width:38%}.overview-box{padding:2px 16px}}
