@@ -161,13 +161,14 @@ body .rel-list a:hover{transform:translateY(-2px);background:rgba(255,255,255,.0
 .feat-grid div{border:1px solid #2e3642;border-left:4px solid var(--acc);border-radius:10px;padding:14px 16px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015));text-align:center;line-height:1.6}
 .overview-box{border:1px solid #2e3642;border-radius:12px;padding:6px 22px;margin-top:16px;background:var(--panel)}
 .overview-box p{line-height:1.9}
-.spec-group{margin-top:22px;border:1px solid #39424f;border-radius:10px;overflow:hidden}
-.spec-group>h3{margin:0;padding:12px 18px;background:rgba(232,119,34,.18);border-bottom:2px solid var(--acc);font-size:1.12rem;text-align:center}
-.spec-group>h3 small{display:block;color:var(--sub);font-weight:500;font-size:.85rem}
-table.spec{width:100%;min-width:0;border-collapse:collapse;font-size:.96rem}
-table.spec td{border:1px solid #2e3642;padding:11px 16px;vertical-align:top;line-height:1.65;overflow-wrap:anywhere}
-table.spec td:first-child{width:34%;font-weight:700;background:rgba(255,255,255,.04);white-space:normal}
-table.spec tr:nth-child(even) td:last-child{background:rgba(255,255,255,.02)}
-table.spec .sub{display:block;color:var(--sub);font-size:.9rem}
-@media(max-width:700px){table.spec td{padding:10px 12px}table.spec td:first-child{width:38%}.overview-box{padding:2px 16px}}
-@media(min-width:701px){table.spec td:first-child{width:24%}.feat-grid{grid-template-columns:repeat(3,1fr)}.overview-box p{max-width:72ch;margin-left:auto;margin-right:auto}}
+/* MOXA 規格表白底風格（2026-12-25 Ho 截圖）：白底淺灰格線、左欄淺灰底、右欄白底、深灰大字 */
+.spec-group{margin-top:22px;border:1px solid #d7dee8;border-radius:6px;overflow:hidden;background:#fff}
+.spec-group>h3{margin:0;padding:14px 18px;background:#e8edf3;border-bottom:1px solid #d7dee8;color:#2f3a4a;font-size:1.15rem;text-align:center}
+.spec-group>h3 small{display:block;color:#64748b;font-weight:500;font-size:.88rem;margin-top:2px}
+table.spec{width:100%;min-width:0;border-collapse:collapse;background:#fff;color:#334155;font-size:1.02rem}
+table.spec td{border:1px solid #d7dee8;padding:16px 18px;vertical-align:middle;line-height:1.75;overflow-wrap:anywhere;background:#fff;color:#334155}
+table.spec td:first-child{width:34%;font-weight:600;background:#f4f6fa;color:#2f3a4a;white-space:normal}
+table.spec .sub{display:block;color:#64748b;font-size:.92rem}
+table.spec a{color:#1d4ed8;text-decoration:underline}
+@media(max-width:700px){table.spec{font-size:1rem}table.spec td{padding:15px 14px}table.spec td:first-child{width:38%}.overview-box{padding:2px 16px}}
+@media(min-width:701px){table.spec td:first-child{width:28%}.feat-grid{grid-template-columns:repeat(3,1fr)}.overview-box p{max-width:72ch;margin-left:auto;margin-right:auto}}
