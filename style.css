@@ -157,9 +157,9 @@ body .rel-list a:hover{transform:translateY(-2px);background:rgba(255,255,255,.0
 /* MOXA 樣板（2026-12-25）：Excel 格子規格表，分隔一目了然 */
 .spec-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 4px}
 .spec-chips span{border:1px solid var(--acc);border-radius:999px;padding:6px 16px;font-weight:700;background:rgba(232,119,34,.12)}
-.feat-grid{display:grid;grid-template-columns:1fr;gap:0;margin-top:14px;border:1px solid #d7dee8;border-radius:6px;overflow:hidden;background:#fff}
-.feat-grid div{border-bottom:1px solid #d7dee8;padding:9px 14px;background:#fff;color:#334155;text-align:left;line-height:1.45;font-size:.98rem}
-.feat-grid .sub{color:#64748b!important}
+.feat-grid{display:grid;grid-template-columns:1fr;gap:0;margin-top:14px;border:1px solid var(--rail);border-radius:6px;overflow:hidden;background:var(--panel)}
+.feat-grid div{border-bottom:1px solid var(--rail);padding:9px 14px;background:var(--panel);color:#fff;text-align:left;line-height:1.45;font-size:.98rem}
+.feat-grid .sub{color:var(--sub)!important}
 .feat-grid div:last-child{border-bottom:0}
 .overview-box{border:1px solid #2e3642;border-radius:12px;padding:6px 22px;margin-top:16px;background:var(--panel)}
 .overview-box p{line-height:1.9}
@@ -173,4 +173,4 @@ table.spec td:first-child{width:34%;font-weight:600;background:#f4f6fa;color:#2f
 table.spec .sub{display:block;color:#64748b;font-size:.92rem}
 table.spec a{color:#1d4ed8;text-decoration:underline}
 @media(max-width:700px){table.spec{font-size:1rem}table.spec td{padding:15px 14px}table.spec td:first-child{width:38%}.overview-box{padding:2px 16px}}
-@media(min-width:701px){table.spec td:first-child{width:28%}.feat-grid{grid-template-columns:1fr 1fr}.feat-grid div:nth-child(odd){border-right:1px solid #d7dee8}.feat-grid div:nth-last-child(2){border-bottom:0}.overview-box p{max-width:72ch;margin-left:auto;margin-right:auto}}
+@media(min-width:701px){table.spec td:first-child{width:28%}.feat-grid{grid-template-columns:1fr 1fr}.feat-grid div:nth-child(odd){border-right:1px solid var(--rail)}.feat-grid div:nth-last-child(2){border-bottom:0}.overview-box p{max-width:72ch;margin-left:auto;margin-right:auto}}
