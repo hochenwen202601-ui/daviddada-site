@@ -246,4 +246,4 @@ body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a
 
 .brand-logo-wrap{text-align:center;margin:8px auto 14px}.brand-logo{display:inline-block;height:32px;width:auto;max-width:min(280px,78vw);object-fit:contain;background:#fff;border-radius:8px;padding:5px 10px;box-sizing:content-box}
 
-.brand-logo-small{display:block;height:16px;width:auto;max-width:min(120px,60vw);object-fit:contain;background:#fff;border-radius:6px;padding:3px 6px;margin:6px auto 8px;box-sizing:content-box}
+.brand-card img.brand-logo-small{display:block;height:16px;width:auto;max-width:min(120px,60vw);object-fit:contain;background:#fff;border-radius:6px;padding:0 6px;margin:6px auto 8px;box-sizing:content-box}
