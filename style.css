@@ -170,3 +170,4 @@ table.spec td:first-child{width:34%;font-weight:700;background:rgba(255,255,255,
 table.spec tr:nth-child(even) td:last-child{background:rgba(255,255,255,.02)}
 table.spec .sub{display:block;color:var(--sub);font-size:.9rem}
 @media(max-width:700px){table.spec td{padding:10px 12px}table.spec td:first-child{width:38%}.overview-box{padding:2px 16px}}
+@media(min-width:701px){table.spec td:first-child{width:24%}.feat-grid{grid-template-columns:repeat(3,1fr)}.overview-box p{max-width:72ch;margin-left:auto;margin-right:auto}}
