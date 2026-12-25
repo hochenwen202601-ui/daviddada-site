@@ -243,3 +243,5 @@ body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a
  body.sub section ul:has(>li>a),body.sub .rel-list,body.sub .chips{grid-template-columns:repeat(4,1fr)}
  body.sub section ul:has(>li>a)>li:last-child:nth-child(odd),body.sub .rel-list>a:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 }
+
+.brand-logo-wrap{text-align:center;margin:18px auto 6px}.brand-logo{display:inline-block;height:64px;width:auto;max-width:min(280px,78vw);object-fit:contain;background:#fff;border-radius:12px;padding:10px 18px;box-sizing:content-box}
