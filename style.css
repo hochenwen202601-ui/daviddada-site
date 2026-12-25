@@ -251,3 +251,12 @@ body .rel-list>a.current{flex-direction:column;gap:2px}
 body .here{font-size:.85em;font-weight:700;opacity:.85}
 body.sub section ul:has(>li>a)>li>b{flex-direction:column;gap:2px}
 body .rel-list>a.current::after{content:none}
+
+/* TURCK 近接表 Identnr 拉寬不跳行、表頭空白縮小 (2026-12-25 Ho) */
+.inductive-table{margin-top:8px}
+.inductive-table table{min-width:700px}
+.inductive-table th{padding:8px 12px}
+.inductive-table td{padding:10px 12px}
+.inductive-table td:nth-child(2),.inductive-table th:nth-child(2){white-space:nowrap;min-width:9.5ch}
+.inductive-table td:nth-child(3){white-space:nowrap}
+@media(max-width:700px){.inductive-table td,.inductive-table th{overflow-wrap:normal}}
