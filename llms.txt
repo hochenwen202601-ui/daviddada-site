@@ -447,7 +447,7 @@
 - [TURCK PSU67-1P-1M-2M4-24150-IOL-F | 大衛工控資訊站](https://david.jachyi.com/turck-psu67-24150.html)
 - [TURCK PSU67-11-2420/M | 大衛工控資訊站](https://david.jachyi.com/turck-psu67-2420.html)
 - [TURCK QS18VN6DLQ8 | 大衛工控資訊站](https://david.jachyi.com/turck-qs18vn6dlq8.html)
-- [TURCK RFID 標識 | 大衛工控資訊站](https://david.jachyi.com/turck-rfid.html)
+- [TURCK RFID 識別 | 大衛工控資訊站](https://david.jachyi.com/turck-rfid.html)
 - [TURCK RI360P0-EQR24M0-IOLX2-H1141 | 大衛工控資訊站](https://david.jachyi.com/turck-ri360p0.html)
 - [TURCK RKC4.4T-2/TEL | 大衛工控資訊站](https://david.jachyi.com/turck-rkc44t-2.html)
 - [TURCK RKC4.4T-2-RSC4.4T/TXL | 大衛工控資訊站](https://david.jachyi.com/turck-rkc44t-rsc.html)
