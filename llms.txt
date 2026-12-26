@@ -428,7 +428,7 @@
 - [TURCK IMX12-DI03-1S-1NAM1R | 大衛工控資訊站](https://david.jachyi.com/turck-imx12-di03.html)
 - [TURCK 介面技術 | 大衛工控資訊站](https://david.jachyi.com/turck-interface.html)
 - [IO-Link 是什麼 | TURCK 圖爾克 | 大衛工控資訊站](https://david.jachyi.com/turck-io-link.html)
-- [TURCK IVU2TBR04 | 大衛工控資訊站](https://david.jachyi.com/turck-ivu2tbr04.html)
+- [TURCK IVU2TBR04（已停產）| 大衛工控資訊站](https://david.jachyi.com/turck-ivu2tbr04.html)
 - [TURCK K50APTGRBF2Q | 大衛工控資訊站](https://david.jachyi.com/turck-k50aptgrbf2q.html)
 - [TURCK K50APTGRYF2Q | 大衛工控資訊站](https://david.jachyi.com/turck-k50aptgryf2q.html)
 - [TURCK K50LGRA2BPQ | 大衛工控資訊站](https://david.jachyi.com/turck-k50lgra2bpq.html)
