@@ -28,7 +28,7 @@
 - [富士電機 E-SX BUS產品｜MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-esx.html)
 - [富士電機 Expert（D300win）程式設計支援工具｜MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-expert.html)
 - [富士電機 擴充功能區塊（FB）｜MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-fb.html)
-- [FNC160A-C20 T 連結光轉換單元｜富士電機 MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-fnc160ac20.html)
+- [FNC160A-C20 T 連結光轉換單元（2027 年 7 月生產終了）｜富士電機 MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-fnc160ac20.html)
 - [FNC360A-C20 P／PE 連結光轉換單元｜富士電機 MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-fnc360ac20.html)
 - [富士電機 功能模組｜MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-function.html)
 - [富士電機 標準 I/O 模組｜MICREX-SX PLC｜大衛工控資訊站](https://david.jachyi.com/fuji-plc-io.html)
